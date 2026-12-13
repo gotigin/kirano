@@ -1,0 +1,235 @@
+# Ukrainian — Українська (uk). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Приклад
+download_free	Завантажити безкоштовно
+whatsapp_for_a_demo	Демо в WhatsApp
+free_on_android_windows_and	Безкоштовно для Android, Windows і Linux.
+the_grocery_counter	каса продуктової крамниці
+busy_counter	Завантажена каса
+kirano_the_grocery_counter	KIRANO · КАСА ПРОДУКТОВОЇ КРАМНИЦІ
+busy_counter_no_internet_still	Завантажена каса. Немає інтернету. Продажі тривають.
+sell_khata_stock_and_the	Продажі, борговий зошит, склад і книга дня — на ваших власних пристроях. Книги · Продаж · Закупівлі · Позиції. Ні залу, ні кухні, ні столів.
+tap_the_bill_to_walk	Торкніться чека, щоб пройти продаж на касі
+cash_memo	Товарний чек
+ready	Готово
+total	Разом
+tap_to_add_the_first	Торкніться, щоб додати першу позицію
+example_grocery_lines_not_a	Приклад рядків продуктової крамниці, не справжня каса. Kirano йде тим самим шляхом: продаж → розрахунок → книга дня.
+n_2_counter_sell	2 · ПРОДАЖ НА КАСІ
+item_quantity_pay_three_taps	Позиція, кількість, оплата — три дотики.
+upi_qr_ready	UPI QR готовий
+example_bill	Приклад чека
+search_by_name_or_short	Пошук за назвою чи коротким кодом
+type_atta_at5_or_an	Введіть atta, AT5 або псевдонім — рядок потрапить у чек.
+kg_g_pc_l_ml	кг, г, шт., л, мл
+quantity_in_the_unit_the	Кількість в одиницях упаковки; ціна йде за нею.
+cash_upi_or_split	Готівка, UPI або окремо
+settle_on_the_counter_the	Розрахунок на касі; книга дня записує спосіб оплати.
+n_3_khata	3 · БОРГОВИЙ ЗОШИТ
+credit_without_a_crm_put	Кредит без CRM — запишіть у їхній борговий зошит.
+ramesh_customer	Рамеш · Клієнт
+due_from_earlier	Попередній борг
+today_s_sale_due	+ сьогоднішній продаж (у борг)
+balance	Залишок
+settle_later_in_parties_part	Закрийте пізніше в «Сторонах» — частину готівкою, частину через UPI, і рядок обнулиться.
+due_on_the_bill	Борг за чеком
+what_s_left_goes_on	Залишок іде в борговий зошит клієнта — без окремої бухгалтерської програми.
+one_party_two_roles	Одна сторона, дві ролі
+customer_ar_and_supplier_ap	Дебіторка клієнтів і кредиторка постачальників ведуться в одній книзі сторін.
+who_when_how_much	Хто, коли, скільки
+every_credit_and_settlement_stays	Кожен кредит і кожне погашення залишаються в книзі дня.
+n_4_buy_stock	4 · ЗАКУПІВЛІ Й СКЛАД
+buy_from_the_wholesaler_stock	Закуповуйтеся в гуртовика — склад і ваші борги оновлюються разом.
+purchase_sharma_wholesale	Закупівля · Sharma Гурт
+stock_50_kg_ap_7	Склад +50 kg · Борг ₹ 7 200
+stock_12_l_ap_1	Склад +12 L · Борг ₹ 1 560
+resale_stock_not_kitchen_raw	Товар для перепродажу — не кухонна сировина. Партія й термін придатності під час закупівлі — за бажанням.
+buy_creates_stock	Закупівля створює склад
+receive_the_goods_the_catalogue	Прийміть товар — кількість у каталозі зростає.
+who_we_owe	Кому ми винні
+supplier_balance_sits_on_the	Залишок постачальника — у тій самій стороні, що й борговий зошит клієнта.
+low_stock_at_a_glance	Мало на складі — одразу видно
+inventory_shows_what_is_running	Склад показує, що закінчується, до наступного напливу.
+n_5_day_book	5 · КНИГА ДНЯ
+cash_vs_upi_counted_and	Готівка й UPI рахуються окремо — і різниця названа.
+today_s_drawer	Каса сьогодні
+opening_float	Розмінна сума на початок
+cash_sales	+ продажі за готівку
+upi_sales	+ продажі через UPI
+cash_paid_out	− видана готівка
+expected_cash	Очікувана готівка
+counted	Перераховано
+short	Нестача
+tenders_stay_separate	Способи оплати не змішуються
+cash_and_upi_never_mix	Готівка й UPI ніколи не зливаються в одну загадкову суму.
+shift_close	Закриття зміни
+close_the_shift_print_the	Закрийте зміну, надрукуйте звіт, почніть наступну з чистого аркуша.
+gst_facing_bills	Рахунки під GST
+tax_invoice_or_cash_memo	Податкова накладна або товарний чек — денний звіт містить обидва.
+books_sell_buy_items_four	Книги · Продаж · Закупівлі · Позиції — чотири екрани й жодного ресторанного залу.
+n_6_internet_down	6 · ІНТЕРНЕТ ЗНИК?
+the_internet_drops_the_counter	Інтернет зникає. Каса продовжує продавати.
+router_no_internet	Роутер: немає інтернету
+main_counter_selling_and_settling	Основна каса: продає й розраховує
+second_till_joined_on_your	Друга каса: під’єднана до вашого власного Wi-Fi
+books_live_on_the_shop	Книги зберігаються на пристроях крамниці
+when_the_internet_drops_mid	Коли інтернет зникає в розпал напливу, на касі ніщо на нього не чекає.
+one_server_lan_clients	Один сервер, клієнти в LAN
+extra_tills_share_the_same	Додаткові каси працюють із тими самими книгами через мережу крамниці.
+n_7_free_forever_locally	7 · ЛОКАЛЬНО — БЕЗКОШТОВНО НАЗАВЖДИ
+free_forever_on_your_devices	Безкоштовно назавжди на ваших пристроях.
+no_per_bill_charge	Без оплати за чек
+no_fee_per_sale_item	Без плати за продаж, позицію, касу чи PIN працівника в локальному встановленні.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Той самий Kirano на телефоні за прилавком і на настільній касі.
+optional_kumkaj_cloud	Додатковий Kumkaj Cloud
+yearly_steady_6k_swift_12k	Річні Steady ₹6k · Swift ₹14k · Priority ₹28k без податків (або індивідуальна пропозиція). Купівля — у /shop.
+n_8_start	8 · ПОЧНІТЬ
+put_kirano_on_the_counter	Поставте Kirano на касу.
+download_free_or_whatsapp_for	Завантажте безкоштовно або напишіть у WhatsApp, щоб отримати демонстрацію під ваш тип крамниці й місто.
+privacy	Конфіденційність
+terms	Умови
+cancellation	Скасування
+cloud_shop	Хмарна крамниця
+account	Обліковий запис
+chapter_counter_sell	Продаж на касі
+chapter_khata	Борговий зошит
+chapter_buy_stock	Закупівлі й склад
+chapter_day_book	Книга дня
+chapter_extra_till	Дод. каса
+chapter_offline	Офлайн
+chapter_start	Старт
+bill_selling	Продаж
+bill_settle	Розрахунок
+bill_paid	Сплачено
+bill_next_item	Торкніться, щоб додати наступну позицію
+bill_settle_hint	Торкніться для розрахунку — готівка або UPI
+bill_cash_return	Готівка ₹ 600 · решта ₹ 15
+bill_paid_line	Сплачено · книгу дня оновлено
+lan_eyebrow	6 · ДОДАТКОВА КАСА
+lan_title	Ще одна каса в Wi-Fi крамниці.
+cta_installers_note	Інсталятори з’являться тут, щойно кожен пройде перевірку встановлення на чистій машині. А поки що попросіть демо в WhatsApp.
+cta_whatsapp_soon	Лінія демо в WhatsApp незабаром відкриється. Ваше повідомлення буде таким: «{message}».
+acct_page_title	Обліковий запис — Kirano
+acct_lede	Один обліковий запис для сайту й застосунків — та сама форма для нових і тих, хто повертається.
+acct_email	Ел. пошта
+acct_name_optional	Ім’я (необов’язково)
+acct_password	Пароль
+acct_continue	Далі
+acct_forgot	Забули пароль?
+acct_reset_hint	Ми надішлемо посилання для скидання на пошту. Вкажіть адресу, з якою ви реєструвалися.
+acct_send_reset	Надіслати посилання для скидання
+acct_cancel	Скасувати
+acct_or_continue	або продовжити через
+acct_phone	Телефон
+acct_mobile	Номер мобільного
+acct_send_sms	Надіслати SMS-код
+acct_sms_code	SMS-код
+acct_sms_expired	Сеанс SMS закінчився — запросіть новий код.
+acct_auth_timeout	Не вдалося зв’язатися зі службами входу. Перевірте підключення й оновіть сторінку.
+acct_confirm_code	Підтвердити код
+acct_signed_in	Вхід виконано
+acct_signed_in_as	Ви ввійшли як
+acct_status	Статус
+acct_sign_in_methods	Способи входу
+acct_cloud_username	Ім’я користувача в хмарі
+acct_plan	Тариф
+acct_resend_verify	Надіслати лист підтвердження ще раз
+acct_sign_out	Вийти
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Поточний пароль
+acct_email_for_password	Пошта для входу за паролем
+acct_new_password	Новий пароль
+acct_confirm_new_password	Підтвердьте новий пароль
+acct_add_way	Додати інший спосіб входу
+acct_link_hint	Прив’яжіть кілька способів до одного облікового запису, щоб відновити доступ, якщо один із них відмовить.
+acct_link_google	Прив’язати Google
+acct_link_microsoft	Прив’язати Microsoft
+acct_link_github	Прив’язати GitHub
+acct_link_phone	Прив’язати телефон
+acct_send_sms_link	Надіслати SMS для прив’язки
+acct_confirm_link_phone	Підтвердити й прив’язати телефон
+shop_page_title	Крамниця — Kirano
+shop_lede	Річні хмарні тарифи — податок додається під час оплати. Повний застосунок Kirano на ваших пристроях залишається безкоштовним назавжди й без реклами.
+shop_cart	Кошик
+shop_cart_empty_hint	Кошик порожній. Додайте Steady, Swift або Priority.
+shop_checkout	Оформити
+shop_clear	Очистити
+shop_checkout_hint	Оформлення спершу виконує вхід до облікового запису, потім запускає оплату.
+acct_billing_hint	Річні тарифи — податок додає платіжний шлюз під час оплати. Локальне використання залишається безкоштовним назавжди. Індивідуальний тариф — за запитом (може бути нижчим за Steady або вищим за Priority).
+shop_cloud_plans	Хмарні тарифи
+acct_federated	Федеративний вхід
+acct_err_invalid_email	Введіть коректну адресу ел. пошти.
+acct_err_weak_password	Використайте пароль щонайменше з 6 символів.
+acct_err_wrong_password	Неправильний пароль.
+acct_err_invalid_credential	Неправильна пошта або пароль.
+acct_err_popup_closed	Вікно входу закрито.
+acct_err_popup_cancelled	Вхід скасовано.
+acct_err_unauthorized_domain	Цей домен не авторизовано для Firebase Auth.
+acct_err_method_disabled	Цей спосіб входу ще не ввімкнено.
+acct_err_too_many	Забагато спроб. Повторіть пізніше.
+acct_err_phone_format	Вкажіть повний номер телефону з кодом країни (наприклад, +91…).
+acct_err_sms_code	Цей SMS-код неправильний або прострочений.
+acct_err_no_account	Облікового запису з цією поштою немає. Продовжте, щоб створити його, або скористайтеся іншим способом.
+acct_err_recent_login	З міркувань безпеки ввійдіть знову, потім повторіть цю зміну.
+acct_err_credential_in_use	Цей спосіб входу вже використовує інший обліковий запис.
+acct_err_email_in_use	Цю пошту вже використовує інший обліковий запис.
+acct_err_already_linked	Цей спосіб уже прив’язано до цього облікового запису.
+acct_err_exists_other_method	З цією поштою вже є обліковий запис з іншим способом входу. Спершу ввійдіть тим способом, потім прив’яжіть цей на сторінці облікового запису.
+acct_err_generic	Щось пішло не так.
+acct_method_password	Ел. пошта й пароль
+acct_pw_hint_change	Змініть пароль. Підтвердите поточним.
+acct_pw_hint_add	Додайте пароль, щоб входити й поштою (корисно, якщо провайдер недоступний).
+acct_pw_change	Змінити пароль
+acct_pw_add	Додати пароль
+acct_billing_off	Оплату в хмарному API ще не ввімкнено.
+price_quote	Пропозиція
+price_per_year	₹{amount}/рік без податків
+acct_pay_received	Платіж отримано — оновлюємо ваш тариф…
+acct_pay_declined	Платіж відхилено або він не пройшов
+acct_pay_failed_detail	{detail}. Ваш тариф не змінився.
+acct_checkout_closed	Оформлення закрито — платіж не завершено. Тариф без змін.
+acct_checkout_failed	Оплата не вдалася
+acct_pay_with	Оплатити через {provider}
+acct_plan_until	{plan} · до {date}
+acct_unavailable	Недоступно
+acct_continue_hint	Продовжте через пошту, провайдера або телефон.
+acct_signed_in_fallback	(вхід виконано)
+acct_email_verified	Пошту підтверджено
+acct_email_unverified	Пошту ще не підтверджено — перевірте вхідні
+acct_signed_in_phone	Вхід за телефоном
+acct_none_listed	Поки нічого немає
+acct_signed_in_status	Ви ввійшли.
+acct_created	Обліковий запис створено. Перевірте пошту, щоб підтвердити його, коли матимете змогу.
+acct_reset_sent	Якщо для цієї пошти є обліковий запис, посилання для скидання вже в дорозі. Перевірте вхідні.
+acct_another_method	інший спосіб
+acct_exists_via	Обліковий запис для {email} уже існує через {method}. Спершу ввійдіть цим способом, потім прив’яжіть цього провайдера на сторінці облікового запису.
+acct_enter_current_pw	Введіть поточний пароль.
+acct_relogin_retry	Вийдіть і ввійдіть знову, потім повторіть.
+acct_pw_mismatch	Новий пароль і підтвердження не збігаються.
+acct_pw_updated	Пароль оновлено.
+acct_enter_email_pw	Введіть пошту для входу за паролем.
+acct_pw_added	Пароль додано. Тепер можна входити й поштою.
+acct_method_linked	Спосіб входу прив’язано.
+acct_phone_linked	Телефон прив’язано до цього облікового запису.
+acct_verify_sent	Лист підтвердження надіслано — перевірте вхідні.
+shop_pricing_soon	Ціни незабаром
+shop_request_quote	Запросити пропозицію
+shop_add_to_cart	До кошика
+shop_notify_later	Повідомити пізніше
+shop_included	Включено
+shop_in_cart	{plan} у вашому кошику.
+shop_remove	Видалити
+shop_cart_is_empty	Кошик порожній.
+shop_prices_unpublished	Ціни для самостійної купівлі цього продукту ще не опубліковано. Запросіть індивідуальну пропозицію або загляньте пізніше.
+shop_cart_cleared	Кошик очищено.
+plan_free_title	Безкоштовно назавжди
+plan_free_blurb	Повний локальний продукт на ваших пристроях. Без плати за хмару.
+plan_steady_blurb	Жива хмара · 10 ГБ · низька пропускна здатність
+plan_swift_blurb	Жива хмара · 25 ГБ · середня пропускна здатність
+plan_priority_blurb	Жива хмара · 50 ГБ · найвища стандартна пропускна здатність
+plan_custom_title	Індивідуальний
+plan_custom_blurb	Узгоджені квота й пропускна здатність. Пропозиція може бути нижчою за Steady або вищою за Priority.
+boot_reload	Перезавантажити
+lang_search_placeholder	Пошук серед {n} мов…
+lang_search_label	Пошук мови
+lang_no_match	Немає збігів

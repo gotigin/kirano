@@ -1,0 +1,235 @@
+# Italian — Italiano (it). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Esempio
+download_free	Scarica gratis
+whatsapp_for_a_demo	Demo su WhatsApp
+free_on_android_windows_and	Gratis su Android, Windows e Linux.
+the_grocery_counter	la cassa dell'alimentari
+busy_counter	Cassa affollata
+kirano_the_grocery_counter	KIRANO · LA CASSA DELL'ALIMENTARI
+busy_counter_no_internet_still	Cassa affollata. Niente internet. Si continua a battere scontrini.
+sell_khata_stock_and_the	Vendita, libretto dei crediti, magazzino e libro del giorno — sui tuoi dispositivi. Registri · Vendi · Acquisti · Articoli. Niente sala, niente cucina, niente tavoli.
+tap_the_bill_to_walk	Tocca lo scontrino per seguire una vendita al banco
+cash_memo	Scontrino
+ready	Pronta
+total	Totale
+tap_to_add_the_first	Tocca per aggiungere il primo articolo
+example_grocery_lines_not_a	Righe di esempio di un alimentari, non una cassa vera. Kirano segue lo stesso percorso: vendita → incasso → libro del giorno.
+n_2_counter_sell	2 · VENDITA AL BANCO
+item_quantity_pay_three_taps	Articolo, quantità, pagamento — tre tocchi.
+upi_qr_ready	QR UPI pronto
+example_bill	Scontrino di esempio
+search_by_name_or_short	Cerca per nome o codice breve
+type_atta_at5_or_an	Digita atta, AT5 o un alias — la riga finisce sullo scontrino.
+kg_g_pc_l_ml	kg, g, pz, L, ml
+quantity_in_the_unit_the	Quantità nell'unità della confezione; il prezzo segue.
+cash_upi_or_split	Contanti, UPI o diviso
+settle_on_the_counter_the	Incassa al banco; il libro del giorno registra il metodo di pagamento.
+n_3_khata	3 · LIBRETTO DEI CREDITI
+credit_without_a_crm_put	Credito senza CRM — segnalo sul loro libretto.
+ramesh_customer	Ramesh · Cliente
+due_from_earlier	Sospeso precedente
+today_s_sale_due	+ vendita di oggi (sospeso)
+balance	Saldo
+settle_later_in_parties_part	Salda dopo in Contatti — una parte in contanti, una parte con UPI, e azzera la riga.
+due_on_the_bill	Sospeso sullo scontrino
+what_s_left_goes_on	Il resto va sul libretto dei crediti del cliente — nessuna app di contabilità separata.
+one_party_two_roles	Un contatto, due ruoli
+customer_ar_and_supplier_ap	Crediti verso clienti e debiti verso fornitori condividono lo stesso registro dei contatti.
+who_when_how_much	Chi, quando, quanto
+every_credit_and_settlement_stays	Ogni credito e ogni saldo resta nel libro del giorno.
+n_4_buy_stock	4 · ACQUISTI E MAGAZZINO
+buy_from_the_wholesaler_stock	Compra dal grossista — magazzino e debiti si aggiornano insieme.
+purchase_sharma_wholesale	Acquisto · Sharma Ingrosso
+stock_50_kg_ap_7	Magazzino +50 kg · Debito ₹ 7.200
+stock_12_l_ap_1	Magazzino +12 L · Debito ₹ 1.560
+resale_stock_not_kitchen_raw	Merce da rivendere — non materie prime di cucina. Lotto e scadenza facoltativi sull'acquisto.
+buy_creates_stock	L'acquisto crea magazzino
+receive_the_goods_the_catalogue	Ricevi la merce; la quantità a catalogo sale.
+who_we_owe	A chi dobbiamo
+supplier_balance_sits_on_the	Il saldo del fornitore sta sullo stesso contatto del libretto dei crediti del cliente.
+low_stock_at_a_glance	Scorte basse a colpo d'occhio
+inventory_shows_what_is_running	Il magazzino mostra cosa sta finendo prima del prossimo pienone.
+n_5_day_book	5 · LIBRO DEL GIORNO
+cash_vs_upi_counted_and	Contanti e UPI contati a parte — e la differenza indicata.
+today_s_drawer	Il cassetto di oggi
+opening_float	Fondo cassa
+cash_sales	+ vendite in contanti
+upi_sales	+ vendite UPI
+cash_paid_out	− contanti versati
+expected_cash	Contanti previsti
+counted	Contato
+short	Ammanco
+tenders_stay_separate	I metodi di pagamento restano separati
+cash_and_upi_never_mix	Contanti e UPI non si mescolano mai in un totale misterioso.
+shift_close	Chiusura turno
+close_the_shift_print_the	Chiudi il turno, stampa lo scontrino, inizia il prossimo da zero.
+gst_facing_bills	Fatture conformi GST
+tax_invoice_or_cash_memo	Fattura fiscale o scontrino — il report del giorno li riporta entrambi.
+books_sell_buy_items_four	Registri · Vendi · Acquisti · Articoli — quattro schermate e nessuna sala di ristorante.
+n_6_internet_down	6 · INTERNET GIÙ?
+the_internet_drops_the_counter	Internet cade. La cassa continua a vendere.
+router_no_internet	Router: niente internet
+main_counter_selling_and_settling	Cassa principale: vende e incassa
+second_till_joined_on_your	Seconda cassa: collegata al tuo Wi-Fi
+books_live_on_the_shop	I registri stanno sui dispositivi del negozio
+when_the_internet_drops_mid	Quando internet cade nel pieno del pienone, alla cassa niente lo aspetta.
+one_server_lan_clients	Un server, client LAN
+extra_tills_share_the_same	Le casse in più condividono gli stessi registri sulla rete del negozio.
+n_7_free_forever_locally	7 · GRATIS PER SEMPRE IN LOCALE
+free_forever_on_your_devices	Gratis per sempre sui tuoi dispositivi.
+no_per_bill_charge	Nessun costo per scontrino
+no_fee_per_sale_item	Nessun costo per vendita, articolo, cassa o PIN dell'addetto sull'installazione locale.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Lo stesso Kirano sul telefono dietro il banco e sulla cassa da tavolo.
+optional_kumkaj_cloud	Kumkaj Cloud opzionale
+yearly_steady_6k_swift_12k	Annuale Steady ₹6k · Swift ₹14k · Priority ₹28k tasse escluse (o preventivo su misura). Acquista su /shop.
+n_8_start	8 · INIZIA
+put_kirano_on_the_counter	Metti Kirano alla cassa.
+download_free_or_whatsapp_for	Scaricalo gratis o scrivici su WhatsApp per una dimostrazione con il tuo tipo di negozio e la tua città.
+privacy	Informativa privacy
+terms	Termini
+cancellation	Disdetta
+cloud_shop	Negozio cloud
+account	Area personale
+chapter_counter_sell	Vendita al banco
+chapter_khata	Libretto dei crediti
+chapter_buy_stock	Acquisti e magazzino
+chapter_day_book	Libro del giorno
+chapter_extra_till	Cassa in più
+chapter_offline	Senza internet
+chapter_start	Inizio
+bill_selling	In vendita
+bill_settle	Incassa
+bill_paid	Pagato
+bill_next_item	Tocca per aggiungere l'articolo successivo
+bill_settle_hint	Tocca per incassare — contanti o UPI
+bill_cash_return	Contanti ₹ 600 · resto ₹ 15
+bill_paid_line	Pagato · libro del giorno aggiornato
+lan_eyebrow	6 · CASSA IN PIÙ
+lan_title	Un'altra cassa sul Wi-Fi del negozio.
+cta_installers_note	Gli installer arriveranno qui appena ciascuno supera un'installazione su una macchina pulita. Nel frattempo, chiedi una demo su WhatsApp.
+cta_whatsapp_soon	La linea demo di WhatsApp apre a breve. Il tuo messaggio sarà: «{message}».
+acct_page_title	Area personale — Kirano
+acct_lede	Un solo account per sito e app — lo stesso modulo che tu sia nuovo o di ritorno.
+acct_email	E-mail
+acct_name_optional	Nome (facoltativo)
+acct_password	La tua password
+acct_continue	Continua
+acct_forgot	Password dimenticata?
+acct_reset_hint	Ti invieremo un link per reimpostarla. Usa lo stesso indirizzo con cui ti sei registrato.
+acct_send_reset	Invia link di reimpostazione
+acct_cancel	Annulla
+acct_or_continue	o continua con
+acct_phone	Telefono
+acct_mobile	Numero di cellulare
+acct_send_sms	Invia codice SMS
+acct_sms_code	Codice SMS
+acct_sms_expired	La sessione SMS è scaduta: richiedi un nuovo codice.
+acct_auth_timeout	Impossibile raggiungere i servizi di accesso. Controlla la connessione e ricarica la pagina.
+acct_confirm_code	Conferma codice
+acct_signed_in	Accesso effettuato
+acct_signed_in_as	Accesso effettuato come
+acct_status	Stato
+acct_sign_in_methods	Metodi di accesso
+acct_cloud_username	Nome utente cloud
+acct_plan	Piano
+acct_resend_verify	Invia di nuovo l'e-mail di verifica
+acct_sign_out	Esci
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Password attuale
+acct_email_for_password	E-mail per l'accesso con password
+acct_new_password	Nuova password
+acct_confirm_new_password	Conferma la nuova password
+acct_add_way	Aggiungi un altro modo di accedere
+acct_link_hint	Collega più metodi allo stesso account, così puoi recuperare l'accesso se uno non funziona.
+acct_link_google	Collega Google
+acct_link_microsoft	Collega Microsoft
+acct_link_github	Collega GitHub
+acct_link_phone	Collega telefono
+acct_send_sms_link	Invia SMS per collegare
+acct_confirm_link_phone	Conferma e collega il telefono
+shop_page_title	Negozio — Kirano
+shop_lede	Piani cloud annuali — tasse aggiunte al pagamento. L'app Kirano completa sui tuoi dispositivi resta gratis per sempre, senza pubblicità.
+shop_cart	Carrello
+shop_cart_empty_hint	Il carrello è vuoto. Aggiungi Steady, Swift o Priority.
+shop_checkout	Paga
+shop_clear	Svuota
+shop_checkout_hint	Il pagamento ti fa prima accedere all'Area personale, poi avvia il pagamento.
+acct_billing_hint	Piani annuali — le tasse le aggiunge il gateway al pagamento. L'uso locale resta gratis per sempre. Su misura è un preventivo (può essere sotto Steady o sopra Priority).
+shop_cloud_plans	Piani cloud
+acct_federated	Accesso federato
+acct_err_invalid_email	Inserisci un indirizzo e-mail valido.
+acct_err_weak_password	Usa una password di almeno 6 caratteri.
+acct_err_wrong_password	Password errata.
+acct_err_invalid_credential	E-mail o password errata.
+acct_err_popup_closed	La finestra di accesso è stata chiusa.
+acct_err_popup_cancelled	L'accesso è stato annullato.
+acct_err_unauthorized_domain	Questo dominio non è autorizzato per Firebase Auth.
+acct_err_method_disabled	Questo metodo di accesso non è ancora attivo.
+acct_err_too_many	Troppi tentativi. Riprova più tardi.
+acct_err_phone_format	Usa il numero completo con il prefisso internazionale (es. +91…).
+acct_err_sms_code	Questo codice SMS è errato o scaduto.
+acct_err_no_account	Nessun account con questa e-mail. Continua per crearne uno o usa un altro metodo.
+acct_err_recent_login	Per sicurezza, accedi di nuovo e poi ripeti questa modifica.
+acct_err_credential_in_use	Questo metodo di accesso è già usato da un altro account.
+acct_err_email_in_use	Questa e-mail è già usata da un altro account.
+acct_err_already_linked	Questo metodo è già collegato a questo account.
+acct_err_exists_other_method	Esiste già un account con questa e-mail che usa un altro metodo di accesso. Accedi prima con quel metodo, poi collega questo dalla pagina del tuo account.
+acct_err_generic	Qualcosa è andato storto.
+acct_method_password	E-mail e password
+acct_pw_hint_change	Cambia la password. La confermerai con quella attuale.
+acct_pw_hint_add	Aggiungi una password per accedere anche con l'e-mail (utile se un provider non è disponibile).
+acct_pw_change	Cambia password
+acct_pw_add	Aggiungi password
+acct_billing_off	La fatturazione non è ancora attiva sull'API cloud.
+price_quote	Preventivo
+price_per_year	₹{amount}/anno tasse escluse
+acct_pay_received	Pagamento ricevuto — aggiornamento del piano…
+acct_pay_declined	Il pagamento è stato rifiutato o non è riuscito
+acct_pay_failed_detail	{detail}. Il tuo piano non è cambiato.
+acct_checkout_closed	Pagamento chiuso — nessun pagamento completato. Il tuo piano è invariato.
+acct_checkout_failed	Pagamento non riuscito
+acct_pay_with	Paga con {provider}
+acct_plan_until	{plan} · fino al {date}
+acct_unavailable	Non disponibile
+acct_continue_hint	Continua con e-mail, un provider o il telefono.
+acct_signed_in_fallback	(accesso effettuato)
+acct_email_verified	E-mail verificata
+acct_email_unverified	E-mail non ancora verificata — controlla la posta in arrivo
+acct_signed_in_phone	Accesso con il telefono
+acct_none_listed	Ancora nessuno
+acct_signed_in_status	Hai effettuato l'accesso.
+acct_created	Account creato. Controlla l'e-mail per verificarlo quando puoi.
+acct_reset_sent	Se esiste un account con questa e-mail, il link di reimpostazione è in arrivo. Controlla la posta in arrivo.
+acct_another_method	un altro metodo
+acct_exists_via	Esiste già un account per {email} tramite {method}. Accedi prima in quel modo, poi collega questo provider dalla pagina del tuo account.
+acct_enter_current_pw	Inserisci la password attuale.
+acct_relogin_retry	Esci e accedi di nuovo, poi riprova.
+acct_pw_mismatch	La nuova password e la conferma non coincidono.
+acct_pw_updated	Password aggiornata.
+acct_enter_email_pw	Inserisci un'e-mail da usare per l'accesso con password.
+acct_pw_added	Password aggiunta. Ora puoi accedere anche con l'e-mail.
+acct_method_linked	Metodo di accesso collegato.
+acct_phone_linked	Telefono collegato a questo account.
+acct_verify_sent	E-mail di verifica inviata — controlla la posta in arrivo.
+shop_pricing_soon	Prezzi in arrivo
+shop_request_quote	Richiedi preventivo
+shop_add_to_cart	Aggiungi al carrello
+shop_notify_later	Avvisami più tardi
+shop_included	Incluso
+shop_in_cart	{plan} è nel carrello.
+shop_remove	Rimuovi
+shop_cart_is_empty	Il carrello è vuoto.
+shop_prices_unpublished	I prezzi self-service per questo prodotto non sono ancora pubblicati. Richiedi un preventivo su misura o ricontrolla più tardi.
+shop_cart_cleared	Carrello svuotato.
+plan_free_title	Gratis per sempre
+plan_free_blurb	Il prodotto locale completo sui tuoi dispositivi. Nessun costo cloud.
+plan_steady_blurb	Cloud attivo · 10 GB · banda più bassa
+plan_swift_blurb	Cloud attivo · 25 GB · banda media
+plan_priority_blurb	Cloud attivo · 50 GB · banda standard più alta
+plan_custom_title	Su misura
+plan_custom_blurb	Quota e banda concordate. Il preventivo può essere sotto Steady o sopra Priority.
+boot_reload	Ricarica
+lang_search_placeholder	Cerca tra {n} lingue…
+lang_search_label	Cerca lingue
+lang_no_match	Nessuna lingua corrisponde

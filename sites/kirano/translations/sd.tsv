@@ -1,0 +1,235 @@
+# Sindhi — سنڌي (sd). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مثال
+download_free	مفت ڊائونلوڊ ڪريو
+whatsapp_for_a_demo	ڊيمو لاءِ WhatsApp ڪريو
+free_on_android_windows_and	Android، Windows ۽ Linux تي مفت.
+the_grocery_counter	ڪرياني جو ڪائونٽر
+busy_counter	مصروف ڪائونٽر
+kirano_the_grocery_counter	KIRANO · ڪرياني جو ڪائونٽر
+busy_counter_no_internet_still	مصروف ڪائونٽر. انٽرنيٽ ناهي. بلنگ اڃا جاري.
+sell_khata_stock_and_the	وڪرو، کاتو، اسٽاڪ ۽ روزنامچو — توهان جي پنهنجي ڊوائيس تي. ڪاتا · وڪڻڻ · خريد · شيون. نه هال، نه باورچي خانو، نه ٽيبلون.
+tap_the_bill_to_walk	ڪائونٽر جو هڪ وڪرو ڏسڻ لاءِ بل تي ٽيپ ڪريو
+cash_memo	ڪيش ميمو
+ready	تيار
+total	ڪل
+tap_to_add_the_first	پهرين شيءِ شامل ڪرڻ لاءِ ٽيپ ڪريو
+example_grocery_lines_not_a	مثالي ڪرياني جون لائينون، حقيقي ڪائونٽر نه. Kirano ساڳيو رستو اختيار ڪري ٿو: وڪرو ← حساب ← روزنامچو.
+n_2_counter_sell	2 · ڪائونٽر وڪرو
+item_quantity_pay_three_taps	شيءِ، مقدار، ادائگي — ٽي ٽيپ.
+upi_qr_ready	UPI QR تيار
+example_bill	مثالي بل
+search_by_name_or_short	نالي يا ننڍي ڪوڊ سان ڳوليو
+type_atta_at5_or_an	اٽو، AT5 يا متبادل نالو لکو — لائين بل تي اچي ٿي.
+kg_g_pc_l_ml	ڪلو، گرام، عدد، ليٽر، ملي
+quantity_in_the_unit_the	پيڪيٽ واري يونٽ ۾ مقدار؛ اگهه پاڻهي اچي ٿو.
+cash_upi_or_split	نقد، UPI يا ورهائي
+settle_on_the_counter_the	ڪائونٽر تي ئي حساب ڪريو؛ روزنامچو ادائگي جو طريقو درج ڪري ٿو.
+n_3_khata	3 · کاتو
+credit_without_a_crm_put	CRM کان سواءِ اڌار — انهن جي کاتي ۾ لکو.
+ramesh_customer	رميش · گراهڪ
+due_from_earlier	اڳوڻو بقايا
+today_s_sale_due	+ اڄ جو وڪرو (بقايا)
+balance	باقي رقم
+settle_later_in_parties_part	پوءِ ڌرين ۾ حساب ڪريو — ڪجهه نقد، ڪجهه UPI، کاتو صاف.
+due_on_the_bill	بل تي بقايا
+what_s_left_goes_on	جيڪو بچي ٿو اهو گراهڪ جي کاتي ۾ وڃي ٿو — الڳ ليجر ايپ جي ضرورت ناهي.
+one_party_two_roles	هڪ ڌر، ٻه ڪردار
+customer_ar_and_supplier_ap	گراهڪ کان وٺڻو (AR) ۽ سپلائر کي ڏيڻو (AP) هڪ ئي ڌرين جي ڪتاب ۾.
+who_when_how_much	ڪير، ڪڏهن، ڪيترو
+every_credit_and_settlement_stays	هر اڌار ۽ حساب روزنامچي ۾ رهي ٿو.
+n_4_buy_stock	4 · خريد ۽ اسٽاڪ
+buy_from_the_wholesaler_stock	هول سيلر کان خريد ڪريو — اسٽاڪ ۽ ڪنهن کي ڏيڻو آهي، ٻئي گڏ اپڊيٽ ٿين ٿا.
+purchase_sharma_wholesale	خريد · Sharma Wholesale
+stock_50_kg_ap_7	اسٽاڪ +50 kg · AP ₹ 7,200
+stock_12_l_ap_1	اسٽاڪ +12 L · AP ₹ 1,560
+resale_stock_not_kitchen_raw	ٻيهر وڪري لاءِ اسٽاڪ — باورچي خاني جو ڪچو مال نه. خريد تي اختياري بيچ ۽ ميعاد.
+buy_creates_stock	خريد اسٽاڪ ٺاهي ٿي
+receive_the_goods_the_catalogue	مال وصول ڪريو؛ ڪيٽلاگ جي مقدار وڌي ٿي.
+who_we_owe	اسان کي ڪنهن کي ڏيڻو آهي
+supplier_balance_sits_on_the	سپلائر جو بقايا ساڳي ڌر تي رهي ٿو جتي گراهڪ جو کاتو.
+low_stock_at_a_glance	هڪ نظر ۾ گهٽ اسٽاڪ
+inventory_shows_what_is_running	انوينٽري ايندڙ رش کان اڳ ڏيکاري ٿي ته ڇا ختم ٿي رهيو آهي.
+n_5_day_book	5 · روزنامچو
+cash_vs_upi_counted_and	نقد بمقابله UPI، ڳڻيل — ۽ فرق صاف.
+today_s_drawer	اڄ جو دراز
+opening_float	شروعاتي نقد
+cash_sales	+ نقد وڪرو
+upi_sales	+ UPI وڪرو
+cash_paid_out	− ڏنل نقد
+expected_cash	متوقع نقد
+counted	ڳڻيل
+short	گهٽ
+tenders_stay_separate	ادائگي جا طريقا الڳ رهن ٿا
+cash_and_upi_never_mix	نقد ۽ UPI ڪڏهن به هڪ پراسرار جوڙ ۾ نٿا ملن.
+shift_close	شفٽ بند
+close_the_shift_print_the	شفٽ بند ڪريو، سلپ ڇاپيو، ايندڙ صاف شروع ڪريو.
+gst_facing_bills	GST بل
+tax_invoice_or_cash_memo	ٽيڪس انوائس يا ڪيش ميمو — ڏينهن جي رپورٽ ۾ ٻئي هوندا آهن.
+books_sell_buy_items_four	ڪاتا · وڪڻڻ · خريد · شيون — چار اسڪرينون، ۽ ڪو ريسٽورنٽ هال نه.
+n_6_internet_down	6 · انٽرنيٽ بند؟
+the_internet_drops_the_counter	انٽرنيٽ هليو وڃي ٿو. ڪائونٽر وڪرو جاري رکي ٿو.
+router_no_internet	روٽر: انٽرنيٽ ناهي
+main_counter_selling_and_settling	مکيه ڪائونٽر: وڪرو ۽ حساب جاري
+second_till_joined_on_your	ٻيو بلنگ ڪائونٽر: توهان جي پنهنجي Wi-Fi تي ڳنڍيل
+books_live_on_the_shop	ڪاتا دڪان جي ڊوائيسن تي رهن ٿا
+when_the_internet_drops_mid	جڏهن رش جي وچ ۾ انٽرنيٽ هليو وڃي، ڪائونٽر تي ڪجهه به ان جو انتظار نٿو ڪري.
+one_server_lan_clients	هڪ سرور، LAN ڪلائنٽ
+extra_tills_share_the_same	اضافي بلنگ ڪائونٽر دڪان جي نيٽ ورڪ تي ساڳيا ڪاتا شيئر ڪن ٿا.
+n_7_free_forever_locally	7 · مقامي طور هميشه مفت
+free_forever_on_your_devices	توهان جي ڊوائيس تي هميشه مفت.
+no_per_bill_charge	في بل ڪو چارج ناهي
+no_fee_per_sale_item	مقامي انسٽال تي وڪري، شيءِ، بلنگ ڪائونٽر يا عملي جي PIN تي ڪا فيس ناهي.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	ڪائونٽر پويان فون ۽ ڊيسڪ ٽاپ بلنگ ڪائونٽر تي ساڳيو Kirano.
+optional_kumkaj_cloud	اختياري Kumkaj Cloud
+yearly_steady_6k_swift_12k	سالياني Steady ₹6k · Swift ₹14k · Priority ₹28k، ٽيڪس کان سواءِ (يا ڪسٽم ڪوٽيشن). /shop تي خريد ڪريو.
+n_8_start	8 · شروع ڪريو
+put_kirano_on_the_counter	Kirano ڪائونٽر تي لڳايو.
+download_free_or_whatsapp_for	مفت ڊائونلوڊ ڪريو، يا پنهنجي دڪان جو قسم ۽ شهر ٻڌائي ڊيمو لاءِ WhatsApp ڪريو.
+privacy	رازداري
+terms	شرطون
+cancellation	منسوخي
+cloud_shop	ڪلائوڊ دڪان
+account	کاتو
+chapter_counter_sell	ڪائونٽر وڪرو
+chapter_khata	کاتو
+chapter_buy_stock	خريد ۽ اسٽاڪ
+chapter_day_book	روزنامچو
+chapter_extra_till	اضافي بلنگ ڪائونٽر
+chapter_offline	آف لائن
+chapter_start	شروع ڪريو
+bill_selling	وڪرو جاري
+bill_settle	ادائگي
+bill_paid	ادا ٿيل
+bill_next_item	ايندڙ شيءِ شامل ڪرڻ لاءِ ٽيپ ڪريو
+bill_settle_hint	ادائگي لاءِ ٽيپ ڪريو — نقد يا UPI
+bill_cash_return	نقد ₹ 600 · واپسي ₹ 15
+bill_paid_line	ادا ٿيل · روزنامچو اپڊيٽ
+lan_eyebrow	6 · اضافي بلنگ ڪائونٽر
+lan_title	دڪان جي Wi-Fi تي ٻيو بلنگ ڪائونٽر.
+cta_installers_note	هر انسٽالر صاف مشين تي انسٽال ٽيسٽ پاس ڪرڻ کان پوءِ هتي ايندو. تيستائين WhatsApp تي ڊيمو گهرو.
+cta_whatsapp_soon	WhatsApp ڊيمو لائن جلد کلندي. توهان جو پيغام هيئن هوندو: “{message}”.
+acct_page_title	کاتو — Kirano
+acct_lede	سائيٽ ۽ ايپن لاءِ هڪ ئي کاتو — نوان هجو يا واپس اچو، ساڳيو فارم.
+acct_email	اي ميل
+acct_name_optional	نالو (اختياري)
+acct_password	پاسورڊ
+acct_continue	جاري رکو
+acct_forgot	پاسورڊ وسري ويو؟
+acct_reset_hint	اسان ري سيٽ لنڪ اي ميل ڪنداسين. اهو ئي پتو استعمال ڪريو جنهن سان سائن اپ ڪيو هو.
+acct_send_reset	ري سيٽ لنڪ موڪليو
+acct_cancel	منسوخ
+acct_or_continue	يا هن سان جاري رکو
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS ڪوڊ موڪليو
+acct_sms_code	SMS ڪوڊ
+acct_sms_expired	ايس ايم ايس سيشن ختم ٿي وئي — نئون ڪوڊ گهرايو.
+acct_auth_timeout	سائن ان جي خدمتن سان رابطو نه ٿي سگهيو. پنهنجو انٽرنيٽ جانچيو ۽ صفحو تازو ڪريو.
+acct_confirm_code	ڪوڊ جي تصديق ڪريو
+acct_signed_in	سائن ان ٿيل
+acct_signed_in_as	هن طور سائن ان
+acct_status	حالت
+acct_sign_in_methods	سائن ان جا طريقا
+acct_cloud_username	ڪلائوڊ يوزر نيم
+acct_plan	پلان
+acct_resend_verify	تصديقي اي ميل ٻيهر موڪليو
+acct_sign_out	سائن آئوٽ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	موجوده پاسورڊ
+acct_email_for_password	پاسورڊ سائن ان لاءِ اي ميل
+acct_new_password	نئون پاسورڊ
+acct_confirm_new_password	نئين پاسورڊ جي تصديق ڪريو
+acct_add_way	سائن ان ڪرڻ جو ٻيو طريقو شامل ڪريو
+acct_link_hint	طريقن کي هڪ ئي کاتي سان ڳنڍيو، ته جيئن هڪ ناڪام ٿئي ته به رسائي واپس حاصل ڪري سگهو.
+acct_link_google	Google ڳنڍيو
+acct_link_microsoft	Microsoft ڳنڍيو
+acct_link_github	GitHub ڳنڍيو
+acct_link_phone	فون ڳنڍيو
+acct_send_sms_link	ڳنڍڻ لاءِ SMS موڪليو
+acct_confirm_link_phone	تصديق ڪري فون ڳنڍيو
+shop_page_title	دڪان — Kirano
+shop_lede	سالياني ڪلائوڊ پلان — ٽيڪس چيڪ آئوٽ تي شامل ٿئي ٿو. توهان جي پنهنجي ڊوائيس تي پوري Kirano ايپ هميشه مفت رهي ٿي، اشتهارن کان سواءِ.
+shop_cart	ڪارٽ
+shop_cart_empty_hint	توهان جو ڪارٽ خالي آهي. Steady، Swift يا Priority شامل ڪريو.
+shop_checkout	چيڪ آئوٽ
+shop_clear	صاف ڪريو
+shop_checkout_hint	چيڪ آئوٽ توهان کي کاتي ۾ سائن ان ڪرائي ٿو، پوءِ ادائگي شروع ڪري ٿو.
+acct_billing_hint	سالياني پلان — چيڪ آئوٽ تي گيٽ وي ٽيڪس شامل ڪري ٿو. مقامي استعمال هميشه مفت رهي ٿو. ڪسٽم هڪ ڪوٽيشن آهي (Steady کان گهٽ يا Priority کان وڌيڪ ٿي سگهي ٿي).
+shop_cloud_plans	ڪلائوڊ پلان
+acct_federated	فيڊريٽڊ سائن ان
+acct_err_invalid_email	صحيح اي ميل پتو لکو.
+acct_err_weak_password	گهٽ ۾ گهٽ 6 اکرن جو پاسورڊ استعمال ڪريو.
+acct_err_wrong_password	غلط پاسورڊ.
+acct_err_invalid_credential	اي ميل يا پاسورڊ غلط آهي.
+acct_err_popup_closed	سائن ان ونڊو بند ٿي وئي.
+acct_err_popup_cancelled	سائن ان منسوخ ٿي وئي.
+acct_err_unauthorized_domain	هي ڊومين Firebase Auth لاءِ بااختيار ناهي.
+acct_err_method_disabled	هي سائن ان طريقو اڃا فعال ناهي.
+acct_err_too_many	تمام گهڻيون ڪوششون. پوءِ ٻيهر ڪوشش ڪريو.
+acct_err_phone_format	ملڪ جي ڪوڊ سان پورو فون نمبر استعمال ڪريو (مثال طور +91…).
+acct_err_sms_code	اهو SMS ڪوڊ غلط آهي يا ان جي مدت ختم ٿي وئي.
+acct_err_no_account	هن اي ميل سان ڪو کاتو ناهي. نئون ٺاهڻ لاءِ جاري رکو، يا ٻيو طريقو استعمال ڪريو.
+acct_err_recent_login	حفاظت لاءِ ٻيهر سائن ان ڪريو، پوءِ هي تبديلي ٻيهر ڪريو.
+acct_err_credential_in_use	اهو سائن ان طريقو اڳ ئي ٻيو کاتو استعمال ڪري رهيو آهي.
+acct_err_email_in_use	اها اي ميل اڳ ئي ٻيو کاتو استعمال ڪري رهيو آهي.
+acct_err_already_linked	اهو طريقو اڳ ئي هن کاتي سان ڳنڍيل آهي.
+acct_err_exists_other_method	هن اي ميل سان ٻئي سائن ان طريقي وارو کاتو اڳ ئي موجود آهي. پهريان ان طريقي سان سائن ان ڪريو، پوءِ پنهنجي کاتي جي صفحي تان هي ڳنڍيو.
+acct_err_generic	ڪجهه غلط ٿي ويو.
+acct_method_password	اي ميل ۽ پاسورڊ
+acct_pw_hint_change	پنهنجو پاسورڊ بدلايو. موجوده پاسورڊ سان تصديق ڪرڻي پوندي.
+acct_pw_hint_add	پاسورڊ شامل ڪريو ته جيئن اي ميل سان به سائن ان ڪري سگهو (جيڪڏهن ڪو فراهم ڪندڙ دستياب نه هجي ته ڪارائتو).
+acct_pw_change	پاسورڊ بدلايو
+acct_pw_add	پاسورڊ شامل ڪريو
+acct_billing_off	ڪلائوڊ API تي بلنگ اڃا فعال ناهي.
+price_quote	ڪوٽيشن
+price_per_year	₹{amount}/سال، ٽيڪس کان سواءِ
+acct_pay_received	ادائگي ملي وئي — توهان جو پلان تازو ٿي رهيو آهي…
+acct_pay_declined	ادائگي رد يا ناڪام ٿي وئي
+acct_pay_failed_detail	{detail}. توهان جو پلان تبديل نه ٿيو.
+acct_checkout_closed	چيڪ آئوٽ بند ٿي ويو — ڪا ادائگي مڪمل نه ٿي. توهان جو پلان ساڳيو آهي.
+acct_checkout_failed	چيڪ آئوٽ ناڪام ٿيو
+acct_pay_with	{provider} سان ادا ڪريو
+acct_plan_until	{plan} · {date} تائين
+acct_unavailable	دستياب ناهي
+acct_continue_hint	اي ميل، فراهم ڪندڙ يا فون سان جاري رکو.
+acct_signed_in_fallback	(سائن ان ٿيل)
+acct_email_verified	اي ميل تصديق ٿيل
+acct_email_unverified	اي ميل اڃا تصديق ٿيل ناهي — پنهنجو ان باڪس ڏسو
+acct_signed_in_phone	فون سان سائن ان ٿيل
+acct_none_listed	اڃا ڪجهه به فهرست ۾ ناهي
+acct_signed_in_status	توهان سائن ان آهيو.
+acct_created	کاتو ٺهي ويو. جڏهن ٿي سگهي، تصديق لاءِ پنهنجي اي ميل ڏسو.
+acct_reset_sent	جيڪڏهن ان اي ميل جو کاتو موجود آهي، ته ري سيٽ لنڪ رستي ۾ آهي. پنهنجو ان باڪس ڏسو.
+acct_another_method	ٻيو طريقو
+acct_exists_via	{email} جو کاتو اڳ ئي {method} ذريعي موجود آهي. پهريان ان طريقي سان سائن ان ڪريو، پوءِ پنهنجي کاتي جي صفحي تان هي فراهم ڪندڙ ڳنڍيو.
+acct_enter_current_pw	پنهنجو موجوده پاسورڊ لکو.
+acct_relogin_retry	سائن آئوٽ ڪري ٻيهر سائن ان ڪريو، پوءِ ٻيهر ڪوشش ڪريو.
+acct_pw_mismatch	نئون پاسورڊ ۽ تصديق پاڻ ۾ نٿا ملن.
+acct_pw_updated	پاسورڊ اپڊيٽ ٿي ويو.
+acct_enter_email_pw	پاسورڊ سائن ان لاءِ هڪ اي ميل لکو.
+acct_pw_added	پاسورڊ شامل ٿي ويو. هاڻي اي ميل سان به سائن ان ڪري سگهو ٿا.
+acct_method_linked	سائن ان طريقو ڳنڍجي ويو.
+acct_phone_linked	فون هن کاتي سان ڳنڍجي ويو.
+acct_verify_sent	تصديقي اي ميل موڪلي وئي — پنهنجو ان باڪس ڏسو.
+shop_pricing_soon	اگهه جلد ايندا
+shop_request_quote	ڪوٽيشن گهرو
+shop_add_to_cart	ڪارٽ ۾ شامل ڪريو
+shop_notify_later	پوءِ مون کي ٻڌايو
+shop_included	شامل
+shop_in_cart	{plan} توهان جي ڪارٽ ۾ آهي.
+shop_remove	هٽايو
+shop_cart_is_empty	ڪارٽ خالي آهي.
+shop_prices_unpublished	هن پراڊڪٽ لاءِ پاڻ خريد ڪرڻ وارا اگهه اڃا شايع ناهن ٿيا. ڪسٽم ڪوٽيشن گهرو يا پوءِ ٻيهر ڏسو.
+shop_cart_cleared	ڪارٽ صاف ٿي وئي.
+plan_free_title	هميشه مفت
+plan_free_blurb	توهان جي ڊوائيس تي پوري مقامي پراڊڪٽ. ڪا ڪلائوڊ فيس ناهي.
+plan_steady_blurb	لائيو ڪلائوڊ · 10 GB · گهٽ بينڊوڊٿ
+plan_swift_blurb	لائيو ڪلائوڊ · 25 GB · وچولي بينڊوڊٿ
+plan_priority_blurb	لائيو ڪلائوڊ · 50 GB · سڀ کان وڌيڪ معياري بينڊوڊٿ
+plan_custom_title	ڪسٽم
+plan_custom_blurb	طئي ٿيل ڪوٽا ۽ بينڊوڊٿ. ڪوٽيشن Steady کان گهٽ يا Priority کان وڌيڪ ٿي سگهي ٿي.
+boot_reload	ٻيهر لوڊ ڪريو
+lang_search_placeholder	{n} ٻولين ۾ ڳوليو…
+lang_search_label	ٻوليون ڳوليو
+lang_no_match	ڪا ٻولي نه ملي

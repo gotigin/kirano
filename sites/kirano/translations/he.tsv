@@ -1,0 +1,235 @@
+# Hebrew — עברית (he). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	דוגמה
+download_free	הורדה חינם
+whatsapp_for_a_demo	WhatsApp להדגמה
+free_on_android_windows_and	חינם ב-Android, ב-Windows וב-Linux.
+the_grocery_counter	דלפק המכולת
+busy_counter	דלפק עמוס
+kirano_the_grocery_counter	KIRANO · דלפק המכולת
+busy_counter_no_internet_still	דלפק עמוס. אין אינטרנט. ממשיכים לחייב.
+sell_khata_stock_and_the	מכירה, פנקס הקפה, מלאי וספר היום — על המכשירים שלכם. ספרים · מכירה · קנייה · פריטים. בלי אולם, בלי מטבח, בלי שולחנות.
+tap_the_bill_to_walk	הקישו על החשבון כדי לעבור על מכירה בדלפק
+cash_memo	קבלה במזומן
+ready	מוכן
+total	סה״כ
+tap_to_add_the_first	הקישו כדי להוסיף את הפריט הראשון
+example_grocery_lines_not_a	שורות מכולת לדוגמה, לא קופה אמיתית. Kirano הולך באותה דרך: מכירה ← סגירה ← ספר היום.
+n_2_counter_sell	2 · מכירה בדלפק
+item_quantity_pay_three_taps	פריט, כמות, תשלום — שלוש הקשות.
+upi_qr_ready	קוד UPI QR מוכן
+example_bill	חשבון לדוגמה
+search_by_name_or_short	חיפוש לפי שם או קוד קצר
+type_atta_at5_or_an	הקלידו atta, AT5 או כינוי — השורה נוחתת על החשבון.
+kg_g_pc_l_ml	ק״ג, גרם, יח׳, ליטר, מ״ל
+quantity_in_the_unit_the	כמות ביחידה שבה האריזה משתמשת; המחיר בהתאם.
+cash_upi_or_split	מזומן, UPI או פיצול
+settle_on_the_counter_the	סגרו בדלפק; ספר היום רושם את אמצעי התשלום.
+n_3_khata	3 · פנקס הקפה
+credit_without_a_crm_put	אשראי בלי CRM — רשמו בפנקס ההקפה שלהם.
+ramesh_customer	רמש · לקוח
+due_from_earlier	חוב קודם
+today_s_sale_due	+ מכירה של היום (חוב)
+balance	יתרה
+settle_later_in_parties_part	סגרו מאוחר יותר בצדדים — חלק במזומן, חלק ב-UPI, ומחקו את השורה.
+due_on_the_bill	חוב על החשבון
+what_s_left_goes_on	מה שנשאר עובר לפנקס ההקפה של הלקוח — בלי אפליקציית הנהלת חשבונות נפרדת.
+one_party_two_roles	צד אחד, שני תפקידים
+customer_ar_and_supplier_ap	חובות לקוחות וחובות לספקים חולקים את אותו ספר צדדים.
+who_when_how_much	מי, מתי, כמה
+every_credit_and_settlement_stays	כל הקפה וכל סגירה נשארות בספר היום.
+n_4_buy_stock	4 · קנייה ומלאי
+buy_from_the_wholesaler_stock	קונים מהסיטונאי — המלאי ומה שאתם חייבים מתעדכנים יחד.
+purchase_sharma_wholesale	רכישה · שרמה סיטונאות
+stock_50_kg_ap_7	מלאי +50 kg · לתשלום ₹ 7,200
+stock_12_l_ap_1	מלאי +12 L · לתשלום ₹ 1,560
+resale_stock_not_kitchen_raw	מלאי למכירה חוזרת — לא חומרי גלם למטבח. אצווה ותוקף אופציונליים בקנייה.
+buy_creates_stock	קנייה יוצרת מלאי
+receive_the_goods_the_catalogue	קבלו את הסחורה; הכמות בקטלוג עולה.
+who_we_owe	למי אנחנו חייבים
+supplier_balance_sits_on_the	יתרת הספק יושבת על אותו צד כמו פנקס ההקפה של הלקוח.
+low_stock_at_a_glance	מלאי נמוך במבט אחד
+inventory_shows_what_is_running	המלאי מראה מה עומד להיגמר לפני העומס הבא.
+n_5_day_book	5 · ספר היום
+cash_vs_upi_counted_and	מזומן מול UPI, ספורים — וההפרש בשם.
+today_s_drawer	המגירה של היום
+opening_float	קרן פתיחה
+cash_sales	+ מכירות במזומן
+upi_sales	+ מכירות ב-UPI
+cash_paid_out	− מזומן ששולם
+expected_cash	מזומן צפוי
+counted	נספר
+short	חוסר
+tenders_stay_separate	אמצעי התשלום נפרדים
+cash_and_upi_never_mix	מזומן ו-UPI לעולם לא מתערבבים לסכום מסתורי אחד.
+shift_close	סגירת משמרת
+close_the_shift_print_the	סגרו את המשמרת, הדפיסו את הדף, והתחילו את הבאה נקייה.
+gst_facing_bills	חשבונות מוכנים ל-GST
+tax_invoice_or_cash_memo	חשבונית מס או קבלה במזומן — דוח היום כולל את שתיהן.
+books_sell_buy_items_four	ספרים · מכירה · קנייה · פריטים — ארבעה מסכים, ובלי אולם מסעדה.
+n_6_internet_down	6 · האינטרנט נפל?
+the_internet_drops_the_counter	האינטרנט נופל. הדלפק ממשיך למכור.
+router_no_internet	נתב: אין אינטרנט
+main_counter_selling_and_settling	הדלפק הראשי: מוכר וסוגר
+second_till_joined_on_your	קופה שנייה: מחוברת ל-Wi-Fi שלכם
+books_live_on_the_shop	הספרים נמצאים על מכשירי החנות
+when_the_internet_drops_mid	כשהאינטרנט נופל באמצע עומס, שום דבר בדלפק לא מחכה לו.
+one_server_lan_clients	שרת אחד, לקוחות ברשת המקומית
+extra_tills_share_the_same	קופות נוספות חולקות את אותם ספרים ברשת החנות.
+n_7_free_forever_locally	7 · חינם לתמיד מקומית
+free_forever_on_your_devices	חינם לתמיד על המכשירים שלכם.
+no_per_bill_charge	אין תשלום לפי חשבון
+no_fee_per_sale_item	אין תשלום לפי מכירה, פריט, קופה או קוד PIN של עובד בהתקנה המקומית.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	אותו Kirano בטלפון שמאחורי הדלפק ובקופת המחשב השולחני.
+optional_kumkaj_cloud	Kumkaj Cloud אופציונלי
+yearly_steady_6k_swift_12k	שנתי Steady ₹6k · Swift ₹14k · Priority ₹28k לפני מס (או הצעת מחיר מותאמת). רכישה ב-/shop.
+n_8_start	8 · התחלה
+put_kirano_on_the_counter	שימו את Kirano על הדלפק.
+download_free_or_whatsapp_for	הורידו בחינם, או שלחו WhatsApp להדגמה לפי סוג החנות והעיר שלכם.
+privacy	פרטיות
+terms	תנאים
+cancellation	ביטול
+cloud_shop	חנות הענן
+account	חשבון
+chapter_counter_sell	מכירה בדלפק
+chapter_khata	פנקס הקפה
+chapter_buy_stock	קנייה ומלאי
+chapter_day_book	ספר היום
+chapter_extra_till	קופה נוספת
+chapter_offline	לא מקוון
+chapter_start	התחלה
+bill_selling	מוכרים
+bill_settle	סגירה
+bill_paid	שולם
+bill_next_item	הקישו כדי להוסיף את הפריט הבא
+bill_settle_hint	הקישו לסגירה — מזומן או UPI
+bill_cash_return	מזומן ₹ 600 · עודף ₹ 15
+bill_paid_line	שולם · ספר היום עודכן
+lan_eyebrow	6 · קופה נוספת
+lan_title	עוד קופה על ה-Wi-Fi של החנות.
+cta_installers_note	קובצי ההתקנה יעלו לכאן ברגע שכל אחד מהם יעבור התקנה על מחשב נקי. עד אז, בקשו הדגמה ב-WhatsApp.
+cta_whatsapp_soon	קו ההדגמה ב-WhatsApp ייפתח בקרוב. ההודעה שלכם תהיה: “{message}”.
+acct_page_title	חשבון — Kirano
+acct_lede	חשבון אחד לאתר ולאפליקציות — אותו טופס, בין שאתם חדשים ובין שחוזרים.
+acct_email	אימייל
+acct_name_optional	שם (לא חובה)
+acct_password	סיסמה
+acct_continue	המשך
+acct_forgot	שכחתם סיסמה?
+acct_reset_hint	נשלח קישור לאיפוס באימייל. השתמשו באותה כתובת שאיתה נרשמתם.
+acct_send_reset	שליחת קישור לאיפוס
+acct_cancel	ביטול
+acct_or_continue	או המשיכו עם
+acct_phone	טלפון
+acct_mobile	מספר נייד
+acct_send_sms	שליחת קוד SMS
+acct_sms_code	קוד SMS
+acct_sms_expired	פג תוקף ההפעלה של ה-SMS — בקשו קוד חדש.
+acct_auth_timeout	לא ניתן להתחבר לשירותי הכניסה. בדקו את החיבור לאינטרנט ורעננו את הדף.
+acct_confirm_code	אישור הקוד
+acct_signed_in	מחובר
+acct_signed_in_as	מחובר בתור
+acct_status	מצב
+acct_sign_in_methods	שיטות כניסה
+acct_cloud_username	שם משתמש בענן
+acct_plan	מסלול
+acct_resend_verify	שליחה חוזרת של אימייל אימות
+acct_sign_out	יציאה
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	סיסמה נוכחית
+acct_email_for_password	אימייל לכניסה עם סיסמה
+acct_new_password	סיסמה חדשה
+acct_confirm_new_password	אישור הסיסמה החדשה
+acct_add_way	הוספת דרך נוספת להיכנס
+acct_link_hint	קשרו כמה שיטות לאותו חשבון כדי שתוכלו לשחזר גישה אם אחת נכשלת.
+acct_link_google	קישור Google
+acct_link_microsoft	קישור Microsoft
+acct_link_github	קישור GitHub
+acct_link_phone	קישור טלפון
+acct_send_sms_link	שליחת SMS לקישור
+acct_confirm_link_phone	אישור וקישור הטלפון
+shop_page_title	חנות — Kirano
+shop_lede	מסלולי ענן שנתיים — המס מתווסף בקופה. אפליקציית Kirano המלאה על המכשירים שלכם נשארת חינם לתמיד, בלי פרסומות.
+shop_cart	עגלה
+shop_cart_empty_hint	העגלה שלכם ריקה. הוסיפו Steady, Swift או Priority.
+shop_checkout	לקופה
+shop_clear	ניקוי
+shop_checkout_hint	המעבר לקופה מכניס אתכם לחשבון ואז מתחיל את התשלום.
+acct_billing_hint	מסלולים שנתיים — שער התשלום מוסיף את המס בקופה. שימוש מקומי נשאר חינם לתמיד. מותאם אישית הוא הצעת מחיר (ייתכן שמתחת ל-Steady או מעל Priority).
+shop_cloud_plans	מסלולי ענן
+acct_federated	כניסה מאוחדת
+acct_err_invalid_email	הזינו כתובת אימייל תקינה.
+acct_err_weak_password	השתמשו בסיסמה של 6 תווים לפחות.
+acct_err_wrong_password	סיסמה שגויה.
+acct_err_invalid_credential	האימייל או הסיסמה שגויים.
+acct_err_popup_closed	חלון הכניסה נסגר.
+acct_err_popup_cancelled	הכניסה בוטלה.
+acct_err_unauthorized_domain	הדומיין הזה אינו מורשה ל-Firebase Auth.
+acct_err_method_disabled	שיטת הכניסה הזו עדיין לא הופעלה.
+acct_err_too_many	יותר מדי ניסיונות. נסו שוב מאוחר יותר.
+acct_err_phone_format	השתמשו במספר טלפון מלא עם קידומת מדינה (למשל +91…).
+acct_err_sms_code	קוד ה-SMS שגוי או שפג תוקפו.
+acct_err_no_account	אין חשבון עם האימייל הזה. המשיכו כדי ליצור חשבון, או השתמשו בשיטה אחרת.
+acct_err_recent_login	מטעמי אבטחה, היכנסו שוב ואז נסו את השינוי הזה מחדש.
+acct_err_credential_in_use	שיטת הכניסה הזו כבר בשימוש בחשבון אחר.
+acct_err_email_in_use	האימייל הזה כבר בשימוש בחשבון אחר.
+acct_err_already_linked	השיטה הזו כבר מקושרת לחשבון הזה.
+acct_err_exists_other_method	כבר קיים חשבון עם האימייל הזה שמשתמש בשיטת כניסה אחרת. היכנסו קודם בשיטה ההיא, ואז קשרו את זו מדף החשבון שלכם.
+acct_err_generic	משהו השתבש.
+acct_method_password	אימייל וסיסמה
+acct_pw_hint_change	שנו את הסיסמה. תאשרו עם הסיסמה הנוכחית.
+acct_pw_hint_add	הוסיפו סיסמה כדי שתוכלו להיכנס גם עם אימייל (שימושי אם ספק כניסה אינו זמין).
+acct_pw_change	שינוי סיסמה
+acct_pw_add	הוספת סיסמה
+acct_billing_off	החיוב עדיין לא הופעל ב-API של הענן.
+price_quote	הצעת מחיר
+price_per_year	₹{amount}/שנה לפני מס
+acct_pay_received	התשלום התקבל — המסלול שלכם מתעדכן…
+acct_pay_declined	התשלום נדחה או נכשל
+acct_pay_failed_detail	{detail}. המסלול שלכם לא השתנה.
+acct_checkout_closed	הקופה נסגרה — לא הושלם תשלום. המסלול שלכם ללא שינוי.
+acct_checkout_failed	התשלום נכשל
+acct_pay_with	תשלום באמצעות {provider}
+acct_plan_until	{plan} · עד {date}
+acct_unavailable	לא זמין
+acct_continue_hint	המשיכו עם אימייל, ספק כניסה או טלפון.
+acct_signed_in_fallback	(מחובר)
+acct_email_verified	האימייל אומת
+acct_email_unverified	האימייל עדיין לא אומת — בדקו את תיבת הדואר
+acct_signed_in_phone	מחובר באמצעות טלפון
+acct_none_listed	עדיין אין
+acct_signed_in_status	אתם מחוברים.
+acct_created	החשבון נוצר. בדקו את האימייל כדי לאמת כשתוכלו.
+acct_reset_sent	אם קיים חשבון לאימייל הזה, קישור לאיפוס בדרך. בדקו את תיבת הדואר.
+acct_another_method	שיטה אחרת
+acct_exists_via	כבר קיים חשבון ל-{email} דרך {method}. היכנסו קודם בדרך ההיא, ואז קשרו את הספק הזה מדף החשבון שלכם.
+acct_enter_current_pw	הזינו את הסיסמה הנוכחית.
+acct_relogin_retry	צאו והיכנסו שוב, ואז נסו שוב.
+acct_pw_mismatch	הסיסמה החדשה והאישור אינם תואמים.
+acct_pw_updated	הסיסמה עודכנה.
+acct_enter_email_pw	הזינו אימייל לשימוש בכניסה עם סיסמה.
+acct_pw_added	הסיסמה נוספה. עכשיו אפשר להיכנס גם עם אימייל.
+acct_method_linked	שיטת הכניסה קושרה.
+acct_phone_linked	הטלפון קושר לחשבון הזה.
+acct_verify_sent	אימייל אימות נשלח — בדקו את תיבת הדואר.
+shop_pricing_soon	מחירים בקרוב
+shop_request_quote	בקשת הצעת מחיר
+shop_add_to_cart	הוספה לעגלה
+shop_notify_later	עדכנו אותי מאוחר יותר
+shop_included	כלול
+shop_in_cart	{plan} נמצא בעגלה שלכם.
+shop_remove	הסרה
+shop_cart_is_empty	העגלה ריקה.
+shop_prices_unpublished	מחירי השירות העצמי למוצר הזה עדיין לא פורסמו. בקשו הצעת מחיר מותאמת או חזרו מאוחר יותר.
+shop_cart_cleared	העגלה רוקנה.
+plan_free_title	חינם לתמיד
+plan_free_blurb	המוצר המקומי המלא על המכשירים שלכם. בלי דמי ענן.
+plan_steady_blurb	ענן חי · 10 GB · רוחב פס נמוך יותר
+plan_swift_blurb	ענן חי · 25 GB · רוחב פס בינוני
+plan_priority_blurb	ענן חי · 50 GB · רוחב הפס הסטנדרטי הגבוה ביותר
+plan_custom_title	מותאם אישית
+plan_custom_blurb	מכסה ורוחב פס מוסכמים. הצעת המחיר עשויה להיות מתחת ל-Steady או מעל Priority.
+boot_reload	טעינה מחדש
+lang_search_placeholder	חפשו בין {n} שפות…
+lang_search_label	חיפוש שפות
+lang_no_match	אין התאמה

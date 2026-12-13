@@ -1,0 +1,235 @@
+# Slovenian — Slovenščina (sl). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Primer
+download_free	Prenesite brezplačno
+whatsapp_for_a_demo	Predstavitev prek WhatsAppa
+free_on_android_windows_and	Brezplačno za Android, Windows in Linux.
+the_grocery_counter	blagajna trgovine z živili
+busy_counter	Gneča pri blagajni
+kirano_the_grocery_counter	KIRANO · BLAGAJNA TRGOVINE Z ŽIVILI
+busy_counter_no_internet_still	Gneča pri blagajni. Brez interneta. Prodaja teče naprej.
+sell_khata_stock_and_the	Prodaja, knjiga dolžnikov, zaloga in dnevnik — na vaših lastnih napravah. Knjige · Prodaja · Nakup · Artikli. Brez jedilnice, brez kuhinje, brez miz.
+tap_the_bill_to_walk	Tapnite račun in pojdite skozi prodajo pri blagajni
+cash_memo	Gotovinski račun
+ready	Pripravljeno
+total	Skupaj
+tap_to_add_the_first	Tapnite, da dodate prvi artikel
+example_grocery_lines_not_a	Primer vrstic iz trgovine z živili, ne prava blagajna. Kirano gre po isti poti: prodaja → obračun → dnevnik.
+n_2_counter_sell	2 · PRODAJA PRI BLAGAJNI
+item_quantity_pay_three_taps	Artikel, količina, plačilo — trije dotiki.
+upi_qr_ready	QR za UPI pripravljen
+example_bill	Primer računa
+search_by_name_or_short	Iščite po imenu ali kratki kodi
+type_atta_at5_or_an	Vpišite atta, AT5 ali vzdevek — vrstica pristane na računu.
+kg_g_pc_l_ml	kg, g, kos, l, ml
+quantity_in_the_unit_the	Količina v enoti pakiranja; cena sledi.
+cash_upi_or_split	Gotovina, UPI ali razdeljeno
+settle_on_the_counter_the	Obračunajte pri blagajni; dnevnik zabeleži način plačila.
+n_3_khata	3 · KNJIGA DOLŽNIKOV
+credit_without_a_crm_put	Kredit brez CRM — zapišite ga v njihovo knjigo dolžnikov.
+ramesh_customer	Ramesh · Kupec
+due_from_earlier	Prejšnji dolg
+today_s_sale_due	+ današnja prodaja (na dolg)
+balance	Saldo
+settle_later_in_parties_part	Poravnajte pozneje v Partnerjih — del v gotovini, del prek UPI, in vrstica je na ničli.
+due_on_the_bill	Dolg na računu
+what_s_left_goes_on	Ostanek gre v knjigo dolžnikov kupca — brez ločene računovodske aplikacije.
+one_party_two_roles	En partner, dve vlogi
+customer_ar_and_supplier_ap	Terjatve do kupcev in obveznosti do dobaviteljev si delijo isto knjigo partnerjev.
+who_when_how_much	Kdo, kdaj, koliko
+every_credit_and_settlement_stays	Vsak kredit in vsaka poravnava ostaneta v dnevniku.
+n_4_buy_stock	4 · NAKUP IN ZALOGA
+buy_from_the_wholesaler_stock	Kupujte pri veletrgovcu — zaloga in to, kar dolgujete, se posodobita skupaj.
+purchase_sharma_wholesale	Nakup · Sharma veleprodaja
+stock_50_kg_ap_7	Zaloga +50 kg · Za plačilo ₹ 7.200
+stock_12_l_ap_1	Zaloga +12 L · Za plačilo ₹ 1.560
+resale_stock_not_kitchen_raw	Blago za preprodajo — ne kuhinjske surovine. Serija in rok uporabe pri nakupu po želji.
+buy_creates_stock	Nakup ustvari zalogo
+receive_the_goods_the_catalogue	Prevzemite blago; količina v katalogu naraste.
+who_we_owe	Komu dolgujemo
+supplier_balance_sits_on_the	Saldo dobavitelja je pri istem partnerju kot knjiga dolžnikov kupca.
+low_stock_at_a_glance	Nizka zaloga na prvi pogled
+inventory_shows_what_is_running	Zaloga pokaže, kaj zmanjkuje, še pred naslednjo gnečo.
+n_5_day_book	5 · DNEVNIK
+cash_vs_upi_counted_and	Gotovina in UPI preštete posebej — razlika pa poimenovana.
+today_s_drawer	Današnji predal
+opening_float	Začetni polog
+cash_sales	+ gotovinska prodaja
+upi_sales	+ prodaja prek UPI
+cash_paid_out	− izplačana gotovina
+expected_cash	Pričakovana gotovina
+counted	Prešteto
+short	Primanjkljaj
+tenders_stay_separate	Načini plačila ostanejo ločeni
+cash_and_upi_never_mix	Gotovina in UPI se nikoli ne pomešata v eno skrivnostno vsoto.
+shift_close	Zaključek izmene
+close_the_shift_print_the	Zaključite izmeno, natisnite poročilo, naslednjo začnite na novo.
+gst_facing_bills	Računi v skladu z GST
+tax_invoice_or_cash_memo	Davčni račun ali gotovinski račun — dnevno poročilo vsebuje oba.
+books_sell_buy_items_four	Knjige · Prodaja · Nakup · Artikli — štirje zasloni in nobene restavracijske jedilnice.
+n_6_internet_down	6 · NI INTERNETA?
+the_internet_drops_the_counter	Internet izpade. Blagajna prodaja naprej.
+router_no_internet	Usmerjevalnik: ni interneta
+main_counter_selling_and_settling	Glavna blagajna: prodaja in obračunava
+second_till_joined_on_your	Druga blagajna: povezana v vaše lastno omrežje Wi-Fi
+books_live_on_the_shop	Knjige so na napravah trgovine
+when_the_internet_drops_mid	Ko internet sredi gneče izpade, pri blagajni nič ne čaka nanj.
+one_server_lan_clients	En strežnik, odjemalci LAN
+extra_tills_share_the_same	Dodatne blagajne si prek omrežja trgovine delijo iste knjige.
+n_7_free_forever_locally	7 · LOKALNO ZA VEDNO BREZPLAČNO
+free_forever_on_your_devices	Za vedno brezplačno na vaših napravah.
+no_per_bill_charge	Brez plačila na račun
+no_fee_per_sale_item	Brez plačila na prodajo, artikel, blagajno ali PIN zaposlenega pri lokalni namestitvi.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Isti Kirano na telefonu za pultom in na namizni blagajni.
+optional_kumkaj_cloud	Neobvezni Kumkaj Cloud
+yearly_steady_6k_swift_12k	Letno Steady ₹6k · Swift ₹14k · Priority ₹28k brez davka (ali ponudba po meri). Nakup na /shop.
+n_8_start	8 · ZAČNITE
+put_kirano_on_the_counter	Postavite Kirano na blagajno.
+download_free_or_whatsapp_for	Prenesite brezplačno ali pišite na WhatsApp za predstavitev glede na vrsto vaše trgovine in mesto.
+privacy	Zasebnost
+terms	Pogoji
+cancellation	Odpoved
+cloud_shop	Trgovina v oblaku
+account	Moj račun
+chapter_counter_sell	Prodaja pri blagajni
+chapter_khata	Knjiga dolžnikov
+chapter_buy_stock	Nakup in zaloga
+chapter_day_book	Dnevnik
+chapter_extra_till	Dodatna blagajna
+chapter_offline	Brez interneta
+chapter_start	Začetek
+bill_selling	Prodaja poteka
+bill_settle	Obračunaj
+bill_paid	Plačano
+bill_next_item	Tapnite, da dodate naslednji artikel
+bill_settle_hint	Tapnite za obračun — gotovina ali UPI
+bill_cash_return	Gotovina ₹ 600 · vračilo ₹ 15
+bill_paid_line	Plačano · dnevnik posodobljen
+lan_eyebrow	6 · DODATNA BLAGAJNA
+lan_title	Še ena blagajna v omrežju Wi-Fi trgovine.
+cta_installers_note	Namestitveni paketi bodo tukaj, ko vsak opravi namestitev na čistem računalniku. Do takrat prosite za predstavitev na WhatsAppu.
+cta_whatsapp_soon	Linija za predstavitve na WhatsAppu se kmalu odpre. Vaše sporočilo se bo glasilo: »{message}«.
+acct_page_title	Račun — Kirano
+acct_lede	En račun za spletno mesto in aplikacije — isti obrazec za nove in tiste, ki se vračajo.
+acct_email	E-pošta
+acct_name_optional	Ime (neobvezno)
+acct_password	Geslo
+acct_continue	Nadaljuj
+acct_forgot	Ste pozabili geslo?
+acct_reset_hint	Po e-pošti vam bomo poslali povezavo za ponastavitev. Uporabite naslov, s katerim ste se registrirali.
+acct_send_reset	Pošlji povezavo za ponastavitev
+acct_cancel	Prekliči
+acct_or_continue	ali nadaljujte prek
+acct_phone	Telefon
+acct_mobile	Mobilna številka
+acct_send_sms	Pošlji kodo SMS
+acct_sms_code	Koda SMS
+acct_sms_expired	Seja SMS je potekla — zahtevajte novo kodo.
+acct_auth_timeout	Storitve za prijavo niso dosegljive. Preverite povezavo in osvežite stran.
+acct_confirm_code	Potrdi kodo
+acct_signed_in	Prijavljeni ste
+acct_signed_in_as	Prijavljeni račun
+acct_status	Stanje
+acct_sign_in_methods	Načini prijave
+acct_cloud_username	Uporabniško ime v oblaku
+acct_plan	Paket
+acct_resend_verify	Znova pošlji potrditveno e-pošto
+acct_sign_out	Odjava
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Trenutno geslo
+acct_email_for_password	E-pošta za prijavo z geslom
+acct_new_password	Novo geslo
+acct_confirm_new_password	Potrdite novo geslo
+acct_add_way	Dodajte drug način prijave
+acct_link_hint	Povežite načine z istim računom, da lahko obnovite dostop, če eden odpove.
+acct_link_google	Poveži Google
+acct_link_microsoft	Poveži Microsoft
+acct_link_github	Poveži GitHub
+acct_link_phone	Poveži telefon
+acct_send_sms_link	Pošlji SMS za povezavo
+acct_confirm_link_phone	Potrdi in poveži telefon
+shop_page_title	Trgovina — Kirano
+shop_lede	Letni paketi v oblaku — davek se doda ob plačilu. Celotna aplikacija Kirano na vaših lastnih napravah ostane za vedno brezplačna in brez oglasov.
+shop_cart	Košarica
+shop_cart_empty_hint	Košarica je prazna. Dodajte Steady, Swift ali Priority.
+shop_checkout	Na blagajno
+shop_clear	Izprazni
+shop_checkout_hint	Blagajna vas najprej prijavi v račun, nato začne plačilo.
+acct_billing_hint	Letni paketi — davek doda plačilni prehod ob plačilu. Lokalna uporaba ostane za vedno brezplačna. Po meri je ponudba (lahko je pod Steady ali nad Priority).
+shop_cloud_plans	Paketi v oblaku
+acct_federated	Federirana prijava
+acct_err_invalid_email	Vnesite veljaven e-poštni naslov.
+acct_err_weak_password	Uporabite geslo z vsaj 6 znaki.
+acct_err_wrong_password	Napačno geslo.
+acct_err_invalid_credential	Napačna e-pošta ali geslo.
+acct_err_popup_closed	Okno za prijavo je bilo zaprto.
+acct_err_popup_cancelled	Prijava je bila preklicana.
+acct_err_unauthorized_domain	Ta domena ni pooblaščena za Firebase Auth.
+acct_err_method_disabled	Ta način prijave še ni vklopljen.
+acct_err_too_many	Preveč poskusov. Poskusite pozneje.
+acct_err_phone_format	Uporabite celotno telefonsko številko s kodo države (npr. +91…).
+acct_err_sms_code	Ta koda SMS je napačna ali je potekla.
+acct_err_no_account	Računa s to e-pošto ni. Nadaljujte, da ga ustvarite, ali uporabite drug način.
+acct_err_recent_login	Zaradi varnosti se znova prijavite, nato ponovite to spremembo.
+acct_err_credential_in_use	Ta način prijave že uporablja drug račun.
+acct_err_email_in_use	To e-pošto že uporablja drug račun.
+acct_err_already_linked	Ta način je že povezan s tem računom.
+acct_err_exists_other_method	S to e-pošto že obstaja račun z drugim načinom prijave. Najprej se prijavite s tem načinom, nato povežite tega na strani računa.
+acct_err_generic	Nekaj je šlo narobe.
+acct_method_password	E-pošta in geslo
+acct_pw_hint_change	Spremenite geslo. Potrdili ga boste s trenutnim.
+acct_pw_hint_add	Dodajte geslo, da se boste lahko prijavili tudi z e-pošto (koristno, če ponudnik ni na voljo).
+acct_pw_change	Spremeni geslo
+acct_pw_add	Dodaj geslo
+acct_billing_off	Obračun v API-ju oblaka še ni vklopljen.
+price_quote	Ponudba
+price_per_year	₹{amount}/leto brez davka
+acct_pay_received	Plačilo prejeto — osvežujemo vaš paket…
+acct_pay_declined	Plačilo je bilo zavrnjeno ali ni uspelo
+acct_pay_failed_detail	{detail}. Vaš paket se ni spremenil.
+acct_checkout_closed	Blagajna zaprta — plačilo ni bilo dokončano. Paket je nespremenjen.
+acct_checkout_failed	Plačilo ni uspelo
+acct_pay_with	Plačaj prek {provider}
+acct_plan_until	{plan} · do {date}
+acct_unavailable	Ni na voljo
+acct_continue_hint	Nadaljujte z e-pošto, prek ponudnika ali s telefonom.
+acct_signed_in_fallback	(prijavljeni)
+acct_email_verified	E-pošta potrjena
+acct_email_unverified	E-pošta še ni potrjena — preverite prejeto pošto
+acct_signed_in_phone	Prijavljeni s telefonom
+acct_none_listed	Zaenkrat nič
+acct_signed_in_status	Prijavljeni ste.
+acct_created	Račun je ustvarjen. Ko utegnete, ga potrdite prek e-pošte.
+acct_reset_sent	Če za to e-pošto obstaja račun, je povezava za ponastavitev na poti. Preverite prejeto pošto.
+acct_another_method	drug način
+acct_exists_via	Račun za {email} že obstaja prek {method}. Najprej se prijavite na ta način, nato povežite tega ponudnika na strani računa.
+acct_enter_current_pw	Vnesite trenutno geslo.
+acct_relogin_retry	Odjavite se in znova prijavite, nato poskusite ponovno.
+acct_pw_mismatch	Novo geslo in potrditev se ne ujemata.
+acct_pw_updated	Geslo je posodobljeno.
+acct_enter_email_pw	Vnesite e-pošto za prijavo z geslom.
+acct_pw_added	Geslo je dodano. Zdaj se lahko prijavite tudi z e-pošto.
+acct_method_linked	Način prijave je povezan.
+acct_phone_linked	Telefon je povezan s tem računom.
+acct_verify_sent	Potrditvena e-pošta poslana — preverite prejeto pošto.
+shop_pricing_soon	Cene kmalu
+shop_request_quote	Zahtevaj ponudbo
+shop_add_to_cart	Dodaj v košarico
+shop_notify_later	Obvesti me pozneje
+shop_included	Vključeno
+shop_in_cart	{plan} je v vaši košarici.
+shop_remove	Odstrani
+shop_cart_is_empty	Košarica je prazna.
+shop_prices_unpublished	Cene za samostojni nakup tega izdelka še niso objavljene. Zahtevajte ponudbo po meri ali se vrnite pozneje.
+shop_cart_cleared	Košarica je izpraznjena.
+plan_free_title	Za vedno brezplačno
+plan_free_blurb	Celoten lokalni izdelek na vaših napravah. Brez plačila za oblak.
+plan_steady_blurb	Živi oblak · 10 GB · nižja pasovna širina
+plan_swift_blurb	Živi oblak · 25 GB · srednja pasovna širina
+plan_priority_blurb	Živi oblak · 50 GB · najvišja standardna pasovna širina
+plan_custom_title	Po meri
+plan_custom_blurb	Dogovorjena kvota in pasovna širina. Ponudba je lahko pod Steady ali nad Priority.
+boot_reload	Znova naloži
+lang_search_placeholder	Preiščite {n} jezikov…
+lang_search_label	Iskanje jezikov
+lang_no_match	Noben jezik ne ustreza

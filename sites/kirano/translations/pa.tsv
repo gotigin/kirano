@@ -1,0 +1,235 @@
+# Punjabi — ਪੰਜਾਬੀ (pa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ਮਿਸਾਲ
+download_free	ਮੁਫ਼ਤ ਡਾਊਨਲੋਡ ਕਰੋ
+whatsapp_for_a_demo	ਡੈਮੋ ਲਈ WhatsApp ਕਰੋ
+free_on_android_windows_and	Android, Windows ਅਤੇ Linux ਉੱਤੇ ਮੁਫ਼ਤ।
+the_grocery_counter	ਕਰਿਆਨਾ ਕਾਊਂਟਰ
+busy_counter	ਭੀੜ ਵਾਲਾ ਕਾਊਂਟਰ
+kirano_the_grocery_counter	KIRANO · ਕਰਿਆਨਾ ਕਾਊਂਟਰ
+busy_counter_no_internet_still	ਕਾਊਂਟਰ ਉੱਤੇ ਭੀੜ। ਇੰਟਰਨੈੱਟ ਨਹੀਂ। ਬਿਲਿੰਗ ਫਿਰ ਵੀ ਚਾਲੂ।
+sell_khata_stock_and_the	ਵਿਕਰੀ, ਖਾਤਾ, ਸਟਾਕ ਅਤੇ ਰੋਜ਼ ਬਹੀ — ਤੁਹਾਡੇ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ। ਰੋਜ਼ ਬਹੀ · ਵਿਕਰੀ · ਖਰੀਦ · ਆਈਟਮ। ਨਾ ਫ਼ਲੋਰ, ਨਾ ਰਸੋਈ, ਨਾ ਮੇਜ਼।
+tap_the_bill_to_walk	ਕਾਊਂਟਰ ਦੀ ਇੱਕ ਵਿਕਰੀ ਵੇਖਣ ਲਈ ਬਿੱਲ ਉੱਤੇ ਟੈਪ ਕਰੋ
+cash_memo	ਕੈਸ਼ ਮੀਮੋ
+ready	ਤਿਆਰ
+total	ਕੁੱਲ
+tap_to_add_the_first	ਪਹਿਲੀ ਆਈਟਮ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ
+example_grocery_lines_not_a	ਮਿਸਾਲੀ ਕਰਿਆਨਾ ਲਾਈਨਾਂ, ਅਸਲੀ ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਨਹੀਂ। Kirano ਵੀ ਇਹੀ ਰਾਹ ਫੜਦਾ ਹੈ: ਵਿਕਰੀ → ਹਿਸਾਬ → ਰੋਜ਼ ਬਹੀ।
+n_2_counter_sell	2 · ਕਾਊਂਟਰ ਵਿਕਰੀ
+item_quantity_pay_three_taps	ਆਈਟਮ, ਮਾਤਰਾ, ਭੁਗਤਾਨ — ਤਿੰਨ ਟੈਪ।
+upi_qr_ready	UPI QR ਤਿਆਰ
+example_bill	ਮਿਸਾਲੀ ਬਿੱਲ
+search_by_name_or_short	ਨਾਂ ਜਾਂ ਛੋਟੇ ਕੋਡ ਨਾਲ ਖੋਜੋ
+type_atta_at5_or_an	ਆਟਾ, AT5 ਜਾਂ ਕੋਈ ਉਪਨਾਮ ਲਿਖੋ — ਲਾਈਨ ਬਿੱਲ ਉੱਤੇ ਆ ਜਾਂਦੀ ਹੈ।
+kg_g_pc_l_ml	ਕਿਲੋ, ਗ੍ਰਾਮ, ਨਗ, ਲੀਟਰ, ਮਿ.ਲੀ.
+quantity_in_the_unit_the	ਮਾਤਰਾ ਉਸੇ ਇਕਾਈ ਵਿੱਚ ਜੋ ਪੈਕੇਟ ਉੱਤੇ ਹੈ; ਕੀਮਤ ਆਪਣੇ-ਆਪ।
+cash_upi_or_split	ਨਕਦ, UPI ਜਾਂ ਵੰਡ ਕੇ
+settle_on_the_counter_the	ਕਾਊਂਟਰ ਉੱਤੇ ਹੀ ਹਿਸਾਬ ਨਿਬੇੜੋ; ਰੋਜ਼ ਬਹੀ ਭੁਗਤਾਨ ਦਾ ਤਰੀਕਾ ਦਰਜ ਕਰਦੀ ਹੈ।
+n_3_khata	3 · ਖਾਤਾ
+credit_without_a_crm_put	CRM ਤੋਂ ਬਿਨਾਂ ਉਧਾਰ — ਉਨ੍ਹਾਂ ਦੇ ਖਾਤੇ ਵਿੱਚ ਲਿਖ ਦਿਓ।
+ramesh_customer	ਰਮੇਸ਼ · ਗਾਹਕ
+due_from_earlier	ਪਿਛਲਾ ਬਕਾਇਆ
+today_s_sale_due	+ ਅੱਜ ਦੀ ਵਿਕਰੀ (ਉਧਾਰ)
+balance	ਬਾਕੀ
+settle_later_in_parties_part	ਬਾਅਦ ਵਿੱਚ ਪਾਰਟੀਆਂ ਵਿੱਚ ਹਿਸਾਬ ਨਿਬੇੜੋ — ਕੁਝ ਨਕਦ, ਕੁਝ UPI, ਲਾਈਨ ਸਾਫ਼।
+due_on_the_bill	ਬਿੱਲ ਉੱਤੇ ਉਧਾਰ
+what_s_left_goes_on	ਜੋ ਬਚਦਾ ਹੈ ਉਹ ਗਾਹਕ ਦੇ ਖਾਤੇ ਵਿੱਚ ਜਾਂਦਾ ਹੈ — ਵੱਖਰੀ ਲੇਜਰ ਐਪ ਦੀ ਲੋੜ ਨਹੀਂ।
+one_party_two_roles	ਇੱਕ ਪਾਰਟੀ, ਦੋ ਭੂਮਿਕਾਵਾਂ
+customer_ar_and_supplier_ap	ਗਾਹਕ ਤੋਂ ਲੈਣਾ (AR) ਅਤੇ ਸਪਲਾਇਰ ਨੂੰ ਦੇਣਾ (AP) ਇੱਕੋ ਪਾਰਟੀ ਵਹੀ ਵਿੱਚ।
+who_when_how_much	ਕਿਸ ਨੇ, ਕਦੋਂ, ਕਿੰਨਾ
+every_credit_and_settlement_stays	ਹਰ ਉਧਾਰ ਅਤੇ ਹਰ ਨਿਬੇੜਾ ਰੋਜ਼ ਬਹੀ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।
+n_4_buy_stock	4 · ਖਰੀਦ ਅਤੇ ਸਟਾਕ
+buy_from_the_wholesaler_stock	ਥੋਕ ਵਪਾਰੀ ਤੋਂ ਖਰੀਦੋ — ਸਟਾਕ ਅਤੇ ਤੁਸੀਂ ਕਿਸ ਦੇ ਦੇਣਦਾਰ ਹੋ, ਦੋਵੇਂ ਇਕੱਠੇ ਅੱਪਡੇਟ ਹੁੰਦੇ ਹਨ।
+purchase_sharma_wholesale	ਖਰੀਦ · ਸ਼ਰਮਾ ਹੋਲਸੇਲ
+stock_50_kg_ap_7	ਸਟਾਕ +50 kg · ਦੇਣਯੋਗ ₹ 7,200
+stock_12_l_ap_1	ਸਟਾਕ +12 L · ਦੇਣਯੋਗ ₹ 1,560
+resale_stock_not_kitchen_raw	ਦੁਬਾਰਾ ਵੇਚਣ ਵਾਲਾ ਸਟਾਕ — ਰਸੋਈ ਦਾ ਕੱਚਾ ਮਾਲ ਨਹੀਂ। ਖਰੀਦ ਉੱਤੇ ਬੈਚ ਅਤੇ ਮਿਆਦ ਵਿਕਲਪਿਕ।
+buy_creates_stock	ਖਰੀਦ ਨਾਲ ਸਟਾਕ ਬਣਦਾ ਹੈ
+receive_the_goods_the_catalogue	ਮਾਲ ਆਉਣ ਉੱਤੇ ਕੈਟਾਲਾਗ ਦੀ ਮਾਤਰਾ ਵਧਦੀ ਹੈ।
+who_we_owe	ਅਸੀਂ ਕਿਸ ਦੇ ਦੇਣਦਾਰ ਹਾਂ
+supplier_balance_sits_on_the	ਸਪਲਾਇਰ ਦਾ ਬਕਾਇਆ ਉਸੇ ਪਾਰਟੀ ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ ਜਿਸ ਉੱਤੇ ਗਾਹਕ ਦਾ ਖਾਤਾ।
+low_stock_at_a_glance	ਘੱਟ ਸਟਾਕ ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ
+inventory_shows_what_is_running	ਸਟਾਕ ਦੱਸਦਾ ਹੈ ਕਿ ਅਗਲੀ ਭੀੜ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਮੁੱਕ ਰਿਹਾ ਹੈ।
+n_5_day_book	5 · ਰੋਜ਼ ਬਹੀ
+cash_vs_upi_counted_and	ਨਕਦ ਬਨਾਮ UPI, ਗਿਣਿਆ — ਅਤੇ ਫ਼ਰਕ ਸਾਫ਼ ਦੱਸਿਆ।
+today_s_drawer	ਅੱਜ ਦਾ ਗੱਲਾ
+opening_float	ਸ਼ੁਰੂਆਤੀ ਨਕਦੀ
+cash_sales	+ ਨਕਦ ਵਿਕਰੀ
+upi_sales	+ UPI ਵਿਕਰੀ
+cash_paid_out	− ਦਿੱਤੀ ਨਕਦੀ
+expected_cash	ਉਮੀਦ ਕੀਤੀ ਨਕਦੀ
+counted	ਗਿਣਿਆ
+short	ਘੱਟ
+tenders_stay_separate	ਭੁਗਤਾਨ ਦੇ ਤਰੀਕੇ ਵੱਖਰੇ ਰਹਿੰਦੇ ਹਨ
+cash_and_upi_never_mix	ਨਕਦ ਅਤੇ UPI ਕਦੇ ਕਿਸੇ ਰਹੱਸਮਈ ਜੋੜ ਵਿੱਚ ਨਹੀਂ ਰਲਦੇ।
+shift_close	ਸ਼ਿਫ਼ਟ ਬੰਦ
+close_the_shift_print_the	ਸ਼ਿਫ਼ਟ ਬੰਦ ਕਰੋ, ਪਰਚੀ ਛਾਪੋ, ਅਗਲੀ ਸਾਫ਼ ਸ਼ੁਰੂ ਕਰੋ।
+gst_facing_bills	GST ਵਾਲੇ ਬਿੱਲ
+tax_invoice_or_cash_memo	ਟੈਕਸ ਇਨਵੌਇਸ ਜਾਂ ਕੈਸ਼ ਮੀਮੋ — ਦਿਨ ਦੀ ਰਿਪੋਰਟ ਵਿੱਚ ਦੋਵੇਂ।
+books_sell_buy_items_four	ਰੋਜ਼ ਬਹੀ · ਵਿਕਰੀ · ਖਰੀਦ · ਆਈਟਮ — ਚਾਰ ਸਕ੍ਰੀਨਾਂ, ਅਤੇ ਕੋਈ ਰੈਸਟੋਰੈਂਟ ਫ਼ਲੋਰ ਨਹੀਂ।
+n_6_internet_down	6 · ਇੰਟਰਨੈੱਟ ਬੰਦ?
+the_internet_drops_the_counter	ਇੰਟਰਨੈੱਟ ਚਲਾ ਜਾਂਦਾ ਹੈ। ਕਾਊਂਟਰ ਵੇਚਦਾ ਰਹਿੰਦਾ ਹੈ।
+router_no_internet	ਰਾਊਟਰ: ਇੰਟਰਨੈੱਟ ਨਹੀਂ
+main_counter_selling_and_settling	ਮੁੱਖ ਕਾਊਂਟਰ: ਵਿਕਰੀ ਅਤੇ ਹਿਸਾਬ ਜਾਰੀ
+second_till_joined_on_your	ਦੂਜਾ ਬਿਲਿੰਗ ਕਾਊਂਟਰ: ਤੁਹਾਡੇ ਆਪਣੇ Wi-Fi ਉੱਤੇ ਜੁੜਿਆ
+books_live_on_the_shop	ਵਹੀ-ਖਾਤੇ ਦੁਕਾਨ ਦੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ
+when_the_internet_drops_mid	ਭੀੜ ਦੇ ਵਿਚਕਾਰ ਇੰਟਰਨੈੱਟ ਚਲਾ ਜਾਵੇ ਤਾਂ ਕਾਊਂਟਰ ਉੱਤੇ ਕੁਝ ਵੀ ਉਸ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਦਾ।
+one_server_lan_clients	ਇੱਕ ਸਰਵਰ, LAN ਕਲਾਇੰਟ
+extra_tills_share_the_same	ਵਾਧੂ ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਦੁਕਾਨ ਦੇ ਨੈੱਟਵਰਕ ਉੱਤੇ ਉਹੀ ਵਹੀ-ਖਾਤੇ ਸਾਂਝੇ ਕਰਦੇ ਹਨ।
+n_7_free_forever_locally	7 · ਲੋਕਲ ਉੱਤੇ ਸਦਾ ਲਈ ਮੁਫ਼ਤ
+free_forever_on_your_devices	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਦਾ ਲਈ ਮੁਫ਼ਤ।
+no_per_bill_charge	ਪ੍ਰਤੀ ਬਿੱਲ ਕੋਈ ਖਰਚਾ ਨਹੀਂ
+no_fee_per_sale_item	ਲੋਕਲ ਇੰਸਟਾਲ ਉੱਤੇ ਵਿਕਰੀ, ਆਈਟਮ, ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਜਾਂ ਸਟਾਫ਼ PIN ਉੱਤੇ ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	ਕਾਊਂਟਰ ਪਿੱਛੇ ਵਾਲੇ ਫ਼ੋਨ ਅਤੇ ਡੈਸਕਟਾਪ ਬਿਲਿੰਗ ਕਾਊਂਟਰ ਉੱਤੇ ਉਹੀ Kirano।
+optional_kumkaj_cloud	ਵਿਕਲਪਿਕ Kumkaj Cloud
+yearly_steady_6k_swift_12k	ਸਾਲਾਨਾ Steady ₹6k · Swift ₹14k · Priority ₹28k, ਟੈਕਸ ਤੋਂ ਬਿਨਾਂ (ਜਾਂ ਕਸਟਮ ਕੋਟੇਸ਼ਨ)। /shop ਉੱਤੇ ਖਰੀਦੋ।
+n_8_start	8 · ਸ਼ੁਰੂ ਕਰੋ
+put_kirano_on_the_counter	Kirano ਨੂੰ ਕਾਊਂਟਰ ਉੱਤੇ ਲਿਆਓ।
+download_free_or_whatsapp_for	ਮੁਫ਼ਤ ਡਾਊਨਲੋਡ ਕਰੋ, ਜਾਂ ਆਪਣੀ ਦੁਕਾਨ ਦੀ ਕਿਸਮ ਅਤੇ ਸ਼ਹਿਰ ਦੱਸ ਕੇ ਪੂਰੇ ਡੈਮੋ ਲਈ WhatsApp ਕਰੋ।
+privacy	ਪਰਦੇਦਾਰੀ
+terms	ਸ਼ਰਤਾਂ
+cancellation	ਰੱਦ ਕਰਨ ਦੀ ਨੀਤੀ
+cloud_shop	ਕਲਾਊਡ ਸ਼ਾਪ
+account	ਖਾਤਾ
+chapter_counter_sell	ਕਾਊਂਟਰ ਵਿਕਰੀ
+chapter_khata	ਖਾਤਾ
+chapter_buy_stock	ਖਰੀਦ ਅਤੇ ਸਟਾਕ
+chapter_day_book	ਰੋਜ਼ ਬਹੀ
+chapter_extra_till	ਵਾਧੂ ਬਿਲਿੰਗ ਕਾਊਂਟਰ
+chapter_offline	ਆਫ਼ਲਾਈਨ
+chapter_start	ਸ਼ੁਰੂ ਕਰੋ
+bill_selling	ਵਿਕਰੀ ਜਾਰੀ
+bill_settle	ਭੁਗਤਾਨ
+bill_paid	ਭੁਗਤਾਨ ਹੋਇਆ
+bill_next_item	ਅਗਲੀ ਆਈਟਮ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ
+bill_settle_hint	ਭੁਗਤਾਨ ਲਈ ਟੈਪ ਕਰੋ — ਨਕਦ ਜਾਂ UPI
+bill_cash_return	ਨਕਦ ₹ 600 · ਵਾਪਸ ₹ 15
+bill_paid_line	ਭੁਗਤਾਨ ਹੋਇਆ · ਰੋਜ਼ ਬਹੀ ਅੱਪਡੇਟ
+lan_eyebrow	6 · ਵਾਧੂ ਬਿਲਿੰਗ ਕਾਊਂਟਰ
+lan_title	ਦੁਕਾਨ ਦੇ Wi-Fi ਉੱਤੇ ਇੱਕ ਹੋਰ ਬਿਲਿੰਗ ਕਾਊਂਟਰ।
+cta_installers_note	ਹਰ ਇੰਸਟਾਲਰ ਸਾਫ਼ ਮਸ਼ੀਨ ਉੱਤੇ ਇੰਸਟਾਲ ਦੀ ਜਾਂਚ ਪਾਸ ਕਰਦੇ ਹੀ ਇੱਥੇ ਆਵੇਗਾ। ਉਦੋਂ ਤੱਕ WhatsApp ਉੱਤੇ ਡੈਮੋ ਮੰਗੋ।
+cta_whatsapp_soon	WhatsApp ਡੈਮੋ ਲਾਈਨ ਜਲਦੀ ਖੁੱਲ੍ਹੇਗੀ। ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਇਹ ਹੋਵੇਗਾ: “{message}”।
+acct_page_title	ਖਾਤਾ — Kirano
+acct_lede	ਸਾਈਟ ਅਤੇ ਐਪਾਂ ਲਈ ਇੱਕੋ ਖਾਤਾ — ਨਵੇਂ ਹੋਵੋ ਜਾਂ ਵਾਪਸ ਆਏ, ਫ਼ਾਰਮ ਉਹੀ।
+acct_email	ਈਮੇਲ
+acct_name_optional	ਨਾਂ (ਵਿਕਲਪਿਕ)
+acct_password	ਪਾਸਵਰਡ
+acct_continue	ਅੱਗੇ ਵਧੋ
+acct_forgot	ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?
+acct_reset_hint	ਅਸੀਂ ਰੀਸੈੱਟ ਲਿੰਕ ਈਮੇਲ ਕਰਾਂਗੇ। ਉਹੀ ਪਤਾ ਵਰਤੋ ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਸਾਈਨ ਅੱਪ ਕੀਤਾ ਸੀ।
+acct_send_reset	ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜੋ
+acct_cancel	ਰੱਦ
+acct_or_continue	ਜਾਂ ਇਸ ਨਾਲ ਅੱਗੇ ਵਧੋ
+acct_phone	ਫ਼ੋਨ
+acct_mobile	ਮੋਬਾਈਲ ਨੰਬਰ
+acct_send_sms	SMS ਕੋਡ ਭੇਜੋ
+acct_sms_code	SMS ਕੋਡ
+acct_sms_expired	SMS ਸੈਸ਼ਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ — ਨਵਾਂ ਕੋਡ ਮੰਗੋ।
+acct_auth_timeout	ਸਾਈਨ-ਇਨ ਸੇਵਾਵਾਂ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਪੰਨਾ ਤਾਜ਼ਾ ਕਰੋ।
+acct_confirm_code	ਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ
+acct_signed_in	ਸਾਈਨ ਇਨ ਹੈ
+acct_signed_in_as	ਸਾਈਨ ਇਨ ਕੀਤਾ ਖਾਤਾ
+acct_status	ਸਥਿਤੀ
+acct_sign_in_methods	ਸਾਈਨ-ਇਨ ਦੇ ਤਰੀਕੇ
+acct_cloud_username	ਕਲਾਊਡ ਯੂਜ਼ਰਨੇਮ
+acct_plan	ਪਲਾਨ
+acct_resend_verify	ਪੁਸ਼ਟੀ ਈਮੇਲ ਦੁਬਾਰਾ ਭੇਜੋ
+acct_sign_out	ਸਾਈਨ ਆਊਟ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	ਮੌਜੂਦਾ ਪਾਸਵਰਡ
+acct_email_for_password	ਪਾਸਵਰਡ ਸਾਈਨ-ਇਨ ਲਈ ਈਮੇਲ
+acct_new_password	ਨਵਾਂ ਪਾਸਵਰਡ
+acct_confirm_new_password	ਨਵੇਂ ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ
+acct_add_way	ਸਾਈਨ ਇਨ ਦਾ ਇੱਕ ਹੋਰ ਤਰੀਕਾ ਜੋੜੋ
+acct_link_hint	ਤਰੀਕਿਆਂ ਨੂੰ ਇੱਕੋ ਖਾਤੇ ਨਾਲ ਜੋੜੋ, ਤਾਂ ਜੋ ਇੱਕ ਨਾ ਚੱਲੇ ਤਾਂ ਵੀ ਪਹੁੰਚ ਵਾਪਸ ਮਿਲ ਸਕੇ।
+acct_link_google	Google ਜੋੜੋ
+acct_link_microsoft	Microsoft ਜੋੜੋ
+acct_link_github	GitHub ਜੋੜੋ
+acct_link_phone	ਫ਼ੋਨ ਜੋੜੋ
+acct_send_sms_link	ਜੋੜਨ ਲਈ SMS ਭੇਜੋ
+acct_confirm_link_phone	ਪੁਸ਼ਟੀ ਕਰਕੇ ਫ਼ੋਨ ਜੋੜੋ
+shop_page_title	ਸ਼ਾਪ — Kirano
+shop_lede	ਸਾਲਾਨਾ ਕਲਾਊਡ ਪਲਾਨ — ਟੈਕਸ ਚੈੱਕਆਊਟ ਵੇਲੇ ਜੁੜਦਾ ਹੈ। ਤੁਹਾਡੇ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੂਰੀ Kirano ਐਪ ਸਦਾ ਲਈ ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਦੇ।
+shop_cart	ਕਾਰਟ
+shop_cart_empty_hint	ਤੁਹਾਡਾ ਕਾਰਟ ਖਾਲੀ ਹੈ। Steady, Swift ਜਾਂ Priority ਜੋੜੋ।
+shop_checkout	ਚੈੱਕਆਊਟ
+shop_clear	ਸਾਫ਼ ਕਰੋ
+shop_checkout_hint	ਚੈੱਕਆਊਟ ਤੁਹਾਨੂੰ ਖਾਤੇ ਉੱਤੇ ਸਾਈਨ ਇਨ ਕਰਾਉਂਦਾ ਹੈ, ਫਿਰ ਭੁਗਤਾਨ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।
+acct_billing_hint	ਸਾਲਾਨਾ ਪਲਾਨ — ਚੈੱਕਆਊਟ ਵੇਲੇ ਗੇਟਵੇ ਟੈਕਸ ਜੋੜਦਾ ਹੈ। ਲੋਕਲ ਵਰਤੋਂ ਸਦਾ ਲਈ ਮੁਫ਼ਤ। ਕਸਟਮ ਦਾ ਕੋਟੇਸ਼ਨ ਮਿਲਦਾ ਹੈ (Steady ਤੋਂ ਘੱਟ ਜਾਂ Priority ਤੋਂ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ)।
+shop_cloud_plans	ਕਲਾਊਡ ਪਲਾਨ
+acct_federated	ਫ਼ੈਡਰੇਟਿਡ ਸਾਈਨ-ਇਨ
+acct_err_invalid_email	ਸਹੀ ਈਮੇਲ ਪਤਾ ਪਾਓ।
+acct_err_weak_password	ਘੱਟੋ-ਘੱਟ 6 ਅੱਖਰਾਂ ਵਾਲਾ ਪਾਸਵਰਡ ਵਰਤੋ।
+acct_err_wrong_password	ਪਾਸਵਰਡ ਗਲਤ ਹੈ।
+acct_err_invalid_credential	ਈਮੇਲ ਜਾਂ ਪਾਸਵਰਡ ਗਲਤ ਹੈ।
+acct_err_popup_closed	ਸਾਈਨ-ਇਨ ਵਿੰਡੋ ਬੰਦ ਹੋ ਗਈ।
+acct_err_popup_cancelled	ਸਾਈਨ-ਇਨ ਰੱਦ ਹੋ ਗਿਆ।
+acct_err_unauthorized_domain	ਇਹ ਡੋਮੇਨ Firebase Auth ਲਈ ਅਧਿਕਾਰਤ ਨਹੀਂ ਹੈ।
+acct_err_method_disabled	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਅਜੇ ਚਾਲੂ ਨਹੀਂ।
+acct_err_too_many	ਬਹੁਤ ਜ਼ਿਆਦਾ ਕੋਸ਼ਿਸ਼ਾਂ। ਬਾਅਦ ਵਿੱਚ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+acct_err_phone_format	ਦੇਸ਼ ਕੋਡ ਸਮੇਤ ਪੂਰਾ ਫ਼ੋਨ ਨੰਬਰ ਪਾਓ (ਜਿਵੇਂ +91…)।
+acct_err_sms_code	ਇਹ SMS ਕੋਡ ਗਲਤ ਹੈ ਜਾਂ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ।
+acct_err_no_account	ਇਸ ਈਮੇਲ ਦਾ ਕੋਈ ਖਾਤਾ ਨਹੀਂ। ਨਵਾਂ ਬਣਾਉਣ ਲਈ ਅੱਗੇ ਵਧੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਤਰੀਕਾ ਵਰਤੋ।
+acct_err_recent_login	ਸੁਰੱਖਿਆ ਲਈ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਇਹ ਤਬਦੀਲੀ ਦੁਬਾਰਾ ਕਰੋ।
+acct_err_credential_in_use	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਪਹਿਲਾਂ ਹੀ ਕਿਸੇ ਹੋਰ ਖਾਤੇ ਵਿੱਚ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ।
+acct_err_email_in_use	ਇਹ ਈਮੇਲ ਪਹਿਲਾਂ ਹੀ ਕਿਸੇ ਹੋਰ ਖਾਤੇ ਵਿੱਚ ਵਰਤੀ ਜਾ ਰਹੀ ਹੈ।
+acct_err_already_linked	ਇਹ ਤਰੀਕਾ ਪਹਿਲਾਂ ਹੀ ਇਸ ਖਾਤੇ ਨਾਲ ਜੁੜਿਆ ਹੈ।
+acct_err_exists_other_method	ਇਸ ਈਮੇਲ ਨਾਲ ਕਿਸੇ ਹੋਰ ਸਾਈਨ-ਇਨ ਤਰੀਕੇ ਵਾਲਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ। ਪਹਿਲਾਂ ਉਸੇ ਤਰੀਕੇ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਆਪਣੇ ਖਾਤੇ ਦੇ ਪੰਨੇ ਤੋਂ ਇਹ ਤਰੀਕਾ ਜੋੜੋ।
+acct_err_generic	ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ।
+acct_method_password	ਈਮੇਲ ਅਤੇ ਪਾਸਵਰਡ
+acct_pw_hint_change	ਆਪਣਾ ਪਾਸਵਰਡ ਬਦਲੋ। ਪੁਸ਼ਟੀ ਮੌਜੂਦਾ ਪਾਸਵਰਡ ਨਾਲ ਹੋਵੇਗੀ।
+acct_pw_hint_add	ਪਾਸਵਰਡ ਜੋੜੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਈਮੇਲ ਨਾਲ ਵੀ ਸਾਈਨ ਇਨ ਕਰ ਸਕੋ (ਜਦੋਂ ਕੋਈ ਪ੍ਰਦਾਤਾ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ ਕੰਮ ਆਉਂਦਾ ਹੈ)।
+acct_pw_change	ਪਾਸਵਰਡ ਬਦਲੋ
+acct_pw_add	ਪਾਸਵਰਡ ਜੋੜੋ
+acct_billing_off	ਕਲਾਊਡ API ਉੱਤੇ ਬਿਲਿੰਗ ਅਜੇ ਚਾਲੂ ਨਹੀਂ।
+price_quote	ਕੋਟੇਸ਼ਨ
+price_per_year	₹{amount}/ਸਾਲ, ਟੈਕਸ ਤੋਂ ਬਿਨਾਂ
+acct_pay_received	ਭੁਗਤਾਨ ਮਿਲ ਗਿਆ — ਤੁਹਾਡਾ ਪਲਾਨ ਤਾਜ਼ਾ ਹੋ ਰਿਹਾ ਹੈ…
+acct_pay_declined	ਭੁਗਤਾਨ ਨਾਮਨਜ਼ੂਰ ਹੋਇਆ ਜਾਂ ਅਸਫਲ ਰਿਹਾ
+acct_pay_failed_detail	{detail}। ਤੁਹਾਡਾ ਪਲਾਨ ਨਹੀਂ ਬਦਲਿਆ।
+acct_checkout_closed	ਚੈੱਕਆਊਟ ਬੰਦ ਹੋਇਆ — ਕੋਈ ਭੁਗਤਾਨ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਤੁਹਾਡਾ ਪਲਾਨ ਉਹੀ ਹੈ।
+acct_checkout_failed	ਚੈੱਕਆਊਟ ਅਸਫਲ
+acct_pay_with	{provider} ਨਾਲ ਭੁਗਤਾਨ ਕਰੋ
+acct_plan_until	{plan} · {date} ਤੱਕ
+acct_unavailable	ਉਪਲਬਧ ਨਹੀਂ
+acct_continue_hint	ਈਮੇਲ, ਕਿਸੇ ਪ੍ਰਦਾਤਾ ਜਾਂ ਫ਼ੋਨ ਨਾਲ ਅੱਗੇ ਵਧੋ।
+acct_signed_in_fallback	(ਸਾਈਨ ਇਨ ਹੈ)
+acct_email_verified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ
+acct_email_unverified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਅਜੇ ਨਹੀਂ ਹੋਈ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ
+acct_signed_in_phone	ਫ਼ੋਨ ਨਾਲ ਸਾਈਨ ਇਨ ਹੈ
+acct_none_listed	ਅਜੇ ਕੋਈ ਨਹੀਂ
+acct_signed_in_status	ਤੁਸੀਂ ਸਾਈਨ ਇਨ ਹੋ।
+acct_created	ਖਾਤਾ ਬਣ ਗਿਆ। ਸਮਾਂ ਮਿਲਣ ਉੱਤੇ ਪੁਸ਼ਟੀ ਲਈ ਆਪਣੀ ਈਮੇਲ ਵੇਖੋ।
+acct_reset_sent	ਜੇ ਇਸ ਈਮੇਲ ਦਾ ਖਾਤਾ ਹੈ, ਤਾਂ ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ।
+acct_another_method	ਕੋਈ ਹੋਰ ਤਰੀਕਾ
+acct_exists_via	{email} ਦਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ {method} ਰਾਹੀਂ ਮੌਜੂਦ ਹੈ। ਪਹਿਲਾਂ ਉਸੇ ਤਰ੍ਹਾਂ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਆਪਣੇ ਖਾਤੇ ਦੇ ਪੰਨੇ ਤੋਂ ਇਹ ਪ੍ਰਦਾਤਾ ਜੋੜੋ।
+acct_enter_current_pw	ਆਪਣਾ ਮੌਜੂਦਾ ਪਾਸਵਰਡ ਪਾਓ।
+acct_relogin_retry	ਸਾਈਨ ਆਊਟ ਕਰਕੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+acct_pw_mismatch	ਨਵਾਂ ਪਾਸਵਰਡ ਅਤੇ ਪੁਸ਼ਟੀ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ।
+acct_pw_updated	ਪਾਸਵਰਡ ਬਦਲ ਗਿਆ।
+acct_enter_email_pw	ਪਾਸਵਰਡ ਸਾਈਨ-ਇਨ ਲਈ ਇੱਕ ਈਮੇਲ ਪਾਓ।
+acct_pw_added	ਪਾਸਵਰਡ ਜੁੜ ਗਿਆ। ਹੁਣ ਤੁਸੀਂ ਈਮੇਲ ਨਾਲ ਵੀ ਸਾਈਨ ਇਨ ਕਰ ਸਕਦੇ ਹੋ।
+acct_method_linked	ਸਾਈਨ-ਇਨ ਤਰੀਕਾ ਜੁੜ ਗਿਆ।
+acct_phone_linked	ਫ਼ੋਨ ਇਸ ਖਾਤੇ ਨਾਲ ਜੁੜ ਗਿਆ।
+acct_verify_sent	ਪੁਸ਼ਟੀ ਈਮੇਲ ਭੇਜ ਦਿੱਤੀ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ।
+shop_pricing_soon	ਕੀਮਤਾਂ ਜਲਦੀ ਆ ਰਹੀਆਂ ਹਨ
+shop_request_quote	ਕੋਟੇਸ਼ਨ ਮੰਗੋ
+shop_add_to_cart	ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ
+shop_notify_later	ਬਾਅਦ ਵਿੱਚ ਦੱਸਣਾ
+shop_included	ਸ਼ਾਮਲ
+shop_in_cart	{plan} ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਹੈ।
+shop_remove	ਹਟਾਓ
+shop_cart_is_empty	ਕਾਰਟ ਖਾਲੀ ਹੈ।
+shop_prices_unpublished	ਇਸ ਉਤਪਾਦ ਦੀਆਂ ਸੈਲਫ਼-ਸਰਵ ਕੀਮਤਾਂ ਅਜੇ ਪ੍ਰਕਾਸ਼ਿਤ ਨਹੀਂ ਹੋਈਆਂ। ਕਸਟਮ ਕੋਟੇਸ਼ਨ ਮੰਗੋ ਜਾਂ ਬਾਅਦ ਵਿੱਚ ਵੇਖੋ।
+shop_cart_cleared	ਕਾਰਟ ਸਾਫ਼ ਹੋ ਗਿਆ।
+plan_free_title	ਸਦਾ ਲਈ ਮੁਫ਼ਤ
+plan_free_blurb	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੂਰਾ ਲੋਕਲ ਉਤਪਾਦ। ਕਲਾਊਡ ਦੀ ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।
+plan_steady_blurb	ਲਾਈਵ ਕਲਾਊਡ · 10 GB · ਘੱਟ ਬੈਂਡਵਿਡਥ
+plan_swift_blurb	ਲਾਈਵ ਕਲਾਊਡ · 25 GB · ਦਰਮਿਆਨੀ ਬੈਂਡਵਿਡਥ
+plan_priority_blurb	ਲਾਈਵ ਕਲਾਊਡ · 50 GB · ਸਭ ਤੋਂ ਉੱਚੀ ਮਿਆਰੀ ਬੈਂਡਵਿਡਥ
+plan_custom_title	ਕਸਟਮ
+plan_custom_blurb	ਤੈਅ ਕੋਟਾ ਅਤੇ ਬੈਂਡਵਿਡਥ। ਕੋਟੇਸ਼ਨ Steady ਤੋਂ ਘੱਟ ਜਾਂ Priority ਤੋਂ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ।
+boot_reload	ਮੁੜ-ਲੋਡ ਕਰੋ
+lang_search_placeholder	{n} ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਖੋਜੋ…
+lang_search_label	ਭਾਸ਼ਾਵਾਂ ਖੋਜੋ
+lang_no_match	ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ

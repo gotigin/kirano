@@ -1,0 +1,235 @@
+# Hausa — Hausa (ha). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Misali
+download_free	Sauke kyauta
+whatsapp_for_a_demo	Nuni ta WhatsApp
+free_on_android_windows_and	Kyauta a Android, Windows da Linux.
+the_grocery_counter	teburin kayan masarufi
+busy_counter	Teburin ciniki mai cinkoso
+kirano_the_grocery_counter	KIRANO · TEBURIN KAYAN MASARUFI
+busy_counter_no_internet_still	Teburin ciniki mai cinkoso. Babu intanet. Ana ci gaba da lissafi.
+sell_khata_stock_and_the	Sayarwa, littafin bashi, haja da littafin yini — a na’urorinku. Littafin yini · Sayarwa · Saya · Kayayyaki. Babu falo, babu kicin, babu teburori.
+tap_the_bill_to_walk	Taɓa lissafin don bin sayarwar teburin ciniki
+cash_memo	Rasiɗin tsabar kuɗi
+ready	Ya shirya
+total	Jimla
+tap_to_add_the_first	Taɓa don ƙara abu na farko
+example_grocery_lines_not_a	Misalin layukan kayan masarufi, ba ainihin akwatin kuɗi ba. Kirano yana bin hanya ɗaya: sayar → karɓi biya → littafin yini.
+n_2_counter_sell	2 · SAYARWA A TEBURIN CINIKI
+item_quantity_pay_three_taps	Abu, yawa, biya — taɓawa uku.
+upi_qr_ready	UPI QR a shirye
+example_bill	Misalin lissafi
+search_by_name_or_short	Bincika da suna ko gajerar lamba
+type_atta_at5_or_an	Rubuta atta, AT5 ko wani suna — layin yana sauka a lissafi.
+kg_g_pc_l_ml	kilo, giram, guda, lita, ml
+quantity_in_the_unit_the	Yawa a ma’aunin da kunshin ke amfani da shi; farashi yana biyo baya.
+cash_upi_or_split	Tsabar kuɗi, UPI ko raba
+settle_on_the_counter_the	Karɓi biya a teburin ciniki; littafin yini yana rubuta hanyar biya.
+n_3_khata	3 · LITTAFIN BASHI
+credit_without_a_crm_put	Bashi ba tare da CRM ba — rubuta shi a littafin bashinsu.
+ramesh_customer	Ramesh · Abokin ciniki
+due_from_earlier	Bashin baya
+today_s_sale_due	+ sayarwar yau (bashi)
+balance	Saura
+settle_later_in_parties_part	Biya daga baya a Abokan hulɗa — wani ɓangare tsabar kuɗi, wani UPI, ku share layin.
+due_on_the_bill	Bashi a lissafi
+what_s_left_goes_on	Abin da ya rage yana shiga littafin bashin abokin ciniki — babu wata manhajar lissafi daban.
+one_party_two_roles	Abokin hulɗa ɗaya, matsayi biyu
+customer_ar_and_supplier_ap	Bashin da kuke bin abokan ciniki da bashin da masu samar da kaya ke bin ku suna cikin littafin abokan hulɗa ɗaya.
+who_when_how_much	Wane, yaushe, nawa
+every_credit_and_settlement_stays	Kowane bashi da biya suna zama a littafin yini.
+n_4_buy_stock	4 · SAYA DA HAJA
+buy_from_the_wholesaler_stock	Saya daga dillalin jumla — haja da waɗanda ke bin ku bashi suna sabuntawa tare.
+purchase_sharma_wholesale	Sayayya · Sharma Wholesale
+stock_50_kg_ap_7	Haja +50 kg · bashi ₹ 7,200
+stock_12_l_ap_1	Haja +12 L · bashi ₹ 1,560
+resale_stock_not_kitchen_raw	Hajar sake sayarwa — ba ɗanyen kayan kicin ba. Rukuni da ranar ƙarewa na zaɓi a sayayya.
+buy_creates_stock	Sayayya tana ƙirƙirar haja
+receive_the_goods_the_catalogue	Karɓi kayan; yawan da ke cikin kundin kaya yana ƙaruwa.
+who_we_owe	Waɗanda ke bin mu bashi
+supplier_balance_sits_on_the	Ana ajiye sauran kuɗin mai samar da kaya a Abokan hulɗa, kamar littafin bashin abokin ciniki.
+low_stock_at_a_glance	Ƙarancin haja a kallo ɗaya
+inventory_shows_what_is_running	Ƙididdigar haja tana nuna abin da ke ƙarewa kafin cinkoso na gaba.
+n_5_day_book	5 · LITTAFIN YINI
+cash_vs_upi_counted_and	Tsabar kuɗi da UPI, an ƙirga — kuma an bayyana bambancin.
+today_s_drawer	Aljihun kuɗin yau
+opening_float	Kuɗin farawa
+cash_sales	+ sayarwar tsabar kuɗi
+upi_sales	+ sayarwar UPI
+cash_paid_out	− tsabar kuɗin da aka fitar
+expected_cash	Tsabar kuɗin da ake tsammani
+counted	An ƙirga
+short	Gibi
+tenders_stay_separate	Hanyoyin biya suna zama daban
+cash_and_upi_never_mix	Tsabar kuɗi da UPI ba sa taɓa haɗuwa cikin jimla ɗaya mai ruɗani.
+shift_close	Rufe canjin aiki
+close_the_shift_print_the	Rufe canjin aiki, buga takarda, fara na gaba da tsabta.
+gst_facing_bills	Lissafin GST
+tax_invoice_or_cash_memo	Takardar haraji ko rasiɗin tsabar kuɗi — rahoton yini yana ɗauke da duka biyun.
+books_sell_buy_items_four	Littafin yini · Sayarwa · Saya · Kayayyaki — allunan huɗu, babu falon gidan abinci.
+n_6_internet_down	6 · INTANET YA KATSE?
+the_internet_drops_the_counter	Intanet ya katse. Teburin ciniki yana ci gaba da sayarwa.
+router_no_internet	Rauta: babu intanet
+main_counter_selling_and_settling	Babban teburin ciniki: yana sayarwa da karɓar biya
+second_till_joined_on_your	Akwatin kuɗi na biyu: an haɗa shi a Wi-Fi naku
+books_live_on_the_shop	Littattafai suna zaune a na’urorin shago
+when_the_internet_drops_mid	Idan intanet ya katse a tsakiyar cinkoso, babu abin da ke jiran sa a teburin ciniki.
+one_server_lan_clients	Sabar ɗaya, na’urorin LAN
+extra_tills_share_the_same	Ƙarin akwatunan kuɗi suna raba littattafai iri ɗaya ta hanyar sadarwar shago.
+n_7_free_forever_locally	7 · KYAUTA HAR ABADA A GIDA
+free_forever_on_your_devices	Kyauta har abada a na’urorinku.
+no_per_bill_charge	Babu kuɗi kowane lissafi
+no_fee_per_sale_item	Babu kuɗi kowace sayarwa, abu, akwatin kuɗi ko PIN na ma’aikaci a shigarwar gida.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Kirano ɗaya a wayar da ke bayan teburin ciniki da akwatin kuɗi na kwamfuta.
+optional_kumkaj_cloud	Kumkaj Cloud na zaɓi
+yearly_steady_6k_swift_12k	Na shekara: Steady ₹6k · Swift ₹14k · Priority ₹28k ba haraji (ko ƙiyasin farashi na musamman). Saya a /shop.
+n_8_start	8 · FARA
+put_kirano_on_the_counter	Sanya Kirano a teburin ciniki.
+download_free_or_whatsapp_for	Sauke kyauta, ko tura saƙon WhatsApp don a nuna muku daidai da irin shagonku da garinku.
+privacy	Sirri
+terms	Sharuɗɗa
+cancellation	Sokewa
+cloud_shop	Shagon gajimare
+account	Asusu
+chapter_counter_sell	Sayarwa a teburin ciniki
+chapter_khata	Littafin bashi
+chapter_buy_stock	Saya da haja
+chapter_day_book	Littafin yini
+chapter_extra_till	Ƙarin akwatin kuɗi
+chapter_offline	Ba intanet
+chapter_start	Fara
+bill_selling	Ana sayarwa
+bill_settle	Karɓi biya
+bill_paid	An biya
+bill_next_item	Taɓa don ƙara abu na gaba
+bill_settle_hint	Taɓa don karɓar biya — tsabar kuɗi ko UPI
+bill_cash_return	Tsabar kuɗi ₹ 600 · canji ₹ 15
+bill_paid_line	An biya · an sabunta littafin yini
+lan_eyebrow	6 · ƘARIN AKWATIN KUƊI
+lan_title	Wani akwatin kuɗi a Wi-Fi na shago.
+cta_installers_note	Za a sanya manhajojin shigarwa a nan da zarar kowanne ya wuce gwajin shigarwa a sabuwar na’ura. Kafin nan, nemi nuni a WhatsApp.
+cta_whatsapp_soon	Layin nunin WhatsApp zai buɗe nan ba da jimawa ba. Saƙonku zai kasance: “{message}”.
+acct_page_title	Asusu — Kirano
+acct_lede	Asusu ɗaya don shafin da manhajoji — fom iri ɗaya ko sababbi ne ku ko kun dawo.
+acct_email	Imel
+acct_name_optional	Suna (zaɓi ne)
+acct_password	Kalmar sirri
+acct_continue	Ci gaba
+acct_forgot	Kun manta kalmar sirri?
+acct_reset_hint	Za mu aiko da hanyar sake saitawa ta imel. Yi amfani da adireshin da kuka yi rajista da shi.
+acct_send_reset	Aika hanyar sake saitawa
+acct_cancel	Soke
+acct_or_continue	ko ci gaba da
+acct_phone	Waya
+acct_mobile	Lambar waya
+acct_send_sms	Aika lambar SMS
+acct_sms_code	Lambar SMS
+acct_sms_expired	Zaman SMS ya ƙare — nemi sabon lamba.
+acct_auth_timeout	Ba a iya kaiwa ga ayyukan shiga ba. Ku duba haɗin intanet ɗinku, sannan ku sabunta shafin.
+acct_confirm_code	Tabbatar da lamba
+acct_signed_in	An shiga
+acct_signed_in_as	An shiga a matsayin
+acct_status	Matsayi
+acct_sign_in_methods	Hanyoyin shiga
+acct_cloud_username	Sunan mai amfani na gajimare
+acct_plan	Tsari
+acct_resend_verify	Sake aika imel na tabbatarwa
+acct_sign_out	Fita
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Kalmar sirri ta yanzu
+acct_email_for_password	Imel don shiga da kalmar sirri
+acct_new_password	Sabuwar kalmar sirri
+acct_confirm_new_password	Tabbatar da sabuwar kalmar sirri
+acct_add_way	Ƙara wata hanyar shiga
+acct_link_hint	Haɗa hanyoyi da asusu ɗaya domin ku iya dawo da shiga idan ɗaya ta kasa.
+acct_link_google	Haɗa Google
+acct_link_microsoft	Haɗa Microsoft
+acct_link_github	Haɗa GitHub
+acct_link_phone	Haɗa waya
+acct_send_sms_link	Aika SMS don haɗawa
+acct_confirm_link_phone	Tabbatar da haɗa waya
+shop_page_title	Shago — Kirano
+shop_lede	Tsare-tsaren gajimare na shekara — ana ƙara haraji wajen biya. Cikakkiyar manhajar Kirano a na’urorinku tana zama kyauta har abada, babu talla.
+shop_cart	Kwando
+shop_cart_empty_hint	Kwandonku babu komai. Ƙara Steady, Swift ko Priority.
+shop_checkout	Biya
+shop_clear	Share
+shop_checkout_hint	Biya yana shigar da ku a Asusu, sannan ya fara biyan kuɗi.
+acct_billing_hint	Tsare-tsaren shekara — ƙofar biya tana ƙara haraji wajen biya. Amfani na gida yana zama kyauta har abada. Na musamman ƙiyasin farashi ne (zai iya zama ƙasa da Steady ko sama da Priority).
+shop_cloud_plans	Tsare-tsaren gajimare
+acct_federated	Shiga ta wani asusu
+acct_err_invalid_email	Shigar da ingantaccen adireshin imel.
+acct_err_weak_password	Yi amfani da kalmar sirri mai haruffa 6 aƙalla.
+acct_err_wrong_password	Kalmar sirri ba daidai ba ce.
+acct_err_invalid_credential	Imel ko kalmar sirri ba daidai ba ne.
+acct_err_popup_closed	An rufe tagar shiga.
+acct_err_popup_cancelled	An soke shiga.
+acct_err_unauthorized_domain	Ba a ba wannan yanki izini don Firebase Auth ba.
+acct_err_method_disabled	Ba a kunna wannan hanyar shiga ba tukuna.
+acct_err_too_many	Ƙoƙari ya yi yawa. Sake gwadawa daga baya.
+acct_err_phone_format	Yi amfani da cikakkiyar lambar waya tare da lambar ƙasa (misali +91…).
+acct_err_sms_code	Lambar SMS ɗin ba daidai ba ce ko ta ƙare.
+acct_err_no_account	Babu asusu da wannan imel. Ci gaba don ƙirƙirar ɗaya, ko yi amfani da wata hanya.
+acct_err_recent_login	Don tsaro, sake shiga, sannan sake gwada wannan canjin.
+acct_err_credential_in_use	Wani asusu yana amfani da wannan hanyar shiga tuni.
+acct_err_email_in_use	Wani asusu yana amfani da wannan imel tuni.
+acct_err_already_linked	An riga an haɗa wannan hanya da wannan asusu.
+acct_err_exists_other_method	Akwai asusu tuni da wannan imel mai amfani da wata hanyar shiga daban. Shiga da waccan hanyar tukuna, sannan ku haɗa wannan daga shafin asusunku.
+acct_err_generic	An samu matsala.
+acct_method_password	Imel da kalmar sirri
+acct_pw_hint_change	Canza kalmar sirrinku. Za ku tabbatar da ta yanzu.
+acct_pw_hint_add	Ƙara kalmar sirri domin ku iya shiga da imel ma (yana da amfani idan wani mai samar da sabis ba ya samuwa).
+acct_pw_change	Canza kalmar sirri
+acct_pw_add	Ƙara kalmar sirri
+acct_billing_off	Ba a kunna biyan kuɗi a API na gajimare ba tukuna.
+price_quote	Ƙiyasin farashi
+price_per_year	₹{amount}/shekara ba haraji
+acct_pay_received	An karɓi biya — ana sabunta tsarinku…
+acct_pay_declined	An ƙi biyan kuɗi ko bai yi nasara ba
+acct_pay_failed_detail	{detail}. Ba a canza tsarinku ba.
+acct_checkout_closed	An rufe biya — ba a kammala biyan kuɗi ba. Tsarinku bai canza ba.
+acct_checkout_failed	Biya bai yi nasara ba
+acct_pay_with	Biya da {provider}
+acct_plan_until	{plan} · har zuwa {date}
+acct_unavailable	Ba ya samuwa
+acct_continue_hint	Ci gaba da imel, mai samar da sabis, ko waya.
+acct_signed_in_fallback	(an shiga)
+acct_email_verified	An tabbatar da imel
+acct_email_unverified	Ba a tabbatar da imel ba tukuna — duba akwatin saƙonku
+acct_signed_in_phone	An shiga da waya
+acct_none_listed	Babu wanda aka jera tukuna
+acct_signed_in_status	Kun shiga.
+acct_created	An ƙirƙiri asusu. Duba imel ɗinku don tabbatarwa idan kun samu dama.
+acct_reset_sent	Idan akwai asusu na wannan imel, hanyar sake saitawa tana kan hanya. Duba akwatin saƙonku.
+acct_another_method	wata hanya
+acct_exists_via	Akwai asusu na {email} tuni ta {method}. Shiga ta waccan hanyar tukuna, sannan ku haɗa wannan mai samar da sabis daga shafin asusunku.
+acct_enter_current_pw	Shigar da kalmar sirrinku ta yanzu.
+acct_relogin_retry	Fita ku sake shiga, sannan ku sake gwadawa.
+acct_pw_mismatch	Sabuwar kalmar sirri da tabbatarwa ba su yi daidai ba.
+acct_pw_updated	An sabunta kalmar sirri.
+acct_enter_email_pw	Shigar da imel da za ku yi amfani da shi wajen shiga da kalmar sirri.
+acct_pw_added	An ƙara kalmar sirri. Yanzu kuna iya shiga da imel ma.
+acct_method_linked	An haɗa hanyar shiga.
+acct_phone_linked	An haɗa waya da wannan asusu.
+acct_verify_sent	An aika imel na tabbatarwa — duba akwatin saƙonku.
+shop_pricing_soon	Farashi na nan tafe
+shop_request_quote	Nemi ƙiyasin farashi
+shop_add_to_cart	Saka a kwando
+shop_notify_later	Sanar da ni daga baya
+shop_included	An haɗa
+shop_in_cart	{plan} yana cikin kwandonku.
+shop_remove	Cire
+shop_cart_is_empty	Kwando babu komai.
+shop_prices_unpublished	Ba a wallafa farashin saye-da-kanka na wannan samfuri ba tukuna. Nemi ƙiyasin farashi na musamman ko ku dawo daga baya.
+shop_cart_cleared	An share kwando.
+plan_free_title	Kyauta har abada
+plan_free_blurb	Cikakken samfuri na gida a na’urorinku. Babu kuɗin gajimare.
+plan_steady_blurb	Gajimare kai tsaye · 10 GB · ƙaramin saurin watsawa
+plan_swift_blurb	Gajimare kai tsaye · 25 GB · matsakaicin saurin watsawa
+plan_priority_blurb	Gajimare kai tsaye · 50 GB · mafi girman saurin watsawa na yau da kullum
+plan_custom_title	Na musamman
+plan_custom_blurb	Adadi da saurin watsawa da aka amince. Ƙiyasin farashi zai iya zama ƙasa da Steady ko sama da Priority.
+boot_reload	Sake lodawa
+lang_search_placeholder	Bincika harsuna {n}…
+lang_search_label	Bincika harsuna
+lang_no_match	Babu wanda ya dace

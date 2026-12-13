@@ -1,0 +1,235 @@
+# Telugu — తెలుగు (te). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ఉదాహరణ
+download_free	ఉచితంగా డౌన్‌లోడ్ చేయండి
+whatsapp_for_a_demo	డెమో కోసం WhatsApp చేయండి
+free_on_android_windows_and	Android, Windows, Linuxలపై ఉచితం.
+the_grocery_counter	కిరాణా కౌంటర్
+busy_counter	రద్దీ కౌంటర్
+kirano_the_grocery_counter	KIRANO · కిరాణా కౌంటర్
+busy_counter_no_internet_still	కౌంటర్ వద్ద రద్దీ. ఇంటర్నెట్ లేదు. అయినా బిల్లింగ్ ఆగదు.
+sell_khata_stock_and_the	అమ్మకం, ఖాతా, స్టాక్, రోజు పుస్తకం — మీ సొంత పరికరాల్లో. రోజు పుస్తకం · అమ్మకం · కొనుగోలు · వస్తువులు. ఫ్లోర్ లేదు, వంటగది లేదు, టేబుళ్లు లేవు.
+tap_the_bill_to_walk	ఒక కౌంటర్ అమ్మకాన్ని చూడటానికి బిల్‌ను ట్యాప్ చేయండి
+cash_memo	క్యాష్ మెమో
+ready	సిద్ధం
+total	మొత్తం
+tap_to_add_the_first	మొదటి వస్తువు జోడించడానికి ట్యాప్ చేయండి
+example_grocery_lines_not_a	ఉదాహరణ కిరాణా లైన్లు, నిజమైన బిల్లింగ్ కౌంటర్ కాదు. Kirano కూడా ఇదే దారిలో వెళ్తుంది: అమ్మకం → లెక్క తీర్చడం → రోజు పుస్తకం.
+n_2_counter_sell	2 · కౌంటర్ అమ్మకం
+item_quantity_pay_three_taps	వస్తువు, పరిమాణం, చెల్లింపు — మూడు ట్యాప్‌లు.
+upi_qr_ready	UPI QR సిద్ధం
+example_bill	ఉదాహరణ బిల్
+search_by_name_or_short	పేరు లేదా షార్ట్ కోడ్‌తో వెతకండి
+type_atta_at5_or_an	ఆటా, AT5 లేదా మారుపేరు టైప్ చేయండి — లైన్ బిల్‌పైకి వస్తుంది.
+kg_g_pc_l_ml	కేజీ, గ్రా, పీస్, లీ, మి.లీ
+quantity_in_the_unit_the	ప్యాకెట్‌పై ఉన్న యూనిట్‌లో పరిమాణం; ధర దానంతట అదే వస్తుంది.
+cash_upi_or_split	నగదు, UPI లేదా విభజించి
+settle_on_the_counter_the	కౌంటర్ వద్దే లెక్క తీర్చండి; రోజు పుస్తకం చెల్లింపు విధానాన్ని నమోదు చేస్తుంది.
+n_3_khata	3 · ఖాతా
+credit_without_a_crm_put	CRM లేకుండానే అప్పు — వారి ఖాతాలో రాయండి.
+ramesh_customer	రమేష్ · కస్టమర్
+due_from_earlier	ముందటి బాకీ
+today_s_sale_due	+ ఈరోజు అమ్మకం (బాకీ)
+balance	బ్యాలెన్స్
+settle_later_in_parties_part	తర్వాత పార్టీలలో లెక్క తీర్చండి — కొంత నగదు, కొంత UPI, లైన్ క్లియర్.
+due_on_the_bill	బిల్‌పై బాకీ
+what_s_left_goes_on	మిగిలింది కస్టమర్ ఖాతాకు వెళ్తుంది — వేరే లెడ్జర్ యాప్ అక్కర్లేదు.
+one_party_two_roles	ఒక పార్టీ, రెండు పాత్రలు
+customer_ar_and_supplier_ap	కస్టమర్ నుంచి రావాల్సింది (AR), సరఫరాదారుకు ఇవ్వాల్సింది (AP) ఒకే పార్టీ పుస్తకంలో.
+who_when_how_much	ఎవరు, ఎప్పుడు, ఎంత
+every_credit_and_settlement_stays	ప్రతి అప్పు, ప్రతి చెల్లింపు రోజు పుస్తకంలో ఉంటాయి.
+n_4_buy_stock	4 · కొనుగోలు & స్టాక్
+buy_from_the_wholesaler_stock	హోల్‌సేల్ వ్యాపారి నుంచి కొనండి — స్టాక్, మీరు ఎవరికి బాకీ అనేది కలిసి అప్‌డేట్ అవుతాయి.
+purchase_sharma_wholesale	కొనుగోలు · శర్మ హోల్‌సేల్
+stock_50_kg_ap_7	స్టాక్ +50 kg · ఇవ్వాల్సింది ₹ 7,200
+stock_12_l_ap_1	స్టాక్ +12 L · ఇవ్వాల్సింది ₹ 1,560
+resale_stock_not_kitchen_raw	మళ్లీ అమ్మే స్టాక్ — వంటగది ముడిసరుకు కాదు. కొనుగోలుపై బ్యాచ్, గడువు తేదీ ఐచ్ఛికం.
+buy_creates_stock	కొనుగోలుతో స్టాక్ పెరుగుతుంది
+receive_the_goods_the_catalogue	సరుకు అందగానే కేటలాగ్ పరిమాణం పెరుగుతుంది.
+who_we_owe	మనం ఎవరికి బాకీ
+supplier_balance_sits_on_the	సరఫరాదారు బాకీ కస్టమర్ ఖాతా ఉన్న అదే పార్టీలోనే ఉంటుంది.
+low_stock_at_a_glance	తక్కువ స్టాక్ ఒక్క చూపులో
+inventory_shows_what_is_running	తదుపరి రద్దీకి ముందే ఏది అయిపోతోందో స్టాక్ చూపిస్తుంది.
+n_5_day_book	5 · రోజు పుస్తకం
+cash_vs_upi_counted_and	నగదు వర్సెస్ UPI, లెక్కించి — తేడా పేరుతో చెప్పబడుతుంది.
+today_s_drawer	ఈరోజు డ్రాయర్
+opening_float	ప్రారంభ నగదు
+cash_sales	+ నగదు అమ్మకాలు
+upi_sales	+ UPI అమ్మకాలు
+cash_paid_out	− చెల్లించిన నగదు
+expected_cash	రావాల్సిన నగదు
+counted	లెక్కించింది
+short	తక్కువ
+tenders_stay_separate	చెల్లింపు విధానాలు వేరుగా ఉంటాయి
+cash_and_upi_never_mix	నగదు, UPI ఎప్పుడూ ఒక మర్మమైన మొత్తంలో కలవవు.
+shift_close	షిఫ్ట్ ముగింపు
+close_the_shift_print_the	షిఫ్ట్ ముగించండి, స్లిప్ ప్రింట్ చేయండి, తదుపరిది శుభ్రంగా మొదలుపెట్టండి.
+gst_facing_bills	GST బిల్లులు
+tax_invoice_or_cash_memo	టాక్స్ ఇన్‌వాయిస్ లేదా క్యాష్ మెమో — రోజు నివేదికలో రెండూ ఉంటాయి.
+books_sell_buy_items_four	రోజు పుస్తకం · అమ్మకం · కొనుగోలు · వస్తువులు — నాలుగు స్క్రీన్లు, రెస్టారెంట్ ఫ్లోర్ లేదు.
+n_6_internet_down	6 · ఇంటర్నెట్ పోయిందా?
+the_internet_drops_the_counter	ఇంటర్నెట్ పోతుంది. కౌంటర్ అమ్ముతూనే ఉంటుంది.
+router_no_internet	రౌటర్: ఇంటర్నెట్ లేదు
+main_counter_selling_and_settling	ప్రధాన కౌంటర్: అమ్మకం, లెక్క తీర్చడం కొనసాగుతోంది
+second_till_joined_on_your	రెండో బిల్లింగ్ కౌంటర్: మీ సొంత Wi-Fiలో కలిసింది
+books_live_on_the_shop	ఖాతా పుస్తకాలు షాప్ పరికరాల్లోనే ఉంటాయి
+when_the_internet_drops_mid	రద్దీ మధ్యలో ఇంటర్నెట్ పోయినా కౌంటర్ వద్ద ఏదీ దాని కోసం ఆగదు.
+one_server_lan_clients	ఒక సర్వర్, LAN క్లయింట్లు
+extra_tills_share_the_same	అదనపు బిల్లింగ్ కౌంటర్లు షాప్ నెట్‌వర్క్‌పై అవే ఖాతా పుస్తకాలను పంచుకుంటాయి.
+n_7_free_forever_locally	7 · లోకల్‌గా ఎప్పటికీ ఉచితం
+free_forever_on_your_devices	మీ పరికరాల్లో ఎప్పటికీ ఉచితం.
+no_per_bill_charge	బిల్‌కు ఛార్జీ లేదు
+no_fee_per_sale_item	లోకల్ ఇన్‌స్టాల్‌లో అమ్మకం, వస్తువు, బిల్లింగ్ కౌంటర్ లేదా సిబ్బంది PINకు ఫీజు లేదు.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	కౌంటర్ వెనుక ఫోన్‌లో, డెస్క్‌టాప్ బిల్లింగ్ కౌంటర్‌లో అదే Kirano.
+optional_kumkaj_cloud	ఐచ్ఛిక Kumkaj Cloud
+yearly_steady_6k_swift_12k	వార్షిక Steady ₹6k · Swift ₹14k · Priority ₹28k, పన్ను కాకుండా (లేదా కస్టమ్ కొటేషన్). /shop‌లో కొనండి.
+n_8_start	8 · మొదలుపెట్టండి
+put_kirano_on_the_counter	Kiranoను కౌంటర్‌పై పెట్టండి.
+download_free_or_whatsapp_for	ఉచితంగా డౌన్‌లోడ్ చేయండి, లేదా మీ షాప్ రకం, ఊరు చెప్పి పూర్తి డెమో కోసం WhatsApp చేయండి.
+privacy	గోప్యత
+terms	నిబంధనలు
+cancellation	రద్దు విధానం
+cloud_shop	క్లౌడ్ షాప్
+account	ఖాతా
+chapter_counter_sell	కౌంటర్ అమ్మకం
+chapter_khata	ఖాతా
+chapter_buy_stock	కొనుగోలు & స్టాక్
+chapter_day_book	రోజు పుస్తకం
+chapter_extra_till	అదనపు బిల్లింగ్ కౌంటర్
+chapter_offline	ఆఫ్‌లైన్
+chapter_start	మొదలుపెట్టండి
+bill_selling	అమ్మకం జరుగుతోంది
+bill_settle	చెల్లింపు
+bill_paid	చెల్లించారు
+bill_next_item	తదుపరి వస్తువు జోడించడానికి ట్యాప్ చేయండి
+bill_settle_hint	చెల్లింపుకు ట్యాప్ చేయండి — నగదు లేదా UPI
+bill_cash_return	నగదు ₹ 600 · తిరిగి ₹ 15
+bill_paid_line	చెల్లించారు · రోజు పుస్తకం అప్‌డేట్ అయింది
+lan_eyebrow	6 · అదనపు బిల్లింగ్ కౌంటర్
+lan_title	షాప్ Wi-Fiలో మరో బిల్లింగ్ కౌంటర్.
+cta_installers_note	ప్రతి ఇన్‌స్టాలర్ క్లీన్ మెషిన్ ఇన్‌స్టాల్ పరీక్షలో పాసైన వెంటనే ఇక్కడ వస్తుంది. అప్పటివరకు WhatsApp‌లో డెమో అడగండి.
+cta_whatsapp_soon	WhatsApp డెమో లైన్ త్వరలో మొదలవుతుంది. మీ మెసేజ్ ఇలా ఉంటుంది: “{message}”.
+acct_page_title	ఖాతా — Kirano
+acct_lede	సైట్, యాప్‌లకు ఒకే ఖాతా — కొత్తవారైనా, తిరిగి వచ్చినవారైనా ఒకే ఫారం.
+acct_email	ఇమెయిల్
+acct_name_optional	పేరు (ఐచ్ఛికం)
+acct_password	పాస్‌వర్డ్
+acct_continue	కొనసాగించు
+acct_forgot	పాస్‌వర్డ్ మర్చిపోయారా?
+acct_reset_hint	మేం రీసెట్ లింక్ ఇమెయిల్ చేస్తాం. మీరు సైన్ అప్ చేసిన చిరునామానే వాడండి.
+acct_send_reset	రీసెట్ లింక్ పంపండి
+acct_cancel	రద్దు
+acct_or_continue	లేదా ఇలా కొనసాగండి
+acct_phone	ఫోన్
+acct_mobile	మొబైల్ నంబర్
+acct_send_sms	SMS కోడ్ పంపండి
+acct_sms_code	SMS కోడ్
+acct_sms_expired	SMS సెషన్ గడువు ముగిసింది — కొత్త కోడ్ అభ్యర్థించండి.
+acct_auth_timeout	సైన్-ఇన్ సేవలను చేరుకోవడం సాధ్యపడలేదు. మీ ఇంటర్నెట్ తనిఖీ చేసి, పేజీని రిఫ్రెష్ చేయండి.
+acct_confirm_code	కోడ్ నిర్ధారించండి
+acct_signed_in	సైన్ ఇన్ అయ్యారు
+acct_signed_in_as	సైన్ ఇన్ అయిన ఖాతా
+acct_status	స్థితి
+acct_sign_in_methods	సైన్-ఇన్ పద్ధతులు
+acct_cloud_username	క్లౌడ్ యూజర్‌నేమ్
+acct_plan	ప్లాన్
+acct_resend_verify	ధృవీకరణ ఇమెయిల్ మళ్లీ పంపండి
+acct_sign_out	సైన్ అవుట్
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	ప్రస్తుత పాస్‌వర్డ్
+acct_email_for_password	పాస్‌వర్డ్ సైన్-ఇన్ కోసం ఇమెయిల్
+acct_new_password	కొత్త పాస్‌వర్డ్
+acct_confirm_new_password	కొత్త పాస్‌వర్డ్ నిర్ధారించండి
+acct_add_way	సైన్ ఇన్ చేయడానికి మరో మార్గం జోడించండి
+acct_link_hint	పద్ధతులను ఒకే ఖాతాకు లింక్ చేయండి, ఒకటి పనిచేయకపోయినా యాక్సెస్ తిరిగి పొందవచ్చు.
+acct_link_google	Google లింక్ చేయండి
+acct_link_microsoft	Microsoft లింక్ చేయండి
+acct_link_github	GitHub లింక్ చేయండి
+acct_link_phone	ఫోన్ లింక్ చేయండి
+acct_send_sms_link	లింక్ చేయడానికి SMS పంపండి
+acct_confirm_link_phone	నిర్ధారించి ఫోన్ లింక్ చేయండి
+shop_page_title	షాప్ — Kirano
+shop_lede	వార్షిక క్లౌడ్ ప్లాన్లు — పన్ను చెక్అవుట్‌లో కలుస్తుంది. మీ సొంత పరికరాల్లో పూర్తి Kirano యాప్ ఎప్పటికీ ఉచితం, ప్రకటనలు లేకుండా.
+shop_cart	కార్ట్
+shop_cart_empty_hint	మీ కార్ట్ ఖాళీగా ఉంది. Steady, Swift లేదా Priority జోడించండి.
+shop_checkout	చెక్అవుట్
+shop_clear	తుడిచేయండి
+shop_checkout_hint	చెక్అవుట్ మిమ్మల్ని ఖాతాలో సైన్ ఇన్ చేయిస్తుంది, తర్వాత చెల్లింపు మొదలుపెడుతుంది.
+acct_billing_hint	వార్షిక ప్లాన్లు — చెక్అవుట్‌లో గేట్‌వే పన్ను కలుపుతుంది. లోకల్ వాడకం ఎప్పటికీ ఉచితం. కస్టమ్‌కు కొటేషన్ (Steady కంటే తక్కువ లేదా Priority కంటే ఎక్కువ కావచ్చు).
+shop_cloud_plans	క్లౌడ్ ప్లాన్లు
+acct_federated	ఫెడరేటెడ్ సైన్-ఇన్
+acct_err_invalid_email	సరైన ఇమెయిల్ చిరునామా ఇవ్వండి.
+acct_err_weak_password	కనీసం 6 అక్షరాల పాస్‌వర్డ్ వాడండి.
+acct_err_wrong_password	పాస్‌వర్డ్ తప్పు.
+acct_err_invalid_credential	ఇమెయిల్ లేదా పాస్‌వర్డ్ తప్పు.
+acct_err_popup_closed	సైన్-ఇన్ విండో మూసివేయబడింది.
+acct_err_popup_cancelled	సైన్-ఇన్ రద్దయింది.
+acct_err_unauthorized_domain	ఈ డొమైన్‌కు Firebase Auth అనుమతి లేదు.
+acct_err_method_disabled	ఈ సైన్-ఇన్ పద్ధతి ఇంకా ఆన్ కాలేదు.
+acct_err_too_many	చాలా ప్రయత్నాలు జరిగాయి. తర్వాత మళ్లీ ప్రయత్నించండి.
+acct_err_phone_format	దేశ కోడ్‌తో పూర్తి ఫోన్ నంబర్ ఇవ్వండి (ఉదా. +91…).
+acct_err_sms_code	ఆ SMS కోడ్ తప్పు లేదా గడువు ముగిసింది.
+acct_err_no_account	ఆ ఇమెయిల్‌తో ఖాతా లేదు. కొత్తది సృష్టించడానికి కొనసాగండి, లేదా వేరే పద్ధతి వాడండి.
+acct_err_recent_login	భద్రత కోసం మళ్లీ సైన్ ఇన్ చేసి, ఈ మార్పును మళ్లీ ప్రయత్నించండి.
+acct_err_credential_in_use	ఆ సైన్-ఇన్ పద్ధతి ఇప్పటికే వేరే ఖాతాలో వాడుకలో ఉంది.
+acct_err_email_in_use	ఆ ఇమెయిల్ ఇప్పటికే వేరే ఖాతాలో వాడుకలో ఉంది.
+acct_err_already_linked	ఆ పద్ధతి ఇప్పటికే ఈ ఖాతాకు లింక్ అయి ఉంది.
+acct_err_exists_other_method	ఈ ఇమెయిల్‌తో వేరే సైన్-ఇన్ పద్ధతి గల ఖాతా ఇప్పటికే ఉంది. ముందు ఆ పద్ధతితో సైన్ ఇన్ చేసి, తర్వాత మీ ఖాతా పేజీ నుంచి దీన్ని లింక్ చేయండి.
+acct_err_generic	ఏదో తప్పు జరిగింది.
+acct_method_password	ఇమెయిల్ & పాస్‌వర్డ్
+acct_pw_hint_change	మీ పాస్‌వర్డ్ మార్చండి. ప్రస్తుత పాస్‌వర్డ్‌తో నిర్ధారిస్తారు.
+acct_pw_hint_add	పాస్‌వర్డ్ జోడించండి, అప్పుడు ఇమెయిల్‌తో కూడా సైన్ ఇన్ చేయవచ్చు (ఏదైనా ప్రొవైడర్ అందుబాటులో లేనప్పుడు ఉపయోగపడుతుంది).
+acct_pw_change	పాస్‌వర్డ్ మార్చండి
+acct_pw_add	పాస్‌వర్డ్ జోడించండి
+acct_billing_off	క్లౌడ్ APIలో బిల్లింగ్ ఇంకా ఆన్ కాలేదు.
+price_quote	కొటేషన్
+price_per_year	₹{amount}/సంవత్సరం, పన్ను కాకుండా
+acct_pay_received	చెల్లింపు అందింది — మీ ప్లాన్ రిఫ్రెష్ అవుతోంది…
+acct_pay_declined	చెల్లింపు తిరస్కరించబడింది లేదా విఫలమైంది
+acct_pay_failed_detail	{detail}. మీ ప్లాన్ మారలేదు.
+acct_checkout_closed	చెక్అవుట్ మూసివేయబడింది — ఏ చెల్లింపూ పూర్తి కాలేదు. మీ ప్లాన్ మారలేదు.
+acct_checkout_failed	చెక్అవుట్ విఫలమైంది
+acct_pay_with	{provider}తో చెల్లించండి
+acct_plan_until	{plan} · {date} వరకు
+acct_unavailable	అందుబాటులో లేదు
+acct_continue_hint	ఇమెయిల్, ప్రొవైడర్ లేదా ఫోన్‌తో కొనసాగండి.
+acct_signed_in_fallback	(సైన్ ఇన్ అయ్యారు)
+acct_email_verified	ఇమెయిల్ ధృవీకరించబడింది
+acct_email_unverified	ఇమెయిల్ ఇంకా ధృవీకరించబడలేదు — మీ ఇన్‌బాక్స్ చూడండి
+acct_signed_in_phone	ఫోన్‌తో సైన్ ఇన్ అయ్యారు
+acct_none_listed	ఇంకా ఏమీ లేవు
+acct_signed_in_status	మీరు సైన్ ఇన్ అయ్యారు.
+acct_created	ఖాతా సృష్టించబడింది. వీలైనప్పుడు ధృవీకరణ కోసం మీ ఇమెయిల్ చూడండి.
+acct_reset_sent	ఆ ఇమెయిల్‌కు ఖాతా ఉంటే, రీసెట్ లింక్ వస్తోంది. మీ ఇన్‌బాక్స్ చూడండి.
+acct_another_method	వేరే పద్ధతి
+acct_exists_via	{email}కు ఇప్పటికే {method} ద్వారా ఖాతా ఉంది. ముందు ఆ విధంగా సైన్ ఇన్ చేసి, తర్వాత మీ ఖాతా పేజీ నుంచి ఈ ప్రొవైడర్‌ను లింక్ చేయండి.
+acct_enter_current_pw	మీ ప్రస్తుత పాస్‌వర్డ్ ఇవ్వండి.
+acct_relogin_retry	సైన్ అవుట్ చేసి మళ్లీ సైన్ ఇన్ చేయండి, తర్వాత మళ్లీ ప్రయత్నించండి.
+acct_pw_mismatch	కొత్త పాస్‌వర్డ్, నిర్ధారణ సరిపోలలేదు.
+acct_pw_updated	పాస్‌వర్డ్ మార్చబడింది.
+acct_enter_email_pw	పాస్‌వర్డ్ సైన్-ఇన్ కోసం ఒక ఇమెయిల్ ఇవ్వండి.
+acct_pw_added	పాస్‌వర్డ్ జోడించబడింది. ఇప్పుడు ఇమెయిల్‌తో కూడా సైన్ ఇన్ చేయవచ్చు.
+acct_method_linked	సైన్-ఇన్ పద్ధతి లింక్ అయింది.
+acct_phone_linked	ఫోన్ ఈ ఖాతాకు లింక్ అయింది.
+acct_verify_sent	ధృవీకరణ ఇమెయిల్ పంపబడింది — మీ ఇన్‌బాక్స్ చూడండి.
+shop_pricing_soon	ధరలు త్వరలో
+shop_request_quote	కొటేషన్ అడగండి
+shop_add_to_cart	కార్ట్‌కు జోడించండి
+shop_notify_later	తర్వాత తెలియజేయండి
+shop_included	చేర్చబడింది
+shop_in_cart	{plan} మీ కార్ట్‌లో ఉంది.
+shop_remove	తీసివేయండి
+shop_cart_is_empty	కార్ట్ ఖాళీగా ఉంది.
+shop_prices_unpublished	ఈ ప్రోడక్ట్‌కు సెల్ఫ్-సర్వ్ ధరలు ఇంకా ప్రచురించలేదు. కస్టమ్ కొటేషన్ అడగండి లేదా తర్వాత చూడండి.
+shop_cart_cleared	కార్ట్ ఖాళీ చేయబడింది.
+plan_free_title	ఎప్పటికీ ఉచితం
+plan_free_blurb	మీ పరికరాల్లో పూర్తి లోకల్ ప్రోడక్ట్. క్లౌడ్ ఫీజు లేదు.
+plan_steady_blurb	లైవ్ క్లౌడ్ · 10 GB · తక్కువ బ్యాండ్‌విడ్త్
+plan_swift_blurb	లైవ్ క్లౌడ్ · 25 GB · మధ్యస్థ బ్యాండ్‌విడ్త్
+plan_priority_blurb	లైవ్ క్లౌడ్ · 50 GB · అత్యధిక ప్రామాణిక బ్యాండ్‌విడ్త్
+plan_custom_title	కస్టమ్
+plan_custom_blurb	అంగీకరించిన కోటా & బ్యాండ్‌విడ్త్. కొటేషన్ Steady కంటే తక్కువ లేదా Priority కంటే ఎక్కువ కావచ్చు.
+boot_reload	మళ్లీ లోడ్ చేయండి
+lang_search_placeholder	{n} భాషల్లో వెతకండి…
+lang_search_label	భాషలను వెతకండి
+lang_no_match	ఏదీ సరిపోలలేదు

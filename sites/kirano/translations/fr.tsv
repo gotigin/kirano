@@ -1,0 +1,235 @@
+# French — Français (fr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Exemple
+download_free	Télécharger gratuitement
+whatsapp_for_a_demo	Démo sur WhatsApp
+free_on_android_windows_and	Gratuit sur Android, Windows et Linux.
+the_grocery_counter	la caisse d'épicerie
+busy_counter	Caisse bondée
+kirano_the_grocery_counter	KIRANO · LA CAISSE D'ÉPICERIE
+busy_counter_no_internet_still	Caisse bondée. Pas d'internet. On encaisse toujours.
+sell_khata_stock_and_the	Vente, carnet de crédit, stock et livre du jour — sur vos propres appareils. Comptes · Vente · Achats · Articles. Ni salle, ni cuisine, ni tables.
+tap_the_bill_to_walk	Touchez le ticket pour suivre une vente au comptoir
+cash_memo	Ticket de caisse
+ready	Prêt
+total	Total à payer
+tap_to_add_the_first	Touchez pour ajouter le premier article
+example_grocery_lines_not_a	Exemples de lignes d'épicerie, pas une vraie caisse. Kirano suit le même chemin : vente → règlement → livre du jour.
+n_2_counter_sell	2 · VENTE AU COMPTOIR
+item_quantity_pay_three_taps	Article, quantité, paiement — trois touches.
+upi_qr_ready	QR UPI prêt
+example_bill	Exemple de ticket
+search_by_name_or_short	Recherche par nom ou code court
+type_atta_at5_or_an	Tapez atta, AT5 ou un alias — la ligne arrive sur le ticket.
+kg_g_pc_l_ml	kg, g, pce, l, ml
+quantity_in_the_unit_the	Quantité dans l'unité du paquet ; le prix suit.
+cash_upi_or_split	Espèces, UPI ou partagé
+settle_on_the_counter_the	Réglez au comptoir ; le livre du jour enregistre le mode de paiement.
+n_3_khata	3 · CARNET DE CRÉDIT
+credit_without_a_crm_put	Du crédit sans CRM — notez-le sur leur carnet.
+ramesh_customer	Ramesh · Client
+due_from_earlier	Reste dû antérieur
+today_s_sale_due	+ vente du jour (à crédit)
+balance	Solde
+settle_later_in_parties_part	Réglez plus tard dans Tiers — une part en espèces, une part en UPI, soldez la ligne.
+due_on_the_bill	Reste dû sur le ticket
+what_s_left_goes_on	Le reste va sur le carnet de crédit du client — pas d'application de comptabilité à part.
+one_party_two_roles	Un tiers, deux rôles
+customer_ar_and_supplier_ap	Créances clients et dettes fournisseurs partagent le même registre des tiers.
+who_when_how_much	Qui, quand, combien
+every_credit_and_settlement_stays	Chaque crédit et chaque règlement reste dans le livre du jour.
+n_4_buy_stock	4 · ACHATS ET STOCK
+buy_from_the_wholesaler_stock	Achetez chez le grossiste — le stock et ce que vous devez se mettent à jour ensemble.
+purchase_sharma_wholesale	Achat · Sharma Grossiste
+stock_50_kg_ap_7	Stock +50 kg · Dû ₹ 7 200
+stock_12_l_ap_1	Stock +12 L · Dû ₹ 1 560
+resale_stock_not_kitchen_raw	Stock destiné à la revente — pas de matière première de cuisine. Lot et péremption facultatifs à l'achat.
+buy_creates_stock	L'achat crée du stock
+receive_the_goods_the_catalogue	Réceptionnez la marchandise ; la quantité du catalogue augmente.
+who_we_owe	Ce que nous devons
+supplier_balance_sits_on_the	Le solde fournisseur se trouve sur le même tiers que le carnet de crédit client.
+low_stock_at_a_glance	Stock bas en un coup d'œil
+inventory_shows_what_is_running	L'inventaire montre ce qui s'épuise avant le prochain rush.
+n_5_day_book	5 · LIVRE DU JOUR
+cash_vs_upi_counted_and	Espèces et UPI, comptés à part — et l'écart nommé.
+today_s_drawer	Caisse du jour
+opening_float	Fonds de caisse
+cash_sales	+ ventes en espèces
+upi_sales	+ ventes UPI
+cash_paid_out	− espèces décaissées
+expected_cash	Espèces attendues
+counted	Compté
+short	Manque
+tenders_stay_separate	Les modes de paiement restent séparés
+cash_and_upi_never_mix	Espèces et UPI ne se mélangent jamais en un total mystère.
+shift_close	Clôture du service
+close_the_shift_print_the	Clôturez le service, imprimez le ticket, recommencez à zéro.
+gst_facing_bills	Factures conformes GST
+tax_invoice_or_cash_memo	Facture fiscale ou ticket de caisse — le rapport du jour contient les deux.
+books_sell_buy_items_four	Comptes · Vente · Achats · Articles — quatre écrans, et pas de salle de restaurant.
+n_6_internet_down	6 · INTERNET EN PANNE ?
+the_internet_drops_the_counter	Internet tombe. Le comptoir continue de vendre.
+router_no_internet	Routeur : pas d'internet
+main_counter_selling_and_settling	Comptoir principal : vend et encaisse
+second_till_joined_on_your	Deuxième caisse : connectée à votre propre Wi-Fi
+books_live_on_the_shop	Les comptes vivent sur les appareils de la boutique
+when_the_internet_drops_mid	Quand internet tombe en plein rush, rien au comptoir ne l'attend.
+one_server_lan_clients	Un serveur, des clients LAN
+extra_tills_share_the_same	Les caisses supplémentaires partagent les mêmes comptes sur le réseau de la boutique.
+n_7_free_forever_locally	7 · GRATUIT POUR TOUJOURS EN LOCAL
+free_forever_on_your_devices	Gratuit pour toujours sur vos appareils.
+no_per_bill_charge	Aucun frais par ticket
+no_fee_per_sale_item	Aucun frais par vente, article, caisse ou PIN d'employé sur l'installation locale.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Le même Kirano sur le téléphone derrière le comptoir et sur la caisse de bureau.
+optional_kumkaj_cloud	Kumkaj Cloud en option
+yearly_steady_6k_swift_12k	Annuel Steady ₹6k · Swift ₹14k · Priority ₹28k HT (ou sur devis). Achat sur /shop.
+n_8_start	8 · DÉMARREZ
+put_kirano_on_the_counter	Installez Kirano au comptoir.
+download_free_or_whatsapp_for	Téléchargez gratuitement, ou écrivez-nous sur WhatsApp pour une démonstration selon votre type de commerce et votre ville.
+privacy	Confidentialité
+terms	Conditions
+cancellation	Résiliation
+cloud_shop	Boutique cloud
+account	Compte
+chapter_counter_sell	Vente au comptoir
+chapter_khata	Carnet de crédit
+chapter_buy_stock	Achats et stock
+chapter_day_book	Livre du jour
+chapter_extra_till	Caisse supplémentaire
+chapter_offline	Hors ligne
+chapter_start	Démarrer
+bill_selling	Vente en cours
+bill_settle	Régler
+bill_paid	Payé
+bill_next_item	Touchez pour ajouter l'article suivant
+bill_settle_hint	Touchez pour régler — espèces ou UPI
+bill_cash_return	Espèces ₹ 600 · rendu ₹ 15
+bill_paid_line	Payé · livre du jour à jour
+lan_eyebrow	6 · CAISSE SUPPLÉMENTAIRE
+lan_title	Une autre caisse sur le Wi-Fi de la boutique.
+cta_installers_note	Les installateurs seront publiés ici dès que chacun aura réussi une installation sur une machine vierge. D'ici là, demandez une démo sur WhatsApp.
+cta_whatsapp_soon	La ligne de démo WhatsApp ouvre bientôt. Votre message sera : « {message} ».
+acct_page_title	Compte — Kirano
+acct_lede	Un seul compte pour le site et les applications — le même formulaire, que vous soyez nouveau ou de retour.
+acct_email	E-mail
+acct_name_optional	Nom (facultatif)
+acct_password	Mot de passe
+acct_continue	Continuer
+acct_forgot	Mot de passe oublié ?
+acct_reset_hint	Nous vous enverrons un lien de réinitialisation par e-mail. Utilisez l'adresse avec laquelle vous vous êtes inscrit.
+acct_send_reset	Envoyer le lien de réinitialisation
+acct_cancel	Annuler
+acct_or_continue	ou continuer avec
+acct_phone	Téléphone
+acct_mobile	Numéro de mobile
+acct_send_sms	Envoyer le code SMS
+acct_sms_code	Code SMS
+acct_sms_expired	La session SMS a expiré : demandez un nouveau code.
+acct_auth_timeout	Impossible de joindre les services de connexion. Vérifiez votre connexion internet et actualisez la page.
+acct_confirm_code	Confirmer le code
+acct_signed_in	Connecté
+acct_signed_in_as	Connecté en tant que
+acct_status	Statut
+acct_sign_in_methods	Méthodes de connexion
+acct_cloud_username	Nom d'utilisateur cloud
+acct_plan	Formule
+acct_resend_verify	Renvoyer l'e-mail de vérification
+acct_sign_out	Se déconnecter
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Mot de passe actuel
+acct_email_for_password	E-mail pour la connexion par mot de passe
+acct_new_password	Nouveau mot de passe
+acct_confirm_new_password	Confirmer le nouveau mot de passe
+acct_add_way	Ajouter un autre moyen de connexion
+acct_link_hint	Liez plusieurs méthodes au même compte pour pouvoir récupérer l'accès si l'une échoue.
+acct_link_google	Lier Google
+acct_link_microsoft	Lier Microsoft
+acct_link_github	Lier GitHub
+acct_link_phone	Lier un téléphone
+acct_send_sms_link	Envoyer un SMS pour lier
+acct_confirm_link_phone	Confirmer et lier le téléphone
+shop_page_title	Boutique — Kirano
+shop_lede	Formules cloud annuelles — taxes ajoutées au paiement. L'application Kirano complète sur vos propres appareils reste gratuite pour toujours, sans publicité.
+shop_cart	Panier
+shop_cart_empty_hint	Votre panier est vide. Ajoutez Steady, Swift ou Priority.
+shop_checkout	Paiement
+shop_clear	Vider
+shop_checkout_hint	Le paiement vous connecte d'abord à votre Compte, puis lance le règlement.
+acct_billing_hint	Formules annuelles — taxes ajoutées au paiement par la passerelle. L'usage local reste gratuit pour toujours. Sur mesure, c'est un devis (peut être inférieur à Steady ou supérieur à Priority).
+shop_cloud_plans	Formules cloud
+acct_federated	Connexion fédérée
+acct_err_invalid_email	Saisissez une adresse e-mail valide.
+acct_err_weak_password	Utilisez un mot de passe d'au moins 6 caractères.
+acct_err_wrong_password	Mot de passe incorrect.
+acct_err_invalid_credential	E-mail ou mot de passe incorrect.
+acct_err_popup_closed	La fenêtre de connexion a été fermée.
+acct_err_popup_cancelled	La connexion a été annulée.
+acct_err_unauthorized_domain	Ce domaine n'est pas autorisé pour Firebase Auth.
+acct_err_method_disabled	Cette méthode de connexion n'est pas encore activée.
+acct_err_too_many	Trop de tentatives. Réessayez plus tard.
+acct_err_phone_format	Utilisez un numéro de téléphone complet avec l'indicatif du pays (p. ex. +91…).
+acct_err_sms_code	Ce code SMS est incorrect ou a expiré.
+acct_err_no_account	Aucun compte avec cet e-mail. Continuez pour en créer un, ou utilisez une autre méthode.
+acct_err_recent_login	Par sécurité, reconnectez-vous, puis réessayez cette modification.
+acct_err_credential_in_use	Cette méthode de connexion est déjà utilisée par un autre compte.
+acct_err_email_in_use	Cet e-mail est déjà utilisé par un autre compte.
+acct_err_already_linked	Cette méthode est déjà liée à ce compte.
+acct_err_exists_other_method	Un compte existe déjà avec cet e-mail, avec une autre méthode de connexion. Connectez-vous d'abord avec cette méthode, puis liez celle-ci depuis la page de votre compte.
+acct_err_generic	Une erreur s'est produite.
+acct_method_password	E-mail et mot de passe
+acct_pw_hint_change	Changez votre mot de passe. Vous confirmerez avec l'actuel.
+acct_pw_hint_add	Ajoutez un mot de passe pour pouvoir aussi vous connecter par e-mail (utile si un fournisseur est indisponible).
+acct_pw_change	Changer le mot de passe
+acct_pw_add	Ajouter un mot de passe
+acct_billing_off	La facturation n'est pas encore activée sur l'API cloud.
+price_quote	Devis
+price_per_year	₹{amount}/an HT
+acct_pay_received	Paiement reçu — actualisation de votre formule…
+acct_pay_declined	Le paiement a été refusé ou a échoué
+acct_pay_failed_detail	{detail}. Votre formule n'a pas changé.
+acct_checkout_closed	Paiement fermé — aucun paiement effectué. Votre formule est inchangée.
+acct_checkout_failed	Échec du paiement
+acct_pay_with	Payer avec {provider}
+acct_plan_until	{plan} · jusqu'au {date}
+acct_unavailable	Indisponible
+acct_continue_hint	Continuez avec un e-mail, un fournisseur ou un téléphone.
+acct_signed_in_fallback	(connecté)
+acct_email_verified	E-mail vérifié
+acct_email_unverified	E-mail pas encore vérifié — consultez votre boîte de réception
+acct_signed_in_phone	Connecté par téléphone
+acct_none_listed	Aucun pour l'instant
+acct_signed_in_status	Vous êtes connecté.
+acct_created	Compte créé. Consultez vos e-mails pour le vérifier dès que possible.
+acct_reset_sent	Si un compte existe pour cet e-mail, un lien de réinitialisation est en route. Consultez votre boîte de réception.
+acct_another_method	une autre méthode
+acct_exists_via	Un compte pour {email} existe déjà via {method}. Connectez-vous d'abord de cette façon, puis liez ce fournisseur depuis la page de votre compte.
+acct_enter_current_pw	Saisissez votre mot de passe actuel.
+acct_relogin_retry	Déconnectez-vous et reconnectez-vous, puis réessayez.
+acct_pw_mismatch	Le nouveau mot de passe et la confirmation ne correspondent pas.
+acct_pw_updated	Mot de passe mis à jour.
+acct_enter_email_pw	Saisissez un e-mail à utiliser pour la connexion par mot de passe.
+acct_pw_added	Mot de passe ajouté. Vous pouvez maintenant aussi vous connecter par e-mail.
+acct_method_linked	Méthode de connexion liée.
+acct_phone_linked	Téléphone lié à ce compte.
+acct_verify_sent	E-mail de vérification envoyé — consultez votre boîte de réception.
+shop_pricing_soon	Tarifs bientôt disponibles
+shop_request_quote	Demander un devis
+shop_add_to_cart	Ajouter au panier
+shop_notify_later	Me prévenir plus tard
+shop_included	Inclus
+shop_in_cart	{plan} est dans votre panier.
+shop_remove	Retirer
+shop_cart_is_empty	Le panier est vide.
+shop_prices_unpublished	Les prix en libre-service ne sont pas encore publiés pour ce produit. Demandez un devis sur mesure ou revenez plus tard.
+shop_cart_cleared	Panier vidé.
+plan_free_title	Gratuit pour toujours
+plan_free_blurb	Le produit local complet sur vos appareils. Aucuns frais de cloud.
+plan_steady_blurb	Cloud actif · 10 Go · bande passante réduite
+plan_swift_blurb	Cloud actif · 25 Go · bande passante moyenne
+plan_priority_blurb	Cloud actif · 50 Go · bande passante standard la plus élevée
+plan_custom_title	Sur mesure
+plan_custom_blurb	Quota et bande passante convenus. Le devis peut être inférieur à Steady ou supérieur à Priority.
+boot_reload	Actualiser
+lang_search_placeholder	Rechercher parmi {n} langues…
+lang_search_label	Rechercher une langue
+lang_no_match	Aucune langue ne correspond

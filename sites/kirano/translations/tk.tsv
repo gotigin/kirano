@@ -1,0 +1,235 @@
+# Turkmen — Türkmençe (tk). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Mysal
+download_free	Mugt göçürip alyň
+whatsapp_for_a_demo	Görkeziş üçin WhatsApp-a ýazyň
+free_on_android_windows_and	Android, Windows we Linux-da mugt.
+the_grocery_counter	azyk dükanynyň kassasy
+busy_counter	Işli kassa
+kirano_the_grocery_counter	KIRANO · AZYK DÜKANYNYŇ KASSASY
+busy_counter_no_internet_still	Işli kassa. Internet ýok. Satyş dowam edýär.
+sell_khata_stock_and_the	Satyş, bergi depderi, gor we gündelik kitap — öz enjamlaryňyzda. Hasap kitaplary · Satyş · Satyn alyş · Harytlar. Zal ýok, aşhana ýok, stol ýok.
+tap_the_bill_to_walk	Kassa satyşyny görkezmek üçin çeke basyň
+cash_memo	Nagt çek
+ready	Taýýar
+total	Jemi
+tap_to_add_the_first	Ilkinji harydy goşmak üçin basyň
+example_grocery_lines_not_a	Azyk setirleriniň mysaly, hakyky kassa däl. Kirano şol bir ýoly yzarlaýar: satyş → hasaplaşyk → gündelik kitap.
+n_2_counter_sell	2 · KASSADA SATYŞ
+item_quantity_pay_three_taps	Haryt, mukdar, töleg — üç basyş.
+upi_qr_ready	UPI QR taýýar
+example_bill	Mysal hasap
+search_by_name_or_short	Ady ýa-da gysga kody boýunça gözleg
+type_atta_at5_or_an	atta, AT5 ýa-da lakamy ýazyň — setir hasaba düşýär.
+kg_g_pc_l_ml	kg, g, dane, l, ml
+quantity_in_the_unit_the	Gaplamanyň ulanýan birligindäki mukdar; baha şoňa görä.
+cash_upi_or_split	Nagt, UPI ýa-da bölünen
+settle_on_the_counter_the	Kassada hasaplaşyň; gündelik kitap töleg usulyny ýazýar.
+n_3_khata	3 · BERGI DEPDERI
+credit_without_a_crm_put	CRM-siz karz — olaryň bergi depderine ýazyň.
+ramesh_customer	Ramesh · Müşderi
+due_from_earlier	Öňki bergi
+today_s_sale_due	+ şu günki satyş (bergi)
+balance	Galyndy
+settle_later_in_parties_part	Soňra Taraplarda ýapyň — bir bölegini nagt, bir bölegini UPI bilen, setiri arassalaň.
+due_on_the_bill	Hasapdaky bergi
+what_s_left_goes_on	Galan bölegi müşderiniň bergi depderine geçýär — aýratyn buhgalteriýa programmasy gerek däl.
+one_party_two_roles	Bir tarap, iki rol
+customer_ar_and_supplier_ap	Müşderiniň debitor we üpjün edijiniň kreditor bergisi bir taraplar kitabyny paýlaşýar.
+who_when_how_much	Kim, haçan, näçe
+every_credit_and_settlement_stays	Her karz we ýapylyş gündelik kitapda galýar.
+n_4_buy_stock	4 · SATYN ALYŞ WE GOR
+buy_from_the_wholesaler_stock	Lomaý satyjydan satyn alyň — gor we kime bergidardygyňyz bile täzelenýär.
+purchase_sharma_wholesale	Satyn alyş · Sharma Lomaý söwda
+stock_50_kg_ap_7	Gor +50 kg · Bergi ₹ 7,200
+stock_12_l_ap_1	Gor +12 L · Bergi ₹ 1,560
+resale_stock_not_kitchen_raw	Gaýtadan satylýan gor — aşhana çig maly däl. Satyn alyşda partiýa we ulanyş möhleti hökmany däl.
+buy_creates_stock	Satyn alyş gor döredýär
+receive_the_goods_the_catalogue	Harydy kabul ediň; katalogdaky mukdar artýar.
+who_we_owe	Kime bergidarys
+supplier_balance_sits_on_the	Üpjün edijiniň galyndysy müşderiniň bergi depderi bilen şol bir tarapda durýar.
+low_stock_at_a_glance	Azalan gor bir bakyşda
+inventory_shows_what_is_running	Gor indiki dykyzlykdan öň nämäniň gutarýandygyny görkezýär.
+n_5_day_book	5 · GÜNDELIK KITAP
+cash_vs_upi_counted_and	Nagt we UPI aýratyn sanalýar — tapawut ady bilen görkezilýär.
+today_s_drawer	Şu günki kassa
+opening_float	Başlangyç galyndy
+cash_sales	+ nagt satyş
+upi_sales	+ UPI satyş
+cash_paid_out	− berlen nagt
+expected_cash	Garaşylýan nagt
+counted	Sanaldy
+short	Kemlik
+tenders_stay_separate	Töleg usullary aýratyn
+cash_and_upi_never_mix	Nagt we UPI hiç haçan bir syrly jeme garylmaýar.
+shift_close	Smenany ýapmak
+close_the_shift_print_the	Smenany ýapyň, çeki çap ediň, indikisini arassa başlaň.
+gst_facing_bills	GST-ä laýyk hasaplar
+tax_invoice_or_cash_memo	Salgyt hasap-fakturasy ýa-da nagt çek — gündelik hasabat ikisini hem öz içine alýar.
+books_sell_buy_items_four	Hasap kitaplary · Satyş · Satyn alyş · Harytlar — dört ekran, restoran zaly ýok.
+n_6_internet_down	6 · INTERNET ÖÇDÜMI?
+the_internet_drops_the_counter	Internet kesilýär. Kassa satmagy dowam edýär.
+router_no_internet	Router: internet ýok
+main_counter_selling_and_settling	Esasy kassa: satýar we hasaplaşýar
+second_till_joined_on_your	Ikinji kassa: öz Wi-Fi-ňyza birleşdi
+books_live_on_the_shop	Hasap kitaplary dükanyň enjamlarynda
+when_the_internet_drops_mid	Dykyzlygyň ortasynda internet kesilse, kassada hiç zat oňa garaşmaýar.
+one_server_lan_clients	Bir serwer, LAN kliýentleri
+extra_tills_share_the_same	Goşmaça kassalar dükan tory arkaly şol bir hasap kitaplaryny paýlaşýar.
+n_7_free_forever_locally	7 · ÝERLI HEMIŞE MUGT
+free_forever_on_your_devices	Enjamlaryňyzda hemişe mugt.
+no_per_bill_charge	Hasap üçin töleg ýok
+no_fee_per_sale_item	Ýerli gurnamada satyş, haryt, kassa ýa-da işgär PIN-i üçin töleg ýok.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Kassanyň aňyrsyndaky telefonda-da, stol kassasynda-da şol bir Kirano.
+optional_kumkaj_cloud	Hökmany däl Kumkaj Cloud
+yearly_steady_6k_swift_12k	Ýyllyk Steady ₹6k · Swift ₹14k · Priority ₹28k, salgytsyz (ýa-da ýörite teklip). /shop-dan satyn alyň.
+n_8_start	8 · BAŞLAŇ
+put_kirano_on_the_counter	Kirano-ny kassa goýuň.
+download_free_or_whatsapp_for	Mugt göçürip alyň ýa-da dükan görnüşiňiz we şäheriňiz bilen tanyşmak üçin WhatsApp-a ýazyň.
+privacy	Gizlinlik
+terms	Şertler
+cancellation	Ýatyrmak
+cloud_shop	Bulut dükany
+account	Akkaunt
+chapter_counter_sell	Kassada satyş
+chapter_khata	Bergi depderi
+chapter_buy_stock	Satyn alyş we gor
+chapter_day_book	Gündelik kitap
+chapter_extra_till	Goşmaça kassa
+chapter_offline	Oflaýn
+chapter_start	Başlamak
+bill_selling	Satylýar
+bill_settle	Hasaplaşmak
+bill_paid	Tölendi
+bill_next_item	Indiki harydy goşmak üçin basyň
+bill_settle_hint	Hasaplaşmak üçin basyň — nagt ýa-da UPI
+bill_cash_return	Nagt ₹ 600 · gaýtarmaly ₹ 15
+bill_paid_line	Tölendi · gündelik kitap täzelendi
+lan_eyebrow	6 · GOŞMAÇA KASSA
+lan_title	Dükanyň Wi-Fi-ndaky ýene bir kassa.
+cta_installers_note	Gurnaýjylar her biri arassa kompýuterde gurnama barlagyndan geçenden soň şu ýere ýerleşdirilýär. Oňa çenli WhatsApp-da görkeziş soraň.
+cta_whatsapp_soon	WhatsApp görkeziş liniýasy ýakynda açylýar. Hatyňyz şeýle bolar: «{message}».
+acct_page_title	Akkaunt — Kirano
+acct_lede	Saýt we programmalar üçin bir akkaunt — täze bolsaňyz-da, gaýdyp gelseňiz-de şol bir forma.
+acct_email	E-poçta
+acct_name_optional	Ady (hökmany däl)
+acct_password	Parol
+acct_continue	Dowam et
+acct_forgot	Paroly ýatdan çykardyňyzmy?
+acct_reset_hint	Dikeldiş baglanyşygyny e-poçta iberýäris. Hasaba alnan şol bir salgyňyzy ulanyň.
+acct_send_reset	Dikeldiş baglanyşygyny iber
+acct_cancel	Ýatyr
+acct_or_continue	ýa-da şunuň bilen dowam ediň
+acct_phone	Telefon
+acct_mobile	Mobil belgi
+acct_send_sms	SMS koduny iber
+acct_sms_code	SMS kody
+acct_sms_expired	SMS sessiýasynyň möhleti gutardy — täze kod soraň.
+acct_auth_timeout	Giriş hyzmatlaryna birigip bolmady. Internet birikmäňizi barlaň we sahypany täzeläň.
+acct_confirm_code	Kody tassykla
+acct_signed_in	Girildi
+acct_signed_in_as	Giren akkaunt
+acct_status	Ýagdaýy
+acct_sign_in_methods	Giriş usullary
+acct_cloud_username	Bulutdaky ulanyjy ady
+acct_plan	Tarif
+acct_resend_verify	Tassyklama hatyny gaýtadan iber
+acct_sign_out	Çykmak
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Häzirki parol
+acct_email_for_password	Parol bilen giriş üçin e-poçta
+acct_new_password	Täze parol
+acct_confirm_new_password	Täze paroly tassyklaň
+acct_add_way	Girişiň başga usulyny goşuň
+acct_link_hint	Biri işlemese, girişi dikeldip bilmek üçin usullary şol bir akkaunta baglaň.
+acct_link_google	Google-y baglamak
+acct_link_microsoft	Microsoft-y baglamak
+acct_link_github	GitHub-y baglamak
+acct_link_phone	Telefony baglamak
+acct_send_sms_link	Baglamak üçin SMS iber
+acct_confirm_link_phone	Tassykla we telefony bagla
+shop_page_title	Dükan — Kirano
+shop_lede	Ýyllyk bulut tarifleri — salgyt tölegde goşulýar. Öz enjamlaryňyzdaky doly Kirano programmasy hemişe mugt we mahabatsyz galýar.
+shop_cart	Sebet
+shop_cart_empty_hint	Sebediňiz boş. Steady, Swift ýa-da Priority goşuň.
+shop_checkout	Tölemek
+shop_clear	Arassala
+shop_checkout_hint	Tölemek ilki sizi Akkaunta girizýär, soňra tölegi başlaýar.
+acct_billing_hint	Ýyllyk tarifler — salgydy tölegde töleg şlýuzy goşýar. Ýerli ulanyş hemişe mugt galýar. Ýörite tarif — baha teklibi (Steady-den pes ýa-da Priority-den ýokary bolup biler).
+shop_cloud_plans	Bulut tarifleri
+acct_federated	Bilelikdäki giriş
+acct_err_invalid_email	Dogry e-poçta salgysyny giriziň.
+acct_err_weak_password	Azyndan 6 nyşanly parol ulanyň.
+acct_err_wrong_password	Parol nädogry.
+acct_err_invalid_credential	E-poçta ýa-da parol nädogry.
+acct_err_popup_closed	Giriş penjiresi ýapyldy.
+acct_err_popup_cancelled	Giriş ýatyryldy.
+acct_err_unauthorized_domain	Bu domene Firebase Auth üçin rugsat berilmedik.
+acct_err_method_disabled	Bu giriş usuly entek açylmadyk.
+acct_err_too_many	Synanyşyklar gaty köp. Soňrak gaýtadan synanyşyň.
+acct_err_phone_format	Ýurt kody bilen doly telefon belgisini ulanyň (meselem +91…).
+acct_err_sms_code	Bu SMS kody nädogry ýa-da möhleti geçen.
+acct_err_no_account	Bu e-poçta bilen akkaunt ýok. Döretmek üçin dowam ediň ýa-da başga usuly ulanyň.
+acct_err_recent_login	Howpsuzlyk üçin gaýtadan giriň, soňra bu üýtgetmäni gaýtalaň.
+acct_err_credential_in_use	Bu giriş usulyny başga akkaunt ulanýar.
+acct_err_email_in_use	Bu e-poçtany başga akkaunt ulanýar.
+acct_err_already_linked	Bu usul eýýäm şu akkaunta baglanan.
+acct_err_exists_other_method	Bu e-poçta bilen başga giriş usulyny ulanýan akkaunt eýýäm bar. Ilki şol usul bilen giriň, soňra muny akkaunt sahypaňyzdan baglaň.
+acct_err_generic	Bir zat ýalňyş boldy.
+acct_method_password	E-poçta we parol
+acct_pw_hint_change	Parolyňyzy üýtgediň. Häzirki parol bilen tassyklarsyňyz.
+acct_pw_hint_add	E-poçta bilen hem girip bilmek üçin parol goşuň (prowaýder elýeterli bolmasa peýdaly).
+acct_pw_change	Paroly üýtget
+acct_pw_add	Parol goş
+acct_billing_off	Bulut API-sinde töleg ulgamy entek açylmadyk.
+price_quote	Baha teklibi
+price_per_year	₹{amount}/ýyl, salgytsyz
+acct_pay_received	Töleg alyndy — tarifiňiz täzelenýär…
+acct_pay_declined	Töleg ret edildi ýa-da şowsuz boldy
+acct_pay_failed_detail	{detail}. Tarifiňiz üýtgemedi.
+acct_checkout_closed	Töleg penjiresi ýapyldy — töleg tamamlanmady. Tarifiňiz üýtgemedi.
+acct_checkout_failed	Töleg şowsuz boldy
+acct_pay_with	{provider} bilen tölemek
+acct_plan_until	{plan} · {date} çenli
+acct_unavailable	Elýeterli däl
+acct_continue_hint	E-poçta, prowaýder ýa-da telefon bilen dowam ediň.
+acct_signed_in_fallback	(girildi)
+acct_email_verified	E-poçta tassyklandy
+acct_email_unverified	E-poçta entek tassyklanmady — gelen hatlaryňyzy barlaň
+acct_signed_in_phone	Telefon bilen girildi
+acct_none_listed	Entek hiç zat ýok
+acct_signed_in_status	Siz girdiňiz.
+acct_created	Akkaunt döredildi. Mümkinçiligiňiz bolanda tassyklamak üçin e-poçtaňyzy barlaň.
+acct_reset_sent	Bu e-poçta üçin akkaunt bar bolsa, dikeldiş baglanyşygy ýolda. Gelen hatlaryňyzy barlaň.
+acct_another_method	başga usul
+acct_exists_via	{email} üçin akkaunt {method} arkaly eýýäm bar. Ilki şol ýol bilen giriň, soňra bu prowaýderi akkaunt sahypaňyzdan baglaň.
+acct_enter_current_pw	Häzirki parolyňyzy giriziň.
+acct_relogin_retry	Çykyň we gaýtadan giriň, soňra gaýtalaň.
+acct_pw_mismatch	Täze parol bilen tassyklama gabat gelmeýär.
+acct_pw_updated	Parol täzelendi.
+acct_enter_email_pw	Parol bilen girişde ulanyljak e-poçtany giriziň.
+acct_pw_added	Parol goşuldy. Indi e-poçta bilen hem girip bilersiňiz.
+acct_method_linked	Giriş usuly baglandy.
+acct_phone_linked	Telefon şu akkaunta baglandy.
+acct_verify_sent	Tassyklama haty iberildi — gelen hatlaryňyzy barlaň.
+shop_pricing_soon	Bahalar ýakynda
+shop_request_quote	Baha teklibini soramak
+shop_add_to_cart	Sebede goşmak
+shop_notify_later	Soňrak habar beriň
+shop_included	Goşulan
+shop_in_cart	{plan} sebediňizde.
+shop_remove	Aýyrmak
+shop_cart_is_empty	Sebet boş.
+shop_prices_unpublished	Bu önüm üçin özbaşdak satyn alyş bahalary entek çap edilmedik. Ýörite baha teklibini soraň ýa-da soňrak gaýdyp geliň.
+shop_cart_cleared	Sebet arassalandy.
+plan_free_title	Hemişe mugt
+plan_free_blurb	Enjamlaryňyzdaky doly ýerli önüm. Bulut tölegi ýok.
+plan_steady_blurb	Işjeň bulut · 10 GB · pes geçirijilik
+plan_swift_blurb	Işjeň bulut · 25 GB · orta geçirijilik
+plan_priority_blurb	Işjeň bulut · 50 GB · iň ýokary standart geçirijilik
+plan_custom_title	Ýörite
+plan_custom_blurb	Ylalaşylan kwota we geçirijilik. Teklip Steady-den pes ýa-da Priority-den ýokary bolup biler.
+boot_reload	Gaýtadan ýükle
+lang_search_placeholder	{n} dilden gözläň…
+lang_search_label	Dil gözlegi
+lang_no_match	Laýyk gelýän netije ýok

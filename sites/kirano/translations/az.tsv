@@ -1,0 +1,235 @@
+# Azerbaijani — Azərbaycan (az). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Nümunə
+download_free	Pulsuz yüklə
+whatsapp_for_a_demo	Demo üçün WhatsApp-a yazın
+free_on_android_windows_and	Android, Windows və Linux-da pulsuz.
+the_grocery_counter	ərzaq kassası
+busy_counter	Məşğul kassa
+kirano_the_grocery_counter	KIRANO · ƏRZAQ KASSASI
+busy_counter_no_internet_still	Məşğul kassa. İnternet yoxdur. Satış davam edir.
+sell_khata_stock_and_the	Satış, nisyə dəftəri, ehtiyat və günün kitabı — öz cihazlarınızda. Dəftərlər · Satış · Alış · Məhsullar. Zal yoxdur, mətbəx yoxdur, masa yoxdur.
+tap_the_bill_to_walk	Kassa satışını izləmək üçün qəbzə toxunun
+cash_memo	Nağd qəbz
+ready	Hazırdır
+total	Cəmi
+tap_to_add_the_first	İlk məhsulu əlavə etmək üçün toxunun
+example_grocery_lines_not_a	Nümunə ərzaq sətirləri, real kassa deyil. Kirano eyni yolla gedir: satış → hesablaşma → günün kitabı.
+n_2_counter_sell	2 · KASSA SATIŞI
+item_quantity_pay_three_taps	Məhsul, say, ödəniş — üç toxunuş.
+upi_qr_ready	UPI QR hazırdır
+example_bill	Nümunə qəbz
+search_by_name_or_short	Ad və ya qısa kodla axtarın
+type_atta_at5_or_an	atta, AT5 və ya ləqəb yazın — sətir qəbzə düşür.
+kg_g_pc_l_ml	kq, q, ədəd, l, ml
+quantity_in_the_unit_the	Qablaşdırmanın vahidində say; qiymət ona uyğun gəlir.
+cash_upi_or_split	Nağd, UPI və ya bölünmüş
+settle_on_the_counter_the	Kassada hesablaşın; günün kitabı ödəniş üsulunu qeyd edir.
+n_3_khata	3 · NİSYƏ DƏFTƏRİ
+credit_without_a_crm_put	CRM olmadan nisyə — onların nisyə dəftərinə yazın.
+ramesh_customer	Ramesh · Müştəri
+due_from_earlier	Əvvəlki borc
+today_s_sale_due	+ bugünkü satış (borc)
+balance	Qalıq
+settle_later_in_parties_part	Sonra Tərəflər bölməsində bağlayın — bir qismi nağd, bir qismi UPI, sətri sıfırlayın.
+due_on_the_bill	Qəbzdəki borc
+what_s_left_goes_on	Qalan məbləğ müştərinin nisyə dəftərinə gedir — ayrıca mühasibat tətbiqi lazım deyil.
+one_party_two_roles	Bir tərəf, iki rol
+customer_ar_and_supplier_ap	Müştəri debitor borcları və təchizatçı kreditor borcları eyni tərəflər dəftərini bölüşür.
+who_when_how_much	Kim, nə vaxt, nə qədər
+every_credit_and_settlement_stays	Hər nisyə və hesablaşma günün kitabında qalır.
+n_4_buy_stock	4 · ALIŞ VƏ EHTİYAT
+buy_from_the_wholesaler_stock	Topdançıdan alın — ehtiyat və kimə borclu olduğunuz birlikdə yenilənir.
+purchase_sharma_wholesale	Alış · Sharma Topdan
+stock_50_kg_ap_7	Ehtiyat +50 kg · Borc ₹ 7,200
+stock_12_l_ap_1	Ehtiyat +12 L · Borc ₹ 1,560
+resale_stock_not_kitchen_raw	Təkrar satış ehtiyatı — mətbəx xammalı deyil. Alışda partiya və son istifadə tarixi istəyə bağlıdır.
+buy_creates_stock	Alış ehtiyat yaradır
+receive_the_goods_the_catalogue	Malı qəbul edin; kataloqdakı say artır.
+who_we_owe	Kimə borcluyuq
+supplier_balance_sits_on_the	Təchizatçının qalığı müştərinin nisyə dəftəri ilə eyni tərəfdə durur.
+low_stock_at_a_glance	Azalan ehtiyat bir baxışda
+inventory_shows_what_is_running	İnventar növbəti basabasdan əvvəl nəyin qurtardığını göstərir.
+n_5_day_book	5 · GÜNÜN KİTABI
+cash_vs_upi_counted_and	Nağd və UPI ayrıca sayılır — fərq isə adı ilə göstərilir.
+today_s_drawer	Bugünkü kassa
+opening_float	Açılış qalığı
+cash_sales	+ nağd satışlar
+upi_sales	+ UPI satışları
+cash_paid_out	− ödənilən nağd
+expected_cash	Gözlənilən nağd
+counted	Sayılıb
+short	Çatışmır
+tenders_stay_separate	Ödəniş üsulları ayrı qalır
+cash_and_upi_never_mix	Nağd və UPI heç vaxt bir sirli cəmdə qarışmır.
+shift_close	Növbənin bağlanışı
+close_the_shift_print_the	Növbəni bağlayın, qəbzi çap edin, növbətini təmiz başlayın.
+gst_facing_bills	GST-yə uyğun hesablar
+tax_invoice_or_cash_memo	Vergi hesab-fakturası və ya nağd qəbz — gün hesabatında ikisi də var.
+books_sell_buy_items_four	Dəftərlər · Satış · Alış · Məhsullar — dörd ekran, restoran zalı yoxdur.
+n_6_internet_down	6 · İNTERNET KƏSİLİB?
+the_internet_drops_the_counter	İnternet kəsilir. Kassa satmağa davam edir.
+router_no_internet	Router: internet yoxdur
+main_counter_selling_and_settling	Əsas kassa: satır və hesablaşır
+second_till_joined_on_your	İkinci kassa: öz Wi-Fi-ınıza qoşulub
+books_live_on_the_shop	Dəftərlər mağazanın cihazlarındadır
+when_the_internet_drops_mid	Basabasın ortasında internet kəsiləndə kassada heç nə onu gözləmir.
+one_server_lan_clients	Bir server, LAN müştəriləri
+extra_tills_share_the_same	Əlavə kassalar eyni dəftərləri mağaza şəbəkəsi ilə bölüşür.
+n_7_free_forever_locally	7 · YERLİ OLARAQ HƏMİŞƏLİK PULSUZ
+free_forever_on_your_devices	Cihazlarınızda həmişəlik pulsuz.
+no_per_bill_charge	Qəbz başına ödəniş yoxdur
+no_fee_per_sale_item	Yerli quraşdırmada satış, məhsul, kassa və ya işçi PIN-i başına haqq yoxdur.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Kassanın arxasındakı telefonda da, masaüstü kassada da eyni Kirano.
+optional_kumkaj_cloud	İstəyə bağlı Kumkaj Cloud
+yearly_steady_6k_swift_12k	İllik Steady ₹6k · Swift ₹14k · Priority ₹28k, vergisiz (və ya fərdi təklif). /shop-da alın.
+n_8_start	8 · BAŞLAYIN
+put_kirano_on_the_counter	Kirano-nu kassaya qoyun.
+download_free_or_whatsapp_for	Pulsuz yükləyin və ya mağaza növünüz və şəhərinizlə tanışlıq üçün WhatsApp-a yazın.
+privacy	Məxfilik
+terms	Şərtlər
+cancellation	Ləğvetmə
+cloud_shop	Bulud mağazası
+account	Hesab
+chapter_counter_sell	Kassa satışı
+chapter_khata	Nisyə dəftəri
+chapter_buy_stock	Alış və ehtiyat
+chapter_day_book	Günün kitabı
+chapter_extra_till	Əlavə kassa
+chapter_offline	Oflayn
+chapter_start	Başla
+bill_selling	Satılır
+bill_settle	Hesablaş
+bill_paid	Ödənilib
+bill_next_item	Növbəti məhsulu əlavə etmək üçün toxunun
+bill_settle_hint	Hesablaşmaq üçün toxunun — nağd və ya UPI
+bill_cash_return	Nağd ₹ 600 · qalıq ₹ 15
+bill_paid_line	Ödənilib · günün kitabı yeniləndi
+lan_eyebrow	6 · ƏLAVƏ KASSA
+lan_title	Mağazanın Wi-Fi-ında daha bir kassa.
+cta_installers_note	Quraşdırıcılar hər biri təmiz kompüterdə quraşdırma yoxlamasından keçəndə burada yerləşdiriləcək. O vaxta qədər WhatsApp-da demo istəyin.
+cta_whatsapp_soon	WhatsApp demo xətti tezliklə açılır. Mesajınız belə olacaq: «{message}».
+acct_page_title	Hesab — Kirano
+acct_lede	Sayt və tətbiqlər üçün bir hesab — yeni olsanız da, qayıtsanız da eyni forma.
+acct_email	E-poçt
+acct_name_optional	Ad (istəyə bağlı)
+acct_password	Parol
+acct_continue	Davam et
+acct_forgot	Parolu unutmusunuz?
+acct_reset_hint	Sıfırlama keçidini e-poçtla göndərəcəyik. Qeydiyyatdan keçdiyiniz ünvandan istifadə edin.
+acct_send_reset	Sıfırlama keçidini göndər
+acct_cancel	Ləğv et
+acct_or_continue	və ya bununla davam edin
+acct_phone	Telefon
+acct_mobile	Mobil nömrə
+acct_send_sms	SMS kodu göndər
+acct_sms_code	SMS kodu
+acct_sms_expired	SMS sessiyasının vaxtı bitdi — yeni kod istəyin.
+acct_auth_timeout	Giriş xidmətlərinə qoşulmaq mümkün olmadı. İnternet bağlantınızı yoxlayın və səhifəni yeniləyin.
+acct_confirm_code	Kodu təsdiqlə
+acct_signed_in	Daxil olunub
+acct_signed_in_as	Daxil olan
+acct_status	Vəziyyət
+acct_sign_in_methods	Giriş üsulları
+acct_cloud_username	Bulud istifadəçi adı
+acct_plan	Tarif
+acct_resend_verify	Təsdiq məktubunu yenidən göndər
+acct_sign_out	Çıxış
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Cari parol
+acct_email_for_password	Parolla giriş üçün e-poçt
+acct_new_password	Yeni parol
+acct_confirm_new_password	Yeni parolu təsdiqləyin
+acct_add_way	Başqa giriş üsulu əlavə edin
+acct_link_hint	Biri işləməsə girişi bərpa edə bilmək üçün üsulları eyni hesaba bağlayın.
+acct_link_google	Google-u bağla
+acct_link_microsoft	Microsoft-u bağla
+acct_link_github	GitHub-ı bağla
+acct_link_phone	Telefonu bağla
+acct_send_sms_link	Bağlamaq üçün SMS göndər
+acct_confirm_link_phone	Təsdiqlə və telefonu bağla
+shop_page_title	Mağaza — Kirano
+shop_lede	İllik bulud tarifləri — vergi ödənişdə əlavə olunur. Öz cihazlarınızdakı tam Kirano tətbiqi həmişəlik pulsuz və reklamsızdır.
+shop_cart	Səbət
+shop_cart_empty_hint	Səbətiniz boşdur. Steady, Swift və ya Priority əlavə edin.
+shop_checkout	Ödəniş
+shop_clear	Təmizlə
+shop_checkout_hint	Ödəniş əvvəlcə sizi Hesab bölməsində daxil edir, sonra ödənişə başlayır.
+acct_billing_hint	İllik tariflər — vergi ödənişdə ödəniş şlüzü tərəfindən əlavə olunur. Yerli istifadə həmişəlik pulsuzdur. Fərdi tarif qiymət təklifidir (Steady-dən aşağı və ya Priority-dən yuxarı ola bilər).
+shop_cloud_plans	Bulud tarifləri
+acct_federated	Birləşmiş giriş
+acct_err_invalid_email	Düzgün e-poçt ünvanı daxil edin.
+acct_err_weak_password	Ən azı 6 simvollu parol istifadə edin.
+acct_err_wrong_password	Parol səhvdir.
+acct_err_invalid_credential	E-poçt və ya parol səhvdir.
+acct_err_popup_closed	Giriş pəncərəsi bağlandı.
+acct_err_popup_cancelled	Giriş ləğv olundu.
+acct_err_unauthorized_domain	Bu domen Firebase Auth üçün icazəli deyil.
+acct_err_method_disabled	Bu giriş üsulu hələ aktiv deyil.
+acct_err_too_many	Həddən çox cəhd. Sonra yenidən cəhd edin.
+acct_err_phone_format	Ölkə kodu ilə tam telefon nömrəsi istifadə edin (məs. +91…).
+acct_err_sms_code	Bu SMS kodu səhvdir və ya vaxtı keçib.
+acct_err_no_account	Bu e-poçtla hesab yoxdur. Yaratmaq üçün davam edin və ya başqa üsuldan istifadə edin.
+acct_err_recent_login	Təhlükəsizlik üçün yenidən daxil olun, sonra bu dəyişikliyi təkrar edin.
+acct_err_credential_in_use	Bu giriş üsulu artıq başqa hesabda istifadə olunur.
+acct_err_email_in_use	Bu e-poçt artıq başqa hesabda istifadə olunur.
+acct_err_already_linked	Bu üsul artıq bu hesaba bağlıdır.
+acct_err_exists_other_method	Bu e-poçtla başqa giriş üsulundan istifadə edən hesab artıq mövcuddur. Əvvəlcə həmin üsulla daxil olun, sonra bunu hesab səhifənizdən bağlayın.
+acct_err_generic	Nəsə səhv getdi.
+acct_method_password	E-poçt və parol
+acct_pw_hint_change	Parolunuzu dəyişin. Cari parolla təsdiqləyəcəksiniz.
+acct_pw_hint_add	E-poçtla da daxil ola bilmək üçün parol əlavə edin (provayder əlçatan olmayanda faydalıdır).
+acct_pw_change	Parolu dəyiş
+acct_pw_add	Parol əlavə et
+acct_billing_off	Bulud API-də ödəniş sistemi hələ aktiv deyil.
+price_quote	Qiymət təklifi
+price_per_year	₹{amount}/il, vergisiz
+acct_pay_received	Ödəniş alındı — tarifiniz yenilənir…
+acct_pay_declined	Ödəniş rədd edildi və ya alınmadı
+acct_pay_failed_detail	{detail}. Tarifiniz dəyişmədi.
+acct_checkout_closed	Ödəniş pəncərəsi bağlandı — heç bir ödəniş tamamlanmadı. Tarifiniz dəyişməyib.
+acct_checkout_failed	Ödəniş alınmadı
+acct_pay_with	{provider} ilə ödə
+acct_plan_until	{plan} · {date} tarixinədək
+acct_unavailable	Əlçatan deyil
+acct_continue_hint	E-poçt, provayder və ya telefonla davam edin.
+acct_signed_in_fallback	(daxil olunub)
+acct_email_verified	E-poçt təsdiqlənib
+acct_email_unverified	E-poçt hələ təsdiqlənməyib — gələnlər qutusuna baxın
+acct_signed_in_phone	Telefonla daxil olunub
+acct_none_listed	Hələ heç nə yoxdur
+acct_signed_in_status	Daxil oldunuz.
+acct_created	Hesab yaradıldı. Fürsət olanda təsdiq üçün e-poçtunuza baxın.
+acct_reset_sent	Bu e-poçt üçün hesab varsa, sıfırlama keçidi yoldadır. Gələnlər qutusuna baxın.
+acct_another_method	başqa üsul
+acct_exists_via	{email} üçün hesab artıq {method} vasitəsilə mövcuddur. Əvvəlcə həmin yolla daxil olun, sonra bu provayderi hesab səhifənizdən bağlayın.
+acct_enter_current_pw	Cari parolunuzu daxil edin.
+acct_relogin_retry	Çıxış edin və yenidən daxil olun, sonra təkrar cəhd edin.
+acct_pw_mismatch	Yeni parol və təsdiq uyğun gəlmir.
+acct_pw_updated	Parol yeniləndi.
+acct_enter_email_pw	Parolla giriş üçün istifadə ediləcək e-poçtu daxil edin.
+acct_pw_added	Parol əlavə olundu. İndi e-poçtla da daxil ola bilərsiniz.
+acct_method_linked	Giriş üsulu bağlandı.
+acct_phone_linked	Telefon bu hesaba bağlandı.
+acct_verify_sent	Təsdiq məktubu göndərildi — gələnlər qutusuna baxın.
+shop_pricing_soon	Qiymətlər tezliklə
+shop_request_quote	Qiymət təklifi istə
+shop_add_to_cart	Səbətə əlavə et
+shop_notify_later	Sonra mənə xəbər ver
+shop_included	Daxildir
+shop_in_cart	{plan} səbətinizdədir.
+shop_remove	Sil
+shop_cart_is_empty	Səbət boşdur.
+shop_prices_unpublished	Bu məhsul üçün özünəxidmət qiymətləri hələ dərc olunmayıb. Fərdi qiymət təklifi istəyin və ya sonra yenidən baxın.
+shop_cart_cleared	Səbət təmizləndi.
+plan_free_title	Həmişəlik pulsuz
+plan_free_blurb	Cihazlarınızda tam yerli məhsul. Bulud haqqı yoxdur.
+plan_steady_blurb	Canlı bulud · 10 GB · aşağı ötürmə zolağı
+plan_swift_blurb	Canlı bulud · 25 GB · orta ötürmə zolağı
+plan_priority_blurb	Canlı bulud · 50 GB · ən yüksək standart ötürmə zolağı
+plan_custom_title	Fərdi
+plan_custom_blurb	Razılaşdırılmış kvota və ötürmə zolağı. Təklif Steady-dən aşağı və ya Priority-dən yuxarı ola bilər.
+boot_reload	Yenidən yüklə
+lang_search_placeholder	{n} dildə axtarın…
+lang_search_label	Dil axtarın
+lang_no_match	Uyğun dil yoxdur

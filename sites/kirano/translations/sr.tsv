@@ -1,0 +1,235 @@
+# Serbian — Српски (sr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Пример
+download_free	Преузмите бесплатно
+whatsapp_for_a_demo	Демо преко WhatsApp-а
+free_on_android_windows_and	Бесплатно за Android, Windows и Linux.
+the_grocery_counter	каса продавнице мешовите робе
+busy_counter	Гужва на каси
+kirano_the_grocery_counter	KIRANO · КАСА ПРОДАВНИЦЕ МЕШОВИТЕ РОБЕ
+busy_counter_no_internet_still	Гужва на каси. Нема интернета. Продаја иде даље.
+sell_khata_stock_and_the	Продаја, књига дужника, залихе и дневник — на вашим сопственим уређајима. Књиге · Продаја · Набавка · Ставке. Без сале, без кухиње, без столова.
+tap_the_bill_to_walk	Додирните рачун и прођите продају на каси
+cash_memo	Готовински рачун
+ready	Спремно
+total	Укупно
+tap_to_add_the_first	Додирните за додавање прве ставке
+example_grocery_lines_not_a	Пример ставки из продавнице, не права каса. Kirano иде истим путем: продаја → наплата → дневник.
+n_2_counter_sell	2 · ПРОДАЈА НА КАСИ
+item_quantity_pay_three_taps	Ставка, количина, плаћање — три додира.
+upi_qr_ready	UPI QR спреман
+example_bill	Пример рачуна
+search_by_name_or_short	Тражите по називу или кратком коду
+type_atta_at5_or_an	Упишите atta, AT5 или надимак — ред иде на рачун.
+kg_g_pc_l_ml	кг, г, ком, л, мл
+quantity_in_the_unit_the	Количина у јединици паковања; цена следи.
+cash_upi_or_split	Готовина, UPI или подељено
+settle_on_the_counter_the	Наплатите на каси; дневник бележи начин плаћања.
+n_3_khata	3 · КЊИГА ДУЖНИКА
+credit_without_a_crm_put	Кредит без CRM-а — упишите га у њихову књигу дужника.
+ramesh_customer	Рамеш · Муштерија
+due_from_earlier	Ранији дуг
+today_s_sale_due	+ данашња продаја (на дуг)
+balance	Салдо
+settle_later_in_parties_part	Измирите касније под Странама — део готовином, део преко UPI-ја, и ред је на нули.
+due_on_the_bill	Дуг на рачуну
+what_s_left_goes_on	Остатак иде у књигу дужника муштерије — без засебне књиговодствене апликације.
+one_party_two_roles	Једна страна, две улоге
+customer_ar_and_supplier_ap	Потраживања од муштерија и обавезе према добављачима деле исту књигу страна.
+who_when_how_much	Ко, када, колико
+every_credit_and_settlement_stays	Сваки кредит и свако измирење остају у дневнику.
+n_4_buy_stock	4 · НАБАВКА И ЗАЛИХЕ
+buy_from_the_wholesaler_stock	Купујте од велетрговца — залихе и оно што дугујете ажурирају се заједно.
+purchase_sharma_wholesale	Набавка · Sharma велепродаја
+stock_50_kg_ap_7	Залихе +50 kg · За плаћање ₹ 7.200
+stock_12_l_ap_1	Залихе +12 L · За плаћање ₹ 1.560
+resale_stock_not_kitchen_raw	Роба за препродају — не кухињске намирнице. Серија и рок трајања при набавци по жељи.
+buy_creates_stock	Набавка ствара залихе
+receive_the_goods_the_catalogue	Примите робу; количина у каталогу расте.
+who_we_owe	Коме дугујемо
+supplier_balance_sits_on_the	Салдо добављача налази се уз исту страну као и књига дужника муштерије.
+low_stock_at_a_glance	Ниске залихе на први поглед
+inventory_shows_what_is_running	Залихе показују шта понестаје пре следеће гужве.
+n_5_day_book	5 · ДНЕВНИК
+cash_vs_upi_counted_and	Готовина и UPI пребројани одвојено — а разлика именована.
+today_s_drawer	Данашња фиока
+opening_float	Почетни депозит
+cash_sales	+ готовинска продаја
+upi_sales	+ продаја преко UPI-ја
+cash_paid_out	− исплаћена готовина
+expected_cash	Очекивана готовина
+counted	Пребројано
+short	Мањак
+tenders_stay_separate	Начини плаћања остају одвојени
+cash_and_upi_never_mix	Готовина и UPI никад се не мешају у један загонетан збир.
+shift_close	Затварање смене
+close_the_shift_print_the	Затворите смену, одштампајте извештај, следећу почните испочетка.
+gst_facing_bills	Рачуни у складу са GST-ом
+tax_invoice_or_cash_memo	Порески рачун или готовински рачун — дневни извештај садржи оба.
+books_sell_buy_items_four	Књиге · Продаја · Набавка · Ставке — четири екрана и никаква ресторанска сала.
+n_6_internet_down	6 · НЕМА ИНТЕРНЕТА?
+the_internet_drops_the_counter	Интернет падне. Каса наставља да продаје.
+router_no_internet	Рутер: нема интернета
+main_counter_selling_and_settling	Главна каса: продаје и наплаћује
+second_till_joined_on_your	Друга каса: повезана на ваш сопствени Wi-Fi
+books_live_on_the_shop	Књиге су на уређајима продавнице
+when_the_internet_drops_mid	Кад интернет падне усред гужве, ништа на каси не чека на њега.
+one_server_lan_clients	Један сервер, LAN клијенти
+extra_tills_share_the_same	Додатне касе деле исте књиге преко мреже продавнице.
+n_7_free_forever_locally	7 · ЛОКАЛНО ЗАУВЕК БЕСПЛАТНО
+free_forever_on_your_devices	Заувек бесплатно на вашим уређајима.
+no_per_bill_charge	Без накнаде по рачуну
+no_fee_per_sale_item	Без накнаде по продаји, ставци, каси или PIN-у радника на локалној инсталацији.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Исти Kirano на телефону иза пулта и на стоној каси.
+optional_kumkaj_cloud	Необавезни Kumkaj Cloud
+yearly_steady_6k_swift_12k	Годишње Steady ₹6k · Swift ₹14k · Priority ₹28k без пореза (или понуда по мери). Куповина на /shop.
+n_8_start	8 · ПОЧНИТЕ
+put_kirano_on_the_counter	Поставите Kirano на касу.
+download_free_or_whatsapp_for	Преузмите бесплатно или пишите на WhatsApp за презентацију према врсти ваше продавнице и граду.
+privacy	Приватност
+terms	Услови
+cancellation	Отказивање
+cloud_shop	Продавница у облаку
+account	Мој налог
+chapter_counter_sell	Продаја на каси
+chapter_khata	Књига дужника
+chapter_buy_stock	Набавка и залихе
+chapter_day_book	Дневник
+chapter_extra_till	Додатна каса
+chapter_offline	Без интернета
+chapter_start	Почетак
+bill_selling	Продаја у току
+bill_settle	Наплати
+bill_paid	Плаћено
+bill_next_item	Додирните за додавање следеће ставке
+bill_settle_hint	Додирните за наплату — готовина или UPI
+bill_cash_return	Готовина ₹ 600 · кусур ₹ 15
+bill_paid_line	Плаћено · дневник ажуриран
+lan_eyebrow	6 · ДОДАТНА КАСА
+lan_title	Још једна каса на Wi-Fi-ју продавнице.
+cta_installers_note	Инсталациони пакети појавиће се овде чим сваки прође инсталацију на чистом рачунару. До тада затражите демо на WhatsApp-у.
+cta_whatsapp_soon	Демо линија на WhatsApp-у ускоро се отвара. Ваша порука ће гласити: „{message}“.
+acct_page_title	Налог — Kirano
+acct_lede	Један налог за сајт и апликације — исти образац за нове и за оне који се враћају.
+acct_email	Е-пошта
+acct_name_optional	Име (необавезно)
+acct_password	Лозинка
+acct_continue	Настави
+acct_forgot	Заборавили сте лозинку?
+acct_reset_hint	Послаћемо вам линк за ресетовање. Употребите адресу са којом сте се регистровали.
+acct_send_reset	Пошаљи линк за ресетовање
+acct_cancel	Откажи
+acct_or_continue	или наставите преко
+acct_phone	Телефон
+acct_mobile	Број мобилног
+acct_send_sms	Пошаљи SMS код
+acct_sms_code	SMS код
+acct_sms_expired	SMS сесија је истекла — затражите нови код.
+acct_auth_timeout	Није могуће повезати се са услугама за пријаву. Проверите везу и освежите страницу.
+acct_confirm_code	Потврди код
+acct_signed_in	Пријављени сте
+acct_signed_in_as	Пријављени налог
+acct_status	Стање
+acct_sign_in_methods	Начини пријаве
+acct_cloud_username	Корисничко име у облаку
+acct_plan	Пакет
+acct_resend_verify	Поново пошаљи е-поруку за потврду
+acct_sign_out	Одјави се
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Тренутна лозинка
+acct_email_for_password	Е-пошта за пријаву лозинком
+acct_new_password	Нова лозинка
+acct_confirm_new_password	Потврдите нову лозинку
+acct_add_way	Додајте други начин пријаве
+acct_link_hint	Повежите начине са истим налогом да бисте могли да вратите приступ ако један закаже.
+acct_link_google	Повежи Google
+acct_link_microsoft	Повежи Microsoft
+acct_link_github	Повежи GitHub
+acct_link_phone	Повежи телефон
+acct_send_sms_link	Пошаљи SMS за повезивање
+acct_confirm_link_phone	Потврди и повежи телефон
+shop_page_title	Продавница — Kirano
+shop_lede	Годишњи пакети у облаку — порез се додаје при плаћању. Цела апликација Kirano на вашим сопственим уређајима остаје заувек бесплатна и без реклама.
+shop_cart	Корпа
+shop_cart_empty_hint	Корпа је празна. Додајте Steady, Swift или Priority.
+shop_checkout	На касу
+shop_clear	Испразни
+shop_checkout_hint	Каса вас прво пријави на налог, а затим покреће плаћање.
+acct_billing_hint	Годишњи пакети — порез додаје платни пролаз при плаћању. Локална употреба остаје заувек бесплатна. По мери је понуда (може бити испод Steady-ја или изнад Priority-ја).
+shop_cloud_plans	Пакети у облаку
+acct_federated	Федерисана пријава
+acct_err_invalid_email	Унесите исправну адресу е-поште.
+acct_err_weak_password	Употребите лозинку од најмање 6 знакова.
+acct_err_wrong_password	Погрешна лозинка.
+acct_err_invalid_credential	Погрешна е-пошта или лозинка.
+acct_err_popup_closed	Прозор за пријаву је затворен.
+acct_err_popup_cancelled	Пријава је отказана.
+acct_err_unauthorized_domain	Овај домен није овлашћен за Firebase Auth.
+acct_err_method_disabled	Тај начин пријаве још није укључен.
+acct_err_too_many	Превише покушаја. Покушајте касније.
+acct_err_phone_format	Употребите цео број телефона са позивним бројем земље (нпр. +91…).
+acct_err_sms_code	Тај SMS код је погрешан или је истекао.
+acct_err_no_account	Нема налога са том е-поштом. Наставите да бисте га направили или употребите други начин.
+acct_err_recent_login	Због безбедности поново се пријавите, а затим поновите ову промену.
+acct_err_credential_in_use	Тај начин пријаве већ користи други налог.
+acct_err_email_in_use	Ту е-пошту већ користи други налог.
+acct_err_already_linked	Тај начин је већ повезан са овим налогом.
+acct_err_exists_other_method	Са овом е-поштом већ постоји налог са другим начином пријаве. Прво се пријавите тим начином, а затим повежите овај на страници налога.
+acct_err_generic	Нешто је пошло наопако.
+acct_method_password	Е-пошта и лозинка
+acct_pw_hint_change	Промените лозинку. Потврдићете је тренутном.
+acct_pw_hint_add	Додајте лозинку да бисте могли да се пријавите и е-поштом (корисно ако пружалац услуге није доступан).
+acct_pw_change	Промени лозинку
+acct_pw_add	Додај лозинку
+acct_billing_off	Наплата још није укључена у API-ју облака.
+price_quote	Понуда
+price_per_year	₹{amount}/год. без пореза
+acct_pay_received	Плаћање примљено — освежавамо ваш пакет…
+acct_pay_declined	Плаћање је одбијено или није успело
+acct_pay_failed_detail	{detail}. Ваш пакет није промењен.
+acct_checkout_closed	Каса затворена — плаћање није завршено. Ваш пакет је непромењен.
+acct_checkout_failed	Плаћање није успело
+acct_pay_with	Плати преко {provider}
+acct_plan_until	{plan} · до {date}
+acct_unavailable	Недоступно
+acct_continue_hint	Наставите е-поштом, преко пружаоца или телефоном.
+acct_signed_in_fallback	(пријављени)
+acct_email_verified	Е-пошта потврђена
+acct_email_unverified	Е-пошта још није потврђена — проверите пријемно сандуче
+acct_signed_in_phone	Пријављени телефоном
+acct_none_listed	Засад ништа
+acct_signed_in_status	Пријављени сте.
+acct_created	Налог је направљен. Кад стигнете, потврдите га преко е-поште.
+acct_reset_sent	Ако за ту е-пошту постоји налог, линк за ресетовање је на путу. Проверите пријемно сандуче.
+acct_another_method	други начин
+acct_exists_via	Налог за {email} већ постоји преко {method}. Прво се пријавите на тај начин, а затим повежите овог пружаоца на страници налога.
+acct_enter_current_pw	Унесите тренутну лозинку.
+acct_relogin_retry	Одјавите се и поново пријавите, а затим покушајте опет.
+acct_pw_mismatch	Нова лозинка и потврда се не подударају.
+acct_pw_updated	Лозинка је ажурирана.
+acct_enter_email_pw	Унесите е-пошту за пријаву лозинком.
+acct_pw_added	Лозинка је додата. Сада можете да се пријавите и е-поштом.
+acct_method_linked	Начин пријаве је повезан.
+acct_phone_linked	Телефон је повезан са овим налогом.
+acct_verify_sent	Е-порука за потврду послата — проверите пријемно сандуче.
+shop_pricing_soon	Цене ускоро
+shop_request_quote	Затражи понуду
+shop_add_to_cart	Додај у корпу
+shop_notify_later	Обавести ме касније
+shop_included	Укључено
+shop_in_cart	{plan} је у вашој корпи.
+shop_remove	Уклони
+shop_cart_is_empty	Корпа је празна.
+shop_prices_unpublished	Цене за самосталну куповину овог производа још нису објављене. Затражите понуду по мери или навратите касније.
+shop_cart_cleared	Корпа је испражњена.
+plan_free_title	Заувек бесплатно
+plan_free_blurb	Цео локални производ на вашим уређајима. Без накнаде за облак.
+plan_steady_blurb	Активни облак · 10 GB · нижа пропусност
+plan_swift_blurb	Активни облак · 25 GB · средња пропусност
+plan_priority_blurb	Активни облак · 50 GB · највиша стандардна пропусност
+plan_custom_title	По мери
+plan_custom_blurb	Договорена квота и пропусност. Понуда може бити испод Steady-ја или изнад Priority-ја.
+boot_reload	Поново учитај
+lang_search_placeholder	Претражите {n} језика…
+lang_search_label	Претрага језика
+lang_no_match	Нема подударања

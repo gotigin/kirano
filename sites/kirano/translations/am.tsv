@@ -1,0 +1,235 @@
+# Amharic — አማርኛ (am). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ምሳሌ
+download_free	በነፃ ያውርዱ
+whatsapp_for_a_demo	ለማሳያ በWhatsApp
+free_on_android_windows_and	በAndroid፣ Windows እና Linux ላይ ነፃ።
+the_grocery_counter	የሸቀጣሸቀጥ ካውንተር
+busy_counter	የተጨናነቀ ካውንተር
+kirano_the_grocery_counter	KIRANO · የሸቀጣሸቀጥ ካውንተር
+busy_counter_no_internet_still	የተጨናነቀ ካውንተር። ኢንተርኔት የለም። አሁንም ሂሳብ ይሰራል።
+sell_khata_stock_and_the	ሽያጭ፣ የዱቤ መዝገብ፣ ክምችት እና የቀን መዝገብ — በራስዎ መሣሪያዎች ላይ። የቀን መዝገብ · ሽያጭ · ግዢ · እቃዎች። አዳራሽ የለም፣ ኩሽና የለም፣ ጠረጴዛ የለም።
+tap_the_bill_to_walk	የካውንተር ሽያጭን ለመከተል ሂሳቡን ይንኩ
+cash_memo	የጥሬ ገንዘብ ደረሰኝ
+ready	ዝግጁ
+total	ድምር
+tap_to_add_the_first	የመጀመሪያውን እቃ ለማከል ይንኩ
+example_grocery_lines_not_a	የሸቀጣሸቀጥ ምሳሌ መስመሮች እንጂ እውነተኛ ገንዘብ መቀበያ አይደሉም። Kirano ያንኑ መንገድ ይከተላል፦ ሽያጭ → ክፍያ → የቀን መዝገብ።
+n_2_counter_sell	2 · የካውንተር ሽያጭ
+item_quantity_pay_three_taps	እቃ፣ ብዛት፣ ክፍያ — ሦስት ንክኪዎች።
+upi_qr_ready	UPI QR ዝግጁ ነው
+example_bill	የሂሳብ ምሳሌ
+search_by_name_or_short	በስም ወይም በአጭር ኮድ ይፈልጉ
+type_atta_at5_or_an	atta፣ AT5 ወይም ተለዋጭ ስም ይጻፉ — መስመሩ በሂሳቡ ላይ ይሰፍራል።
+kg_g_pc_l_ml	ኪ.ግ፣ ግ፣ ፍሬ፣ ሊ፣ ሚ.ሊ
+quantity_in_the_unit_the	ብዛት በእሽጉ መለኪያ ይገባል፤ ዋጋውም ይከተላል።
+cash_upi_or_split	ጥሬ ገንዘብ፣ UPI ወይም የተከፋፈለ
+settle_on_the_counter_the	በካውንተሩ ላይ ሂሳብ ይዝጉ፤ የቀን መዝገቡ የክፍያ ዘዴውን ይመዘግባል።
+n_3_khata	3 · የዱቤ መዝገብ
+credit_without_a_crm_put	ያለ CRM ዱቤ — በዱቤ መዝገባቸው ላይ ያስፍሩት።
+ramesh_customer	Ramesh · ደንበኛ
+due_from_earlier	የቀድሞ ዱቤ
+today_s_sale_due	+ የዛሬ ሽያጭ (ዱቤ)
+balance	ቀሪ ሂሳብ
+settle_later_in_parties_part	በኋላ በተዋዋዮች ውስጥ ሂሳቡን ይዝጉ — ከፊሉ በጥሬ ገንዘብ፣ ከፊሉ በUPI፣ መስመሩን ያጽዱ።
+due_on_the_bill	በሂሳቡ ላይ ዱቤ
+what_s_left_goes_on	የቀረው ወደ ደንበኛው የዱቤ መዝገብ ይሄዳል — የተለየ የሂሳብ መተግበሪያ አያስፈልግም።
+one_party_two_roles	አንድ ተዋዋይ፣ ሁለት ሚና
+customer_ar_and_supplier_ap	ደንበኞች ያለባቸው ዕዳ እና ለአቅራቢዎች ያለብዎት ዕዳ በአንድ የተዋዋዮች መዝገብ ውስጥ ናቸው።
+who_when_how_much	ማን፣ መቼ፣ ስንት
+every_credit_and_settlement_stays	እያንዳንዱ ዱቤ እና ክፍያ በቀን መዝገቡ ውስጥ ይቆያል።
+n_4_buy_stock	4 · ግዢ እና ክምችት
+buy_from_the_wholesaler_stock	ከጅምላ ሻጭ ይግዙ — ክምችቱ እና ለማን ዕዳ እንዳለብዎት አብረው ይዘምናሉ።
+purchase_sharma_wholesale	ግዢ · Sharma Wholesale
+stock_50_kg_ap_7	ክምችት +50 kg · ዕዳ ₹ 7,200
+stock_12_l_ap_1	ክምችት +12 L · ዕዳ ₹ 1,560
+resale_stock_not_kitchen_raw	ለዳግም ሽያጭ የሚውል ክምችት — የኩሽና ጥሬ እቃ አይደለም። በግዢው ላይ ባች እና የሚያበቃበት ቀን አማራጭ ናቸው።
+buy_creates_stock	ግዢ ክምችት ይፈጥራል
+receive_the_goods_the_catalogue	እቃዎቹን ይረከቡ፤ በካታሎጉ ውስጥ ያለው ብዛት ይጨምራል።
+who_we_owe	ዕዳ ያለብን ለማን ነው
+supplier_balance_sits_on_the	የአቅራቢው ቀሪ ሂሳብ ከደንበኛው የዱቤ መዝገብ ጋር በዚያው ተዋዋይ ላይ ይቀመጣል።
+low_stock_at_a_glance	ዝቅተኛ ክምችት በአንድ እይታ
+inventory_shows_what_is_running	የክምችት ዝርዝሩ ከቀጣዩ ግርግር በፊት እያለቀ ያለውን ያሳያል።
+n_5_day_book	5 · የቀን መዝገብ
+cash_vs_upi_counted_and	ጥሬ ገንዘብ እና UPI ለየብቻ ተቆጥረው — ልዩነቱም በስም ይገለጻል።
+today_s_drawer	የዛሬው መሳቢያ
+opening_float	መነሻ ገንዘብ
+cash_sales	+ የጥሬ ገንዘብ ሽያጭ
+upi_sales	+ የUPI ሽያጭ
+cash_paid_out	− የወጣ ጥሬ ገንዘብ
+expected_cash	የሚጠበቀው ጥሬ ገንዘብ
+counted	ተቆጥሯል
+short	ጉድለት
+tenders_stay_separate	የክፍያ ዘዴዎች ለየብቻ ይቆያሉ
+cash_and_upi_never_mix	ጥሬ ገንዘብ እና UPI በጭራሽ ወደ አንድ ምስጢራዊ ድምር አይቀላቀሉም።
+shift_close	የፈረቃ መዝጊያ
+close_the_shift_print_the	ፈረቃውን ይዝጉ፣ ወረቀቱን ያትሙ፣ ቀጣዩን ንጹህ አድርገው ይጀምሩ።
+gst_facing_bills	GST ያላቸው ሂሳቦች
+tax_invoice_or_cash_memo	የግብር ደረሰኝ ወይም የጥሬ ገንዘብ ደረሰኝ — የቀኑ ሪፖርት ሁለቱንም ይይዛል።
+books_sell_buy_items_four	የቀን መዝገብ · ሽያጭ · ግዢ · እቃዎች — አራት ስክሪኖች፣ የምግብ ቤት አዳራሽም የለም።
+n_6_internet_down	6 · ኢንተርኔት ተቋርጧል?
+the_internet_drops_the_counter	ኢንተርኔቱ ይቋረጣል። ካውንተሩ መሸጡን ይቀጥላል።
+router_no_internet	ራውተር፦ ኢንተርኔት የለም
+main_counter_selling_and_settling	ዋናው ካውንተር፦ እየሸጠ ሂሳብ እየዘጋ
+second_till_joined_on_your	ሁለተኛው ገንዘብ መቀበያ፦ በራስዎ Wi-Fi ተገናኝቷል
+books_live_on_the_shop	መዝገቦች በሱቁ መሣሪያዎች ላይ ይኖራሉ
+when_the_internet_drops_mid	በግርግሩ መሃል ኢንተርኔት ሲቋረጥ በካውንተሩ ላይ ምንም ነገር አይጠብቀውም።
+one_server_lan_clients	አንድ ሰርቨር፣ በLAN የተገናኙ መሣሪያዎች
+extra_tills_share_the_same	ተጨማሪ ገንዘብ መቀበያዎች በሱቁ አውታረ መረብ ላይ ያንኑ መዝገብ ይጋራሉ።
+n_7_free_forever_locally	7 · በመሣሪያዎ ላይ ለዘላለም ነፃ
+free_forever_on_your_devices	በመሣሪያዎችዎ ላይ ለዘላለም ነፃ።
+no_per_bill_charge	በሂሳብ ክፍያ የለም
+no_fee_per_sale_item	በመሣሪያዎ ላይ በተጫነው ሥሪት በሽያጭ፣ በእቃ፣ በገንዘብ መቀበያ ወይም በሰራተኛ PIN ክፍያ የለም።
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	ከካውንተሩ ጀርባ ባለው ስልክ እና በዴስክቶፕ ገንዘብ መቀበያው ላይ ያው Kirano።
+optional_kumkaj_cloud	አማራጭ Kumkaj Cloud
+yearly_steady_6k_swift_12k	ዓመታዊ Steady ₹6k · Swift ₹14k · Priority ₹28k ግብርን ሳይጨምር (ወይም ብጁ የዋጋ ግምት)። በ/shop ይግዙ።
+n_8_start	8 · ይጀምሩ
+put_kirano_on_the_counter	Kiranoን በካውንተሩ ላይ ያድርጉ።
+download_free_or_whatsapp_for	በነፃ ያውርዱ፣ ወይም ለሱቅዎ አይነት እና ከተማ የሚስማማ ማሳያ ለማግኘት በWhatsApp ይጻፉልን።
+privacy	ግላዊነት
+terms	ውሎች
+cancellation	ስረዛ
+cloud_shop	የደመና ሱቅ
+account	መለያ
+chapter_counter_sell	የካውንተር ሽያጭ
+chapter_khata	የዱቤ መዝገብ
+chapter_buy_stock	ግዢ እና ክምችት
+chapter_day_book	የቀን መዝገብ
+chapter_extra_till	ተጨማሪ ገንዘብ መቀበያ
+chapter_offline	ከመስመር ውጭ
+chapter_start	ጀምር
+bill_selling	በመሸጥ ላይ
+bill_settle	ሂሳብ ዝጋ
+bill_paid	ተከፍሏል
+bill_next_item	ቀጣዩን እቃ ለማከል ይንኩ
+bill_settle_hint	ሂሳብ ለመዝጋት ይንኩ — ጥሬ ገንዘብ ወይም UPI
+bill_cash_return	ጥሬ ገንዘብ ₹ 600 · መልስ ₹ 15
+bill_paid_line	ተከፍሏል · የቀን መዝገብ ተዘምኗል
+lan_eyebrow	6 · ተጨማሪ ገንዘብ መቀበያ
+lan_title	በሱቁ Wi-Fi ላይ ሌላ ገንዘብ መቀበያ።
+cta_installers_note	እያንዳንዱ ጫኚ በንጹህ ማሽን ላይ የመጫን ሙከራን ሲያልፍ እዚህ ይቀመጣል። እስከዚያው ድረስ በWhatsApp ማሳያ ይጠይቁ።
+cta_whatsapp_soon	የWhatsApp ማሳያ መስመሩ በቅርቡ ይከፈታል። መልእክትዎ እንዲህ ይላል፦ «{message}»።
+acct_page_title	መለያ — Kirano
+acct_lede	ለድረ-ገጹ እና ለመተግበሪያዎቹ አንድ መለያ — አዲስ ይሁኑ ተመላሽ ተመሳሳይ ቅጽ።
+acct_email	ኢሜይል
+acct_name_optional	ስም (አማራጭ)
+acct_password	የይለፍ ቃል
+acct_continue	ቀጥል
+acct_forgot	የይለፍ ቃልዎን ረሱ?
+acct_reset_hint	የዳግም ማስጀመሪያ አገናኝ በኢሜይል እንልካለን። የተመዘገቡበትን ተመሳሳይ አድራሻ ይጠቀሙ።
+acct_send_reset	የዳግም ማስጀመሪያ አገናኝ ላክ
+acct_cancel	ሰርዝ
+acct_or_continue	ወይም በዚህ ይቀጥሉ
+acct_phone	ስልክ
+acct_mobile	የሞባይል ቁጥር
+acct_send_sms	የSMS ኮድ ላክ
+acct_sms_code	የSMS ኮድ
+acct_sms_expired	የኤስኤምኤስ ክፍለ ጊዜ አብቅቷል — አዲስ ኮድ ይጠይቁ።
+acct_auth_timeout	ወደ መግቢያ አገልግሎቶች መድረስ አልተቻለም። የኢንተርኔት ግንኙነትዎን ያረጋግጡና ገጹን ያድሱ።
+acct_confirm_code	ኮዱን አረጋግጥ
+acct_signed_in	ገብተዋል
+acct_signed_in_as	በዚህ መለያ ገብተዋል፦
+acct_status	ሁኔታ
+acct_sign_in_methods	የመግቢያ ዘዴዎች
+acct_cloud_username	የደመና ተጠቃሚ ስም
+acct_plan	ዕቅድ
+acct_resend_verify	የማረጋገጫ ኢሜይሉን እንደገና ላክ
+acct_sign_out	ውጣ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	የአሁኑ የይለፍ ቃል
+acct_email_for_password	በይለፍ ቃል ለመግባት ኢሜይል
+acct_new_password	አዲስ የይለፍ ቃል
+acct_confirm_new_password	አዲሱን የይለፍ ቃል አረጋግጥ
+acct_add_way	ሌላ የመግቢያ መንገድ አክል
+acct_link_hint	አንዱ ካልሰራ መዳረሻዎን መልሰው ማግኘት እንዲችሉ ዘዴዎችን ከተመሳሳይ መለያ ጋር ያገናኙ።
+acct_link_google	Googleን አገናኝ
+acct_link_microsoft	Microsoftን አገናኝ
+acct_link_github	GitHubን አገናኝ
+acct_link_phone	ስልክ አገናኝ
+acct_send_sms_link	ለማገናኘት SMS ላክ
+acct_confirm_link_phone	አረጋግጥ እና ስልኩን አገናኝ
+shop_page_title	ሱቅ — Kirano
+shop_lede	ዓመታዊ የደመና ዕቅዶች — ግብር በክፍያ ጊዜ ይታከላል። በራስዎ መሣሪያዎች ላይ ያለው ሙሉው የKirano መተግበሪያ ያለ ማስታወቂያ ለዘላለም ነፃ ሆኖ ይቆያል።
+shop_cart	ጋሪ
+shop_cart_empty_hint	ጋሪዎ ባዶ ነው። Steady፣ Swift ወይም Priority ያክሉ።
+shop_checkout	ክፍያ
+shop_clear	አጽዳ
+shop_checkout_hint	ክፍያ በመለያ ውስጥ ያስገባዎታል፣ ከዚያም ክፍያውን ይጀምራል።
+acct_billing_hint	ዓመታዊ ዕቅዶች — ግብር በክፍያ ጊዜ በክፍያ መግቢያው ይታከላል። በመሣሪያዎ ላይ መጠቀም ለዘላለም ነፃ ሆኖ ይቆያል። ብጁ ዕቅድ የዋጋ ግምት ነው (ከSteady በታች ወይም ከPriority በላይ ሊሆን ይችላል)።
+shop_cloud_plans	የደመና ዕቅዶች
+acct_federated	በሌላ መለያ መግባት
+acct_err_invalid_email	ትክክለኛ የኢሜይል አድራሻ ያስገቡ።
+acct_err_weak_password	ቢያንስ 6 ቁምፊዎች ያሉት የይለፍ ቃል ይጠቀሙ።
+acct_err_wrong_password	የተሳሳተ የይለፍ ቃል።
+acct_err_invalid_credential	ኢሜይሉ ወይም የይለፍ ቃሉ የተሳሳተ ነው።
+acct_err_popup_closed	የመግቢያ መስኮቱ ተዘግቷል።
+acct_err_popup_cancelled	መግባት ተሰርዟል።
+acct_err_unauthorized_domain	ይህ ጎራ ለFirebase Auth አልተፈቀደም።
+acct_err_method_disabled	ያ የመግቢያ ዘዴ ገና አልነቃም።
+acct_err_too_many	በጣም ብዙ ሙከራዎች። ቆይተው እንደገና ይሞክሩ።
+acct_err_phone_format	ሙሉ ስልክ ቁጥር ከሀገር ኮድ ጋር ይጠቀሙ (ለምሳሌ +91…)።
+acct_err_sms_code	ያ የSMS ኮድ የተሳሳተ ነው ወይም ጊዜው አልፎበታል።
+acct_err_no_account	በዚያ ኢሜይል መለያ የለም። አዲስ ለመፍጠር ይቀጥሉ፣ ወይም ሌላ ዘዴ ይጠቀሙ።
+acct_err_recent_login	ለደህንነት ሲባል እንደገና ይግቡ፣ ከዚያም ይህን ለውጥ እንደገና ይሞክሩ።
+acct_err_credential_in_use	ያ የመግቢያ ዘዴ በሌላ መለያ ጥቅም ላይ ውሏል።
+acct_err_email_in_use	ያ ኢሜይል በሌላ መለያ ጥቅም ላይ ውሏል።
+acct_err_already_linked	ያ ዘዴ ቀድሞውኑ ከዚህ መለያ ጋር ተገናኝቷል።
+acct_err_exists_other_method	በዚህ ኢሜይል ሌላ የመግቢያ ዘዴ የሚጠቀም መለያ አስቀድሞ አለ። መጀመሪያ በዚያ ዘዴ ይግቡ፣ ከዚያም ይህንን ከመለያ ገጽዎ ያገናኙ።
+acct_err_generic	የሆነ ችግር ተፈጥሯል።
+acct_method_password	ኢሜይል እና የይለፍ ቃል
+acct_pw_hint_change	የይለፍ ቃልዎን ይቀይሩ። በአሁኑ የይለፍ ቃል ያረጋግጣሉ።
+acct_pw_hint_add	በኢሜይልም መግባት እንዲችሉ የይለፍ ቃል ያክሉ (አቅራቢ በማይገኝበት ጊዜ ጠቃሚ ነው)።
+acct_pw_change	የይለፍ ቃል ቀይር
+acct_pw_add	የይለፍ ቃል አክል
+acct_billing_off	ክፍያ በደመና API ላይ ገና አልነቃም።
+price_quote	የዋጋ ግምት
+price_per_year	₹{amount}/በዓመት ግብርን ሳይጨምር
+acct_pay_received	ክፍያ ተቀብለናል — ዕቅድዎ እየታደሰ ነው…
+acct_pay_declined	ክፍያው ውድቅ ተደርጓል ወይም አልተሳካም
+acct_pay_failed_detail	{detail}። ዕቅድዎ አልተቀየረም።
+acct_checkout_closed	ክፍያው ተዘግቷል — ምንም ክፍያ አልተጠናቀቀም። ዕቅድዎ አልተቀየረም።
+acct_checkout_failed	ክፍያ አልተሳካም
+acct_pay_with	በ{provider} ይክፈሉ
+acct_plan_until	{plan} · እስከ {date}
+acct_unavailable	አይገኝም
+acct_continue_hint	በኢሜይል፣ በአቅራቢ ወይም በስልክ ይቀጥሉ።
+acct_signed_in_fallback	(ገብተዋል)
+acct_email_verified	ኢሜይል ተረጋግጧል
+acct_email_unverified	ኢሜይል ገና አልተረጋገጠም — የገቢ መልእክት ሳጥንዎን ይመልከቱ
+acct_signed_in_phone	በስልክ ገብተዋል
+acct_none_listed	እስካሁን ምንም አልተዘረዘረም
+acct_signed_in_status	ገብተዋል።
+acct_created	መለያ ተፈጥሯል። ሲመችዎ ለማረጋገጥ ኢሜይልዎን ይመልከቱ።
+acct_reset_sent	ለዚያ ኢሜይል መለያ ካለ፣ የዳግም ማስጀመሪያ አገናኝ በመንገድ ላይ ነው። የገቢ መልእክት ሳጥንዎን ይመልከቱ።
+acct_another_method	ሌላ ዘዴ
+acct_exists_via	ለ{email} መለያ በ{method} በኩል አስቀድሞ አለ። መጀመሪያ በዚያ መንገድ ይግቡ፣ ከዚያም ይህንን አቅራቢ ከመለያ ገጽዎ ያገናኙ።
+acct_enter_current_pw	የአሁኑን የይለፍ ቃልዎን ያስገቡ።
+acct_relogin_retry	ወጥተው እንደገና ይግቡ፣ ከዚያም እንደገና ይሞክሩ።
+acct_pw_mismatch	አዲሱ የይለፍ ቃል እና ማረጋገጫው አይዛመዱም።
+acct_pw_updated	የይለፍ ቃል ተዘምኗል።
+acct_enter_email_pw	በይለፍ ቃል ለመግባት የሚጠቀሙበትን ኢሜይል ያስገቡ።
+acct_pw_added	የይለፍ ቃል ታክሏል። አሁን በኢሜይልም መግባት ይችላሉ።
+acct_method_linked	የመግቢያ ዘዴ ተገናኝቷል።
+acct_phone_linked	ስልክ ከዚህ መለያ ጋር ተገናኝቷል።
+acct_verify_sent	የማረጋገጫ ኢሜይል ተልኳል — የገቢ መልእክት ሳጥንዎን ይመልከቱ።
+shop_pricing_soon	ዋጋ በቅርቡ ይወጣል
+shop_request_quote	የዋጋ ግምት ይጠይቁ
+shop_add_to_cart	ወደ ጋሪ አክል
+shop_notify_later	በኋላ አሳውቀኝ
+shop_included	ተካትቷል
+shop_in_cart	{plan} በጋሪዎ ውስጥ ነው።
+shop_remove	አስወግድ
+shop_cart_is_empty	ጋሪው ባዶ ነው።
+shop_prices_unpublished	ለዚህ ምርት በራስ የሚገዙበት ዋጋ ገና አልወጣም። ብጁ የዋጋ ግምት ይጠይቁ ወይም በኋላ ተመልሰው ይመልከቱ።
+shop_cart_cleared	ጋሪው ጸድቷል።
+plan_free_title	ለዘላለም ነፃ
+plan_free_blurb	በመሣሪያዎችዎ ላይ ሙሉ ምርት። የደመና ክፍያ የለም።
+plan_steady_blurb	ቀጥታ ደመና · 10 GB · ዝቅተኛ የመተላለፊያ ፍጥነት
+plan_swift_blurb	ቀጥታ ደመና · 25 GB · መካከለኛ የመተላለፊያ ፍጥነት
+plan_priority_blurb	ቀጥታ ደመና · 50 GB · ከፍተኛው መደበኛ የመተላለፊያ ፍጥነት
+plan_custom_title	ብጁ
+plan_custom_blurb	የተስማሙበት ኮታ እና የመተላለፊያ ፍጥነት። የዋጋ ግምቱ ከSteady በታች ወይም ከPriority በላይ ሊሆን ይችላል።
+boot_reload	እንደገና ጫን
+lang_search_placeholder	ከ{n} ቋንቋዎች መካከል ይፈልጉ…
+lang_search_label	ቋንቋዎችን ይፈልጉ
+lang_no_match	የሚዛመድ የለም

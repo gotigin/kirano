@@ -1,0 +1,235 @@
+# Lithuanian — Lietuvių (lt). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Pavyzdys
+download_free	Atsisiųsti nemokamai
+whatsapp_for_a_demo	Demonstracija per WhatsApp
+free_on_android_windows_and	Nemokamai Android, Windows ir Linux.
+the_grocery_counter	maisto prekių parduotuvės kasa
+busy_counter	Eilė prie kasos
+kirano_the_grocery_counter	KIRANO · MAISTO PREKIŲ PARDUOTUVĖS KASA
+busy_counter_no_internet_still	Eilė prie kasos. Nėra interneto. Pardavimai tęsiasi.
+sell_khata_stock_and_the	Pardavimai, skolų sąsiuvinis, atsargos ir dienos knyga — jūsų pačių įrenginiuose. Apskaita · Pardavimas · Pirkimas · Prekės. Jokios salės, jokios virtuvės, jokių stalų.
+tap_the_bill_to_walk	Bakstelėkite kvitą ir praeikite pardavimą prie kasos
+cash_memo	Kasos kvitas
+ready	Paruošta
+total	Iš viso
+tap_to_add_the_first	Bakstelėkite, kad pridėtumėte pirmą prekę
+example_grocery_lines_not_a	Pavyzdinės eilutės iš maisto prekių parduotuvės, ne tikra kasa. Kirano eina tuo pačiu keliu: pardavimas → atsiskaitymas → dienos knyga.
+n_2_counter_sell	2 · PARDAVIMAS PRIE KASOS
+item_quantity_pay_three_taps	Prekė, kiekis, mokėjimas — trys bakstelėjimai.
+upi_qr_ready	UPI QR paruoštas
+example_bill	Kvito pavyzdys
+search_by_name_or_short	Paieška pagal pavadinimą ar trumpąjį kodą
+type_atta_at5_or_an	Įveskite atta, AT5 arba sinonimą — eilutė atsiduria kvite.
+kg_g_pc_l_ml	kg, g, vnt., l, ml
+quantity_in_the_unit_the	Kiekis pakuotės vienetais; kaina perskaičiuojama.
+cash_upi_or_split	Grynais, UPI arba dalimis
+settle_on_the_counter_the	Atsiskaitykite prie kasos; dienos knyga užfiksuoja mokėjimo būdą.
+n_3_khata	3 · SKOLŲ SĄSIUVINIS
+credit_without_a_crm_put	Kreditas be CRM — įrašykite į kliento skolų sąsiuvinį.
+ramesh_customer	Rameshas · Klientas
+due_from_earlier	Ankstesnė skola
+today_s_sale_due	+ šiandienos pirkinys (skolon)
+balance	Likutis
+settle_later_in_parties_part	Atsiskaitykite vėliau skiltyje Šalys — dalį grynais, dalį per UPI, ir eilutė padengta.
+due_on_the_bill	Kvito skola
+what_s_left_goes_on	Tai, kas liko, įrašoma į kliento skolų sąsiuvinį — be atskiros apskaitos programėlės.
+one_party_two_roles	Viena šalis, du vaidmenys
+customer_ar_and_supplier_ap	Klientų gautinos sumos ir tiekėjų mokėtinos sumos — toje pačioje šalių knygoje.
+who_when_how_much	Kas, kada, kiek
+every_credit_and_settlement_stays	Kiekvienas kreditas ir atsiskaitymas lieka dienos knygoje.
+n_4_buy_stock	4 · PIRKIMAS IR ATSARGOS
+buy_from_the_wholesaler_stock	Pirkite iš didmenininko — atsargos ir jūsų skolos atnaujinamos kartu.
+purchase_sharma_wholesale	Pirkimas · Sharma Wholesale
+stock_50_kg_ap_7	Atsargos +50 kg · Mokėtina ₹ 7 200
+stock_12_l_ap_1	Atsargos +12 L · Mokėtina ₹ 1 560
+resale_stock_not_kitchen_raw	Prekės perpardavimui — ne virtuvės žaliavos. Partija ir galiojimo data perkant — pasirinktinai.
+buy_creates_stock	Pirkimas sukuria atsargas
+receive_the_goods_the_catalogue	Priimkite prekes; kiekis kataloge padidėja.
+who_we_owe	Kam esame skolingi
+supplier_balance_sits_on_the	Tiekėjo likutis yra toje pačioje skiltyje Šalys kaip ir klientų skolų sąsiuvinis.
+low_stock_at_a_glance	Baigiančios prekės vienu žvilgsniu
+inventory_shows_what_is_running	Atsargų apskaita parodo, kas baigiasi, dar prieš kitą antplūdį.
+n_5_day_book	5 · DIENOS KNYGA
+cash_vs_upi_counted_and	Grynieji ir UPI suskaičiuoti atskirai — o skirtumas įvardytas.
+today_s_drawer	Šiandienos kasos stalčius
+opening_float	Pradiniai keitimo pinigai
+cash_sales	+ pardavimai grynaisiais
+upi_sales	+ pardavimai per UPI
+cash_paid_out	− išmokėta grynaisiais
+expected_cash	Tikėtini grynieji
+counted	Suskaičiuota
+short	Trūksta
+tenders_stay_separate	Mokėjimo būdai lieka atskiri
+cash_and_upi_never_mix	Grynieji ir UPI niekada nesusimaišo į vieną paslaptingą sumą.
+shift_close	Pamainos uždarymas
+close_the_shift_print_the	Uždarykite pamainą, atspausdinkite ataskaitą ir pradėkite kitą nuo švaraus lapo.
+gst_facing_bills	Kvitai su GST
+tax_invoice_or_cash_memo	Mokesčių sąskaita faktūra ar kasos kvitas — dienos ataskaitoje yra abu.
+books_sell_buy_items_four	Apskaita · Pardavimas · Pirkimas · Prekės — keturi ekranai ir jokios restorano salės.
+n_6_internet_down	6 · DINGO INTERNETAS?
+the_internet_drops_the_counter	Internetas dingsta. Kasa toliau parduoda.
+router_no_internet	Maršrutizatorius: nėra interneto
+main_counter_selling_and_settling	Pagrindinė kasa: parduoda ir atsiskaito
+second_till_joined_on_your	Antra kasa: prijungta per jūsų pačių Wi-Fi
+books_live_on_the_shop	Apskaita laikoma parduotuvės įrenginiuose
+when_the_internet_drops_mid	Kai internetas dingsta antplūdžio metu, prie kasos niekas jo nelaukia.
+one_server_lan_clients	Vienas serveris, LAN klientai
+extra_tills_share_the_same	Papildomos kasos naudoja tą pačią apskaitą per parduotuvės tinklą.
+n_7_free_forever_locally	7 · VIETOJE NEMOKAMAI VISAM LAIKUI
+free_forever_on_your_devices	Nemokamai visam laikui jūsų įrenginiuose.
+no_per_bill_charge	Jokio mokesčio už kvitą
+no_fee_per_sale_item	Vietiniame diegime jokio mokesčio už pardavimą, prekę, kasą ar darbuotojo PIN kodą.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Tas pats Kirano telefone už prekystalio ir stalinio kompiuterio kasoje.
+optional_kumkaj_cloud	Pasirinktinis Kumkaj Cloud
+yearly_steady_6k_swift_12k	Metiniai Steady ₹6k · Swift ₹14k · Priority ₹28k be mokesčių (arba individualus pasiūlymas). Pirkite /shop.
+n_8_start	8 · PRADĖKITE
+put_kirano_on_the_counter	Pastatykite Kirano prie kasos.
+download_free_or_whatsapp_for	Atsisiųskite nemokamai arba parašykite per WhatsApp — parodysime pagal jūsų parduotuvės tipą ir miestą.
+privacy	Privatumas
+terms	Sąlygos
+cancellation	Atšaukimas
+cloud_shop	Debesies parduotuvė
+account	Paskyra
+chapter_counter_sell	Pardavimas prie kasos
+chapter_khata	Skolų sąsiuvinis
+chapter_buy_stock	Pirkimas ir atsargos
+chapter_day_book	Dienos knyga
+chapter_extra_till	Papildoma kasa
+chapter_offline	Be interneto
+chapter_start	Pradžia
+bill_selling	Parduodama
+bill_settle	Atsiskaitymas
+bill_paid	Apmokėta
+bill_next_item	Bakstelėkite, kad pridėtumėte kitą prekę
+bill_settle_hint	Bakstelėkite, kad atsiskaitytumėte — grynais ar per UPI
+bill_cash_return	Grynais ₹ 600 · grąža ₹ 15
+bill_paid_line	Apmokėta · dienos knyga atnaujinta
+lan_eyebrow	6 · PAPILDOMA KASA
+lan_title	Dar viena kasa parduotuvės Wi-Fi tinkle.
+cta_installers_note	Diegimo programos atsiras čia, kai kiekviena praeis diegimo švariame kompiuteryje patikrą. Iki tol prašykite demonstracijos per WhatsApp.
+cta_whatsapp_soon	WhatsApp demonstracijų linija netrukus atsidarys. Jūsų žinutė bus tokia: „{message}“.
+acct_page_title	Paskyra — Kirano
+acct_lede	Viena paskyra svetainei ir programėlėms — ta pati forma, ar esate naujas, ar grįžtate.
+acct_email	El. paštas
+acct_name_optional	Vardas (neprivaloma)
+acct_password	Slaptažodis
+acct_continue	Tęsti
+acct_forgot	Pamiršote slaptažodį?
+acct_reset_hint	Atsiųsime atkūrimo nuorodą el. paštu. Naudokite tą patį adresą, kuriuo registravotės.
+acct_send_reset	Siųsti atkūrimo nuorodą
+acct_cancel	Atšaukti
+acct_or_continue	arba tęskite su
+acct_phone	Telefonas
+acct_mobile	Mobiliojo telefono numeris
+acct_send_sms	Siųsti SMS kodą
+acct_sms_code	SMS kodas
+acct_sms_expired	SMS seansas baigėsi — paprašykite naujo kodo.
+acct_auth_timeout	Nepavyko susisiekti su prisijungimo paslaugomis. Patikrinkite interneto ryšį ir atnaujinkite puslapį.
+acct_confirm_code	Patvirtinti kodą
+acct_signed_in	Prisijungta
+acct_signed_in_as	Prisijungta kaip
+acct_status	Būsena
+acct_sign_in_methods	Prisijungimo būdai
+acct_cloud_username	Debesies naudotojo vardas
+acct_plan	Planas
+acct_resend_verify	Iš naujo siųsti patvirtinimo laišką
+acct_sign_out	Atsijungti
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Dabartinis slaptažodis
+acct_email_for_password	El. paštas prisijungimui slaptažodžiu
+acct_new_password	Naujas slaptažodis
+acct_confirm_new_password	Patvirtinkite naują slaptažodį
+acct_add_way	Pridėti kitą prisijungimo būdą
+acct_link_hint	Susiekite kelis būdus su ta pačia paskyra, kad galėtumėte atkurti prieigą, jei vienas nebeveiks.
+acct_link_google	Susieti Google
+acct_link_microsoft	Susieti Microsoft
+acct_link_github	Susieti GitHub
+acct_link_phone	Susieti telefoną
+acct_send_sms_link	Siųsti SMS susiejimui
+acct_confirm_link_phone	Patvirtinti ir susieti telefoną
+shop_page_title	Parduotuvė — Kirano
+shop_lede	Metiniai debesies planai — mokesčiai pridedami apmokant. Visa Kirano programėlė jūsų pačių įrenginiuose lieka nemokama visam laikui, be reklamų.
+shop_cart	Krepšelis
+shop_cart_empty_hint	Jūsų krepšelis tuščias. Pridėkite Steady, Swift arba Priority.
+shop_checkout	Apmokėti
+shop_clear	Išvalyti
+shop_checkout_hint	Apmokant pirmiausia prisijungiate skiltyje Paskyra, tada prasideda mokėjimas.
+acct_billing_hint	Metiniai planai — mokesčius prideda mokėjimų tarpininkas apmokant. Vietinis naudojimas lieka nemokamas visam laikui. Individualus planas — pagal pasiūlymą (gali būti mažiau nei Steady ar daugiau nei Priority).
+shop_cloud_plans	Debesies planai
+acct_federated	Federacinis prisijungimas
+acct_err_invalid_email	Įveskite galiojantį el. pašto adresą.
+acct_err_weak_password	Naudokite bent 6 simbolių slaptažodį.
+acct_err_wrong_password	Neteisingas slaptažodis.
+acct_err_invalid_credential	Neteisingas el. paštas arba slaptažodis.
+acct_err_popup_closed	Prisijungimo langas buvo uždarytas.
+acct_err_popup_cancelled	Prisijungimas atšauktas.
+acct_err_unauthorized_domain	Šis domenas neautorizuotas Firebase Auth.
+acct_err_method_disabled	Šis prisijungimo būdas dar neįjungtas.
+acct_err_too_many	Per daug bandymų. Bandykite vėliau.
+acct_err_phone_format	Naudokite visą telefono numerį su šalies kodu (pvz., +91…).
+acct_err_sms_code	Šis SMS kodas neteisingas arba nebegalioja.
+acct_err_no_account	Paskyros su šiuo el. paštu nėra. Tęskite, kad ją sukurtumėte, arba naudokite kitą būdą.
+acct_err_recent_login	Saugumo sumetimais prisijunkite iš naujo, tada pakartokite šį pakeitimą.
+acct_err_credential_in_use	Šis prisijungimo būdas jau naudojamas kitoje paskyroje.
+acct_err_email_in_use	Šis el. paštas jau naudojamas kitoje paskyroje.
+acct_err_already_linked	Šis būdas jau susietas su šia paskyra.
+acct_err_exists_other_method	Paskyra su šiuo el. paštu jau yra, bet su kitu prisijungimo būdu. Pirmiausia prisijunkite tuo būdu, tada susiekite šį paskyros puslapyje.
+acct_err_generic	Kažkas nepavyko.
+acct_method_password	El. paštas ir slaptažodis
+acct_pw_hint_change	Pakeiskite slaptažodį. Patvirtinsite dabartiniu.
+acct_pw_hint_add	Pridėkite slaptažodį, kad galėtumėte prisijungti ir el. paštu (naudinga, jei paslaugų teikėjas nepasiekiamas).
+acct_pw_change	Keisti slaptažodį
+acct_pw_add	Pridėti slaptažodį
+acct_billing_off	Atsiskaitymai debesies API dar neįjungti.
+price_quote	Pasiūlymas
+price_per_year	₹{amount}/metus be mokesčių
+acct_pay_received	Mokėjimas gautas — atnaujiname jūsų planą…
+acct_pay_declined	Mokėjimas atmestas arba nepavyko
+acct_pay_failed_detail	{detail}. Jūsų planas nepakeistas.
+acct_checkout_closed	Apmokėjimas uždarytas — mokėjimas neatliktas. Jūsų planas nepasikeitė.
+acct_checkout_failed	Apmokėti nepavyko
+acct_pay_with	Mokėti per {provider}
+acct_plan_until	{plan} · iki {date}
+acct_unavailable	Nepasiekiama
+acct_continue_hint	Tęskite el. paštu, per paslaugų teikėją arba telefonu.
+acct_signed_in_fallback	(prisijungta)
+acct_email_verified	El. paštas patvirtintas
+acct_email_unverified	El. paštas dar nepatvirtintas — patikrinkite pašto dėžutę
+acct_signed_in_phone	Prisijungta telefonu
+acct_none_listed	Kol kas nieko
+acct_signed_in_status	Esate prisijungę.
+acct_created	Paskyra sukurta. Kai galėsite, patikrinkite el. paštą ir patvirtinkite.
+acct_reset_sent	Jei šiuo el. paštu yra paskyra, atkūrimo nuoroda jau pakeliui. Patikrinkite pašto dėžutę.
+acct_another_method	kitas būdas
+acct_exists_via	Paskyra adresu {email} jau yra per {method}. Pirmiausia prisijunkite tuo būdu, tada susiekite šį paslaugų teikėją paskyros puslapyje.
+acct_enter_current_pw	Įveskite dabartinį slaptažodį.
+acct_relogin_retry	Atsijunkite ir vėl prisijunkite, tada bandykite dar kartą.
+acct_pw_mismatch	Naujas slaptažodis ir patvirtinimas nesutampa.
+acct_pw_updated	Slaptažodis atnaujintas.
+acct_enter_email_pw	Įveskite el. paštą prisijungimui slaptažodžiu.
+acct_pw_added	Slaptažodis pridėtas. Dabar galite prisijungti ir el. paštu.
+acct_method_linked	Prisijungimo būdas susietas.
+acct_phone_linked	Telefonas susietas su šia paskyra.
+acct_verify_sent	Patvirtinimo laiškas išsiųstas — patikrinkite pašto dėžutę.
+shop_pricing_soon	Kainos netrukus
+shop_request_quote	Prašyti pasiūlymo
+shop_add_to_cart	Į krepšelį
+shop_notify_later	Pranešti vėliau
+shop_included	Įskaičiuota
+shop_in_cart	{plan} yra jūsų krepšelyje.
+shop_remove	Pašalinti
+shop_cart_is_empty	Krepšelis tuščias.
+shop_prices_unpublished	Savitarnos kainos šiam produktui dar nepaskelbtos. Prašykite individualaus pasiūlymo arba užsukite vėliau.
+shop_cart_cleared	Krepšelis išvalytas.
+plan_free_title	Nemokamai visam laikui
+plan_free_blurb	Visas vietinis produktas jūsų įrenginiuose. Jokio mokesčio už debesį.
+plan_steady_blurb	Aktyvus debesis · 10 GB · mažesnis pralaidumas
+plan_swift_blurb	Aktyvus debesis · 25 GB · vidutinis pralaidumas
+plan_priority_blurb	Aktyvus debesis · 50 GB · didžiausias standartinis pralaidumas
+plan_custom_title	Individualus
+plan_custom_blurb	Sutarta kvota ir pralaidumas. Pasiūlymas gali būti mažesnis nei Steady ar didesnis nei Priority.
+boot_reload	Įkelti iš naujo
+lang_search_placeholder	Ieškokite tarp {n} kalbų…
+lang_search_label	Kalbų paieška
+lang_no_match	Neatitinka jokia kalba

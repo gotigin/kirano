@@ -1,0 +1,235 @@
+# Arabic — العربية (ar). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مثال
+download_free	تنزيل مجاني
+whatsapp_for_a_demo	راسلنا على WhatsApp لعرض توضيحي
+free_on_android_windows_and	مجاني على Android وWindows وLinux.
+the_grocery_counter	كاونتر البقالة
+busy_counter	كاونتر مزدحم
+kirano_the_grocery_counter	KIRANO · كاونتر البقالة
+busy_counter_no_internet_still	كاونتر مزدحم. لا إنترنت. والفوترة مستمرة.
+sell_khata_stock_and_the	البيع ودفتر الدين والمخزون ودفتر اليوم — على أجهزتك. الدفاتر · البيع · الشراء · الأصناف. لا صالة، ولا مطبخ، ولا طاولات.
+tap_the_bill_to_walk	انقر على الفاتورة لتتابع عملية بيع عند الكاونتر
+cash_memo	إيصال نقدي
+ready	جاهز
+total	المجموع
+tap_to_add_the_first	انقر لإضافة أول صنف
+example_grocery_lines_not_a	بنود بقالة نموذجية، لا صندوق دفع حقيقي. يتبع Kirano المسار نفسه: بيع ← تسوية ← دفتر اليوم.
+n_2_counter_sell	2 · البيع عند الكاونتر
+item_quantity_pay_three_taps	الصنف، الكمية، الدفع — ثلاث نقرات.
+upi_qr_ready	رمز UPI QR جاهز
+example_bill	فاتورة نموذجية
+search_by_name_or_short	ابحث بالاسم أو الرمز القصير
+type_atta_at5_or_an	اكتب atta أو AT5 أو اسمًا بديلًا — فيظهر البند على الفاتورة.
+kg_g_pc_l_ml	كغ، غ، قطعة، لتر، مل
+quantity_in_the_unit_the	الكمية بالوحدة التي تستخدمها العبوة؛ والسعر يتبعها.
+cash_upi_or_split	نقدًا أو UPI أو مقسَّمًا
+settle_on_the_counter_the	سوِّ عند الكاونتر؛ ويسجّل دفتر اليوم طريقة الدفع.
+n_3_khata	3 · دفتر الدين
+credit_without_a_crm_put	البيع بالآجل دون نظام CRM — سجّله في دفتر دينهم.
+ramesh_customer	راميش · عميل
+due_from_earlier	مستحق سابق
+today_s_sale_due	+ مبيعات اليوم (آجل)
+balance	الرصيد
+settle_later_in_parties_part	سوِّ لاحقًا في العملاء — جزء نقدًا وجزء عبر UPI، وأغلق البند.
+due_on_the_bill	المستحق على الفاتورة
+what_s_left_goes_on	ما يتبقى يذهب إلى دفتر دين العميل — لا حاجة إلى تطبيق دفتر حسابات منفصل.
+one_party_two_roles	جهة واحدة، دوران
+customer_ar_and_supplier_ap	مستحقات العملاء والمستحق للموردين في دفتر العملاء نفسه.
+who_when_how_much	من، متى، كم
+every_credit_and_settlement_stays	كل دين وتسوية يبقيان في دفتر اليوم.
+n_4_buy_stock	4 · الشراء والمخزون
+buy_from_the_wholesaler_stock	اشترِ من تاجر الجملة — فيتحدث المخزون والمستحق عليك معًا.
+purchase_sharma_wholesale	شراء · شارما للجملة
+stock_50_kg_ap_7	المخزون +50 kg · مستحق للمورد ₹ 7,200
+stock_12_l_ap_1	المخزون +12 L · مستحق للمورد ₹ 1,560
+resale_stock_not_kitchen_raw	مخزون لإعادة البيع — لا مواد خام للمطبخ. رقم التشغيلة وتاريخ الانتهاء اختياريان عند الشراء.
+buy_creates_stock	الشراء يُنشئ مخزونًا
+receive_the_goods_the_catalogue	استلم البضاعة؛ فترتفع الكمية في الكتالوج.
+who_we_owe	لمن ندين
+supplier_balance_sits_on_the	رصيد المورد مسجّل على الجهة نفسها التي فيها دفتر دين العميل.
+low_stock_at_a_glance	المخزون المنخفض بنظرة واحدة
+inventory_shows_what_is_running	يُظهر المخزون ما يوشك على النفاد قبل الزحمة التالية.
+n_5_day_book	5 · دفتر اليوم
+cash_vs_upi_counted_and	النقد مقابل UPI، معدودًا — مع تسمية الفرق.
+today_s_drawer	درج اليوم
+opening_float	رصيد الافتتاح
+cash_sales	+ مبيعات نقدية
+upi_sales	+ مبيعات UPI
+cash_paid_out	− النقد المصروف
+expected_cash	النقد المتوقع
+counted	المعدود
+short	نقص
+tenders_stay_separate	طرق الدفع منفصلة
+cash_and_upi_never_mix	لا يختلط النقد وUPI أبدًا في مجموع غامض واحد.
+shift_close	إقفال الوردية
+close_the_shift_print_the	أقفل الوردية، واطبع القسيمة، وابدأ التالية نظيفة.
+gst_facing_bills	فواتير متوافقة مع GST
+tax_invoice_or_cash_memo	فاتورة ضريبية أو إيصال نقدي — وتقرير اليوم يتضمن الاثنين.
+books_sell_buy_items_four	الدفاتر · البيع · الشراء · الأصناف — أربع شاشات، بلا صالة مطعم.
+n_6_internet_down	6 · انقطع الإنترنت؟
+the_internet_drops_the_counter	ينقطع الإنترنت. ويواصل الكاونتر البيع.
+router_no_internet	الراوتر: لا إنترنت
+main_counter_selling_and_settling	الكاونتر الرئيسي: يبيع ويسوّي
+second_till_joined_on_your	الصندوق الثاني: متصل عبر Wi-Fi الخاص بك
+books_live_on_the_shop	الدفاتر على أجهزة المتجر
+when_the_internet_drops_mid	عندما ينقطع الإنترنت وسط الزحمة، لا شيء عند الكاونتر ينتظره.
+one_server_lan_clients	خادم واحد وعملاء على الشبكة المحلية
+extra_tills_share_the_same	الصناديق الإضافية تتشارك الدفاتر نفسها عبر شبكة المتجر.
+n_7_free_forever_locally	7 · مجاني للأبد محليًا
+free_forever_on_your_devices	مجاني للأبد على أجهزتك.
+no_per_bill_charge	لا رسوم لكل فاتورة
+no_fee_per_sale_item	لا رسوم لكل عملية بيع أو صنف أو صندوق أو رقم PIN لموظف في التثبيت المحلي.
+android_windows_linux	Android وWindows وLinux
+the_same_kirano_on_the	Kirano نفسه على الهاتف خلف الكاونتر وعلى صندوق الحاسوب المكتبي.
+optional_kumkaj_cloud	Kumkaj Cloud اختياري
+yearly_steady_6k_swift_12k	سنويًا Steady ₹6k · Swift ₹14k · Priority ₹28k دون الضريبة (أو عرض سعر مخصّص). اشترِ من /shop.
+n_8_start	8 · البداية
+put_kirano_on_the_counter	ضع Kirano على الكاونتر.
+download_free_or_whatsapp_for	نزّله مجانًا، أو راسلنا على WhatsApp لجولة تعريفية حسب نوع متجرك ومدينتك.
+privacy	الخصوصية
+terms	الشروط
+cancellation	الإلغاء
+cloud_shop	المتجر السحابي
+account	الحساب
+chapter_counter_sell	البيع عند الكاونتر
+chapter_khata	دفتر الدين
+chapter_buy_stock	الشراء والمخزون
+chapter_day_book	دفتر اليوم
+chapter_extra_till	صندوق إضافي
+chapter_offline	دون اتصال
+chapter_start	البداية
+bill_selling	جارٍ البيع
+bill_settle	تسوية
+bill_paid	مدفوع
+bill_next_item	انقر لإضافة الصنف التالي
+bill_settle_hint	انقر للتسوية — نقدًا أو UPI
+bill_cash_return	نقدًا ₹ 600 · الباقي ₹ 15
+bill_paid_line	مدفوع · تم تحديث دفتر اليوم
+lan_eyebrow	6 · صندوق إضافي
+lan_title	صندوق آخر على Wi-Fi المتجر.
+cta_installers_note	تُنشر برامج التثبيت هنا بعد أن يجتاز كل منها التثبيت على جهاز نظيف. إلى ذلك الحين، اطلب عرضًا توضيحيًا على WhatsApp.
+cta_whatsapp_soon	يُفتتح خط العروض على WhatsApp قريبًا. ستكون رسالتك: «{message}».
+acct_page_title	الحساب — Kirano
+acct_lede	حساب واحد للموقع والتطبيقات — النموذج نفسه سواء كنت جديدًا أو عائدًا.
+acct_email	البريد الإلكتروني
+acct_name_optional	الاسم (اختياري)
+acct_password	كلمة المرور
+acct_continue	متابعة
+acct_forgot	نسيت كلمة المرور؟
+acct_reset_hint	سنرسل رابط إعادة التعيين إلى بريدك. استخدم العنوان نفسه الذي سجّلت به.
+acct_send_reset	أرسل رابط إعادة التعيين
+acct_cancel	إلغاء
+acct_or_continue	أو تابع باستخدام
+acct_phone	الهاتف
+acct_mobile	رقم الجوال
+acct_send_sms	أرسل رمز SMS
+acct_sms_code	رمز SMS
+acct_sms_expired	انتهت جلسة الرسالة النصية — اطلب رمزًا جديدًا.
+acct_auth_timeout	تعذّر الوصول إلى خدمات تسجيل الدخول. تحقّق من اتصالك بالإنترنت وحدّث الصفحة.
+acct_confirm_code	تأكيد الرمز
+acct_signed_in	تم تسجيل الدخول
+acct_signed_in_as	مسجّل الدخول باسم
+acct_status	الحالة
+acct_sign_in_methods	طرق تسجيل الدخول
+acct_cloud_username	اسم المستخدم في السحابة
+acct_plan	الخطة
+acct_resend_verify	إعادة إرسال رسالة التحقق
+acct_sign_out	تسجيل الخروج
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	كلمة المرور الحالية
+acct_email_for_password	البريد لتسجيل الدخول بكلمة المرور
+acct_new_password	كلمة المرور الجديدة
+acct_confirm_new_password	تأكيد كلمة المرور الجديدة
+acct_add_way	أضف طريقة أخرى لتسجيل الدخول
+acct_link_hint	اربط الطرق بالحساب نفسه لتستعيد الوصول إذا تعطلت إحداها.
+acct_link_google	ربط Google
+acct_link_microsoft	ربط Microsoft
+acct_link_github	ربط GitHub
+acct_link_phone	ربط الهاتف
+acct_send_sms_link	أرسل SMS للربط
+acct_confirm_link_phone	تأكيد وربط الهاتف
+shop_page_title	المتجر — Kirano
+shop_lede	خطط سحابية سنوية — تُضاف الضريبة عند الدفع. يبقى تطبيق Kirano الكامل على أجهزتك مجانيًا للأبد، بلا إعلانات.
+shop_cart	السلة
+shop_cart_empty_hint	سلتك فارغة. أضف Steady أو Swift أو Priority.
+shop_checkout	الدفع
+shop_clear	مسح
+shop_checkout_hint	تسجّل خطوة الدفع دخولك في الحساب، ثم تبدأ عملية الدفع.
+acct_billing_hint	خطط سنوية — تضيف بوابة الدفع الضريبة عند الدفع. يبقى الاستخدام المحلي مجانيًا للأبد. المخصّص بعرض سعر (قد يكون أقل من Steady أو أعلى من Priority).
+shop_cloud_plans	الخطط السحابية
+acct_federated	تسجيل الدخول الموحّد
+acct_err_invalid_email	أدخل بريدًا إلكترونيًا صالحًا.
+acct_err_weak_password	استخدم كلمة مرور من 6 أحرف على الأقل.
+acct_err_wrong_password	كلمة المرور خاطئة.
+acct_err_invalid_credential	البريد الإلكتروني أو كلمة المرور خاطئة.
+acct_err_popup_closed	أُغلقت نافذة تسجيل الدخول.
+acct_err_popup_cancelled	أُلغي تسجيل الدخول.
+acct_err_unauthorized_domain	هذا النطاق غير مصرَّح له في Firebase Auth.
+acct_err_method_disabled	طريقة تسجيل الدخول هذه غير مفعّلة بعد.
+acct_err_too_many	محاولات كثيرة جدًا. حاول لاحقًا.
+acct_err_phone_format	استخدم رقم هاتف كاملًا مع رمز الدولة (مثل +91…).
+acct_err_sms_code	رمز SMS هذا خاطئ أو منتهي الصلاحية.
+acct_err_no_account	لا يوجد حساب بهذا البريد. تابع لإنشاء حساب، أو استخدم طريقة أخرى.
+acct_err_recent_login	لأمانك، سجّل الدخول مجددًا ثم أعد هذا التغيير.
+acct_err_credential_in_use	طريقة تسجيل الدخول هذه مستخدمة في حساب آخر.
+acct_err_email_in_use	هذا البريد الإلكتروني مستخدم في حساب آخر.
+acct_err_already_linked	هذه الطريقة مرتبطة بهذا الحساب بالفعل.
+acct_err_exists_other_method	يوجد حساب بهذا البريد يستخدم طريقة دخول مختلفة. سجّل الدخول بتلك الطريقة أولًا، ثم اربط هذه من صفحة حسابك.
+acct_err_generic	حدث خطأ ما.
+acct_method_password	البريد الإلكتروني وكلمة المرور
+acct_pw_hint_change	غيّر كلمة مرورك. ستؤكد بكلمة المرور الحالية.
+acct_pw_hint_add	أضف كلمة مرور لتتمكن أيضًا من الدخول بالبريد الإلكتروني (مفيد إذا لم يتوفر مزوّد الدخول).
+acct_pw_change	تغيير كلمة المرور
+acct_pw_add	إضافة كلمة مرور
+acct_billing_off	الفوترة غير مفعّلة على واجهة السحابة بعد.
+price_quote	عرض سعر
+price_per_year	₹{amount}/سنة دون الضريبة
+acct_pay_received	تم استلام الدفعة — جارٍ تحديث خطتك…
+acct_pay_declined	رُفضت الدفعة أو فشلت
+acct_pay_failed_detail	{detail}. لم تتغير خطتك.
+acct_checkout_closed	أُغلقت صفحة الدفع — لم تكتمل أي دفعة. خطتك كما هي.
+acct_checkout_failed	فشل الدفع
+acct_pay_with	ادفع عبر {provider}
+acct_plan_until	{plan} · حتى {date}
+acct_unavailable	غير متاح
+acct_continue_hint	تابع بالبريد الإلكتروني أو بمزوّد أو بالهاتف.
+acct_signed_in_fallback	(مسجّل الدخول)
+acct_email_verified	تم التحقق من البريد
+acct_email_unverified	لم يُتحقق من البريد بعد — راجع صندوق الوارد
+acct_signed_in_phone	مسجّل الدخول بالهاتف
+acct_none_listed	لا شيء مدرج بعد
+acct_signed_in_status	لقد سجّلت الدخول.
+acct_created	أُنشئ الحساب. راجع بريدك للتحقق متى استطعت.
+acct_reset_sent	إذا وُجد حساب لهذا البريد فرابط إعادة التعيين في الطريق. راجع صندوق الوارد.
+acct_another_method	طريقة أخرى
+acct_exists_via	يوجد حساب لـ {email} عبر {method}. سجّل الدخول بتلك الطريقة أولًا، ثم اربط هذا المزوّد من صفحة حسابك.
+acct_enter_current_pw	أدخل كلمة مرورك الحالية.
+acct_relogin_retry	سجّل الخروج ثم الدخول مجددًا، وأعد المحاولة.
+acct_pw_mismatch	كلمة المرور الجديدة وتأكيدها غير متطابقين.
+acct_pw_updated	تم تحديث كلمة المرور.
+acct_enter_email_pw	أدخل بريدًا لاستخدامه مع الدخول بكلمة المرور.
+acct_pw_added	أُضيفت كلمة المرور. يمكنك الآن الدخول بالبريد أيضًا.
+acct_method_linked	رُبطت طريقة الدخول.
+acct_phone_linked	رُبط الهاتف بهذا الحساب.
+acct_verify_sent	أُرسلت رسالة التحقق — راجع صندوق الوارد.
+shop_pricing_soon	الأسعار قريبًا
+shop_request_quote	طلب عرض سعر
+shop_add_to_cart	أضف إلى السلة
+shop_notify_later	أعلمني لاحقًا
+shop_included	مشمول
+shop_in_cart	{plan} في سلتك.
+shop_remove	إزالة
+shop_cart_is_empty	السلة فارغة.
+shop_prices_unpublished	لم تُنشر أسعار الشراء الذاتي لهذا المنتج بعد. اطلب عرض سعر مخصّصًا أو عُد لاحقًا.
+shop_cart_cleared	أُفرغت السلة.
+plan_free_title	مجاني للأبد
+plan_free_blurb	المنتج المحلي كاملًا على أجهزتك. لا رسوم سحابة.
+plan_steady_blurb	سحابة مباشرة · 10 GB · نطاق ترددي أقل
+plan_swift_blurb	سحابة مباشرة · 25 GB · نطاق ترددي متوسط
+plan_priority_blurb	سحابة مباشرة · 50 GB · أعلى نطاق ترددي قياسي
+plan_custom_title	مخصّص
+plan_custom_blurb	حصة ونطاق ترددي متفق عليهما. قد يكون عرض السعر أقل من Steady أو أعلى من Priority.
+boot_reload	إعادة التحميل
+lang_search_placeholder	ابحث في {n} لغة…
+lang_search_label	البحث في اللغات
+lang_no_match	لا يوجد تطابق

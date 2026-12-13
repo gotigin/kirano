@@ -1,0 +1,235 @@
+# Bhojpuri — भोजपुरी (bho). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	उदाहरण
+download_free	मुफ्त डाउनलोड करीं
+whatsapp_for_a_demo	डेमो खातिर WhatsApp करीं
+free_on_android_windows_and	Android, Windows आ Linux पर मुफ्त।
+the_grocery_counter	किराना के काउंटर
+busy_counter	भीड़ वाला काउंटर
+kirano_the_grocery_counter	KIRANO · किराना के काउंटर
+busy_counter_no_internet_still	काउंटर पर भीड़। इंटरनेट नइखे। तबो बिलिंग चालू।
+sell_khata_stock_and_the	बिक्री, खाता, स्टॉक आ रोज के बही — राउर आपन डिवाइस पर। बही · बेचीं · खरीद · सामान। ना फ्लोर, ना रसोई, ना टेबल।
+tap_the_bill_to_walk	काउंटर के एगो बिक्री देखे खातिर बिल पर टैप करीं
+cash_memo	कैश मेमो
+ready	तइयार
+total	कुल
+tap_to_add_the_first	पहिला सामान जोड़े खातिर टैप करीं
+example_grocery_lines_not_a	उदाहरण किराना लाइन, असली काउंटर ना। Kirano ओही राह पर चलेला: बिक्री → हिसाब → रोज के बही।
+n_2_counter_sell	2 · काउंटर बिक्री
+item_quantity_pay_three_taps	सामान, मात्रा, भुगतान — तीन टैप।
+upi_qr_ready	UPI QR तइयार
+example_bill	उदाहरण बिल
+search_by_name_or_short	नाम भा छोट कोड से खोजीं
+type_atta_at5_or_an	आटा, AT5 भा दोसर नाम लिखीं — लाइन बिल पर आ जाले।
+kg_g_pc_l_ml	किलो, ग्राम, पीस, लीटर, मिली
+quantity_in_the_unit_the	पैकेट के इकाई में मात्रा; दाम अपने आप आ जाला।
+cash_upi_or_split	नकद, UPI भा बाँट के
+settle_on_the_counter_the	काउंटरे पर हिसाब करीं; रोज के बही भुगतान के तरीका लिख लेले।
+n_3_khata	3 · खाता
+credit_without_a_crm_put	बिना CRM के उधार — उनका खाता में लिखीं।
+ramesh_customer	रमेश · ग्राहक
+due_from_earlier	पहिले के बाकी
+today_s_sale_due	+ आज के बिक्री (बाकी)
+balance	कुल बाकी
+settle_later_in_parties_part	बाद में पार्टी में हिसाब करीं — कुछ नकद, कुछ UPI, खाता साफ।
+due_on_the_bill	बिल पर बाकी
+what_s_left_goes_on	जवन बचेला ऊ ग्राहक के खाता में जाला — अलगा बही ऐप के जरूरत नइखे।
+one_party_two_roles	एगो पार्टी, दू भूमिका
+customer_ar_and_supplier_ap	ग्राहक से लेवे के (AR) आ सप्लायर के देवे के (AP) — एके पार्टी बही में।
+who_when_how_much	के, कब, केतना
+every_credit_and_settlement_stays	हर उधार आ हिसाब रोज के बही में रहेला।
+n_4_buy_stock	4 · खरीद आ स्टॉक
+buy_from_the_wholesaler_stock	थोक बेपारी से खरीदीं — स्टॉक आ केकरा के देवे के बा, दूनो साथे अपडेट होला।
+purchase_sharma_wholesale	खरीद · शर्मा होलसेल
+stock_50_kg_ap_7	स्टॉक +50 kg · AP ₹ 7,200
+stock_12_l_ap_1	स्टॉक +12 L · AP ₹ 1,560
+resale_stock_not_kitchen_raw	फेर से बेचे वाला स्टॉक — रसोई के कच्चा माल ना। खरीद पर मरजी के बैच आ एक्सपायरी।
+buy_creates_stock	खरीद से स्टॉक बनेला
+receive_the_goods_the_catalogue	माल लीं; कैटलॉग के मात्रा बढ़ जाला।
+who_we_owe	हमनी के केकरा के देवे के बा
+supplier_balance_sits_on_the	सप्लायर के बाकी ओही पार्टी पर रहेला जहाँ ग्राहक के खाता बा।
+low_stock_at_a_glance	एक नजर में कम स्टॉक
+inventory_shows_what_is_running	इन्वेंटरी अगिला भीड़ से पहिले बतावेले कि का खतम होत बा।
+n_5_day_book	5 · रोज के बही
+cash_vs_upi_counted_and	नकद बनाम UPI, गिनल — आ फरक साफ-साफ।
+today_s_drawer	आज के दराज
+opening_float	सुरुआती नकद
+cash_sales	+ नकद बिक्री
+upi_sales	+ UPI बिक्री
+cash_paid_out	− दिहल नकद
+expected_cash	उम्मीद के मोताबिक नकद
+counted	गिनल
+short	कम
+tenders_stay_separate	भुगतान के तरीका अलगा रहेला
+cash_and_upi_never_mix	नकद आ UPI कबो एगो रहस्यमय जोड़ में ना मिलेला।
+shift_close	शिफ्ट बंद
+close_the_shift_print_the	शिफ्ट बंद करीं, स्लिप छापीं, अगिला साफ-सुथरा सुरू करीं।
+gst_facing_bills	GST बिल
+tax_invoice_or_cash_memo	टैक्स इनवॉइस भा कैश मेमो — दिन के रिपोर्ट में दूनो रहेला।
+books_sell_buy_items_four	बही · बेचीं · खरीद · सामान — चार स्क्रीन, आ कवनो रेस्टोरेंट फ्लोर ना।
+n_6_internet_down	6 · इंटरनेट बंद?
+the_internet_drops_the_counter	इंटरनेट चल गइल। काउंटर बेचत रहेला।
+router_no_internet	राउटर: इंटरनेट नइखे
+main_counter_selling_and_settling	मुख्य काउंटर: बिक्री आ हिसाब चालू
+second_till_joined_on_your	दोसरका बिलिंग काउंटर: राउर आपन Wi-Fi पर जुड़ल
+books_live_on_the_shop	बही दोकान के डिवाइस पर रहेला
+when_the_internet_drops_mid	भीड़ के बीच में इंटरनेट चल जाव त काउंटर पर कुछुओ ओकर इंतजार ना करेला।
+one_server_lan_clients	एगो सर्वर, LAN क्लाइंट
+extra_tills_share_the_same	अतिरिक्त बिलिंग काउंटर दोकान के नेटवर्क पर ओही बही के साझा करेला।
+n_7_free_forever_locally	7 · लोकल में हमेशा मुफ्त
+free_forever_on_your_devices	राउर डिवाइस पर हमेशा मुफ्त।
+no_per_bill_charge	हर बिल पर कवनो खरचा नइखे
+no_fee_per_sale_item	लोकल इंस्टॉल पर बिक्री, सामान, बिलिंग काउंटर भा स्टाफ PIN पर कवनो फीस नइखे।
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	काउंटर के पाछे वाला फोन आ डेस्कटॉप बिलिंग काउंटर पर उहे Kirano।
+optional_kumkaj_cloud	मरजी के Kumkaj Cloud
+yearly_steady_6k_swift_12k	सालाना Steady ₹6k · Swift ₹14k · Priority ₹28k, टैक्स छोड़ के (भा कस्टम कोटेशन)। /shop पर खरीदीं।
+n_8_start	8 · सुरू करीं
+put_kirano_on_the_counter	Kirano काउंटर पर लगाईं।
+download_free_or_whatsapp_for	मुफ्त डाउनलोड करीं, भा आपन दोकान के किसिम आ शहर बता के डेमो खातिर WhatsApp करीं।
+privacy	गोपनीयता
+terms	शर्त
+cancellation	रद्द करे के नियम
+cloud_shop	क्लाउड दोकान
+account	खाता
+chapter_counter_sell	काउंटर बिक्री
+chapter_khata	खाता
+chapter_buy_stock	खरीद आ स्टॉक
+chapter_day_book	रोज के बही
+chapter_extra_till	अतिरिक्त बिलिंग काउंटर
+chapter_offline	ऑफलाइन
+chapter_start	सुरू करीं
+bill_selling	बिक्री चालू
+bill_settle	भुगतान
+bill_paid	भुगतान भइल
+bill_next_item	अगिला सामान जोड़े खातिर टैप करीं
+bill_settle_hint	भुगतान खातिर टैप करीं — नकद भा UPI
+bill_cash_return	नकद ₹ 600 · लौटाईं ₹ 15
+bill_paid_line	भुगतान भइल · रोज के बही अपडेट भइल
+lan_eyebrow	6 · अतिरिक्त बिलिंग काउंटर
+lan_title	दोकान के Wi-Fi पर एगो अउर बिलिंग काउंटर।
+cta_installers_note	हर इंस्टॉलर साफ मशीन पर इंस्टॉल जाँच पास कइला के बाद इहाँ आई। तब ले WhatsApp पर डेमो माँगीं।
+cta_whatsapp_soon	WhatsApp डेमो लाइन जल्दिए खुली। राउर मैसेज अइसन होई: “{message}”।
+acct_page_title	खाता — Kirano
+acct_lede	साइट आ ऐप खातिर एके खाता — नया होखीं भा पुरान, फॉर्म उहे।
+acct_email	ईमेल
+acct_name_optional	नाम (मरजी के)
+acct_password	पासवर्ड
+acct_continue	आगे बढ़ीं
+acct_forgot	पासवर्ड भुला गइनी?
+acct_reset_hint	हमनी रीसेट लिंक ईमेल करब। ओही पता के इस्तेमाल करीं जवना से साइन अप कइले रहीं।
+acct_send_reset	रीसेट लिंक भेजीं
+acct_cancel	रद्द
+acct_or_continue	भा एकरा से आगे बढ़ीं
+acct_phone	फोन
+acct_mobile	मोबाइल नंबर
+acct_send_sms	SMS कोड भेजीं
+acct_sms_code	SMS कोड
+acct_sms_expired	एसएमएस सत्र खतम हो गइल — नया कोड मांगीं।
+acct_auth_timeout	साइन-इन सेवा से संपर्क ना हो पावल। आपन इंटरनेट संपर्क जांचीं आ पन्ना ताजा करीं।
+acct_confirm_code	कोड पक्का करीं
+acct_signed_in	साइन इन हो गइल
+acct_signed_in_as	एह रूप में साइन इन
+acct_status	स्थिति
+acct_sign_in_methods	साइन-इन के तरीका
+acct_cloud_username	क्लाउड यूजरनेम
+acct_plan	प्लान
+acct_resend_verify	पुष्टि ईमेल फेर से भेजीं
+acct_sign_out	साइन आउट
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	अबहीं के पासवर्ड
+acct_email_for_password	पासवर्ड साइन-इन खातिर ईमेल
+acct_new_password	नया पासवर्ड
+acct_confirm_new_password	नया पासवर्ड पक्का करीं
+acct_add_way	साइन इन करे के एगो अउर तरीका जोड़ीं
+acct_link_hint	तरीका सभ के एके खाता से जोड़ीं, ताकि एगो फेल होखे तबो पहुँच वापस पा सकीं।
+acct_link_google	Google जोड़ीं
+acct_link_microsoft	Microsoft जोड़ीं
+acct_link_github	GitHub जोड़ीं
+acct_link_phone	फोन जोड़ीं
+acct_send_sms_link	जोड़े खातिर SMS भेजीं
+acct_confirm_link_phone	पक्का क के फोन जोड़ीं
+shop_page_title	दोकान — Kirano
+shop_lede	सालाना क्लाउड प्लान — टैक्स चेकआउट पर जुड़ेला। राउर आपन डिवाइस पर पूरा Kirano ऐप हमेशा मुफ्त रहेला, बिना विज्ञापन के।
+shop_cart	कार्ट
+shop_cart_empty_hint	राउर कार्ट खाली बा। Steady, Swift भा Priority जोड़ीं।
+shop_checkout	चेकआउट
+shop_clear	मिटाईं
+shop_checkout_hint	चेकआउट रउआ के खाता में साइन इन करावेला, फेर भुगतान सुरू करेला।
+acct_billing_hint	सालाना प्लान — चेकआउट पर गेटवे टैक्स जोड़ेला। लोकल इस्तेमाल हमेशा मुफ्त रहेला। कस्टम एगो कोटेशन ह (Steady से कम भा Priority से बेसी हो सकेला)।
+shop_cloud_plans	क्लाउड प्लान
+acct_federated	फेडरेटेड साइन-इन
+acct_err_invalid_email	सही ईमेल पता लिखीं।
+acct_err_weak_password	कम से कम 6 अक्षर के पासवर्ड रखीं।
+acct_err_wrong_password	गलत पासवर्ड।
+acct_err_invalid_credential	ईमेल भा पासवर्ड गलत बा।
+acct_err_popup_closed	साइन-इन विंडो बंद हो गइल।
+acct_err_popup_cancelled	साइन-इन रद्द हो गइल।
+acct_err_unauthorized_domain	ई डोमेन Firebase Auth खातिर मंजूर नइखे।
+acct_err_method_disabled	ई साइन-इन तरीका अबहीं चालू नइखे।
+acct_err_too_many	बहुते कोसिस हो गइल। बाद में फेर कोसिस करीं।
+acct_err_phone_format	देस के कोड के साथे पूरा फोन नंबर लिखीं (जइसे +91…)।
+acct_err_sms_code	ई SMS कोड गलत बा भा एकर समय खतम हो गइल।
+acct_err_no_account	एह ईमेल से कवनो खाता नइखे। नया बनावे खातिर आगे बढ़ीं, भा दोसर तरीका अपनाईं।
+acct_err_recent_login	सुरक्षा खातिर फेर से साइन इन करीं, फेर ई बदलाव दोबारा करीं।
+acct_err_credential_in_use	ई साइन-इन तरीका पहिलहीं से दोसर खाता इस्तेमाल करत बा।
+acct_err_email_in_use	ई ईमेल पहिलहीं से दोसर खाता इस्तेमाल करत बा।
+acct_err_already_linked	ई तरीका पहिलहीं से एह खाता से जुड़ल बा।
+acct_err_exists_other_method	एह ईमेल के खाता पहिलहीं से दोसर साइन-इन तरीका से बनल बा। पहिले ओह तरीका से साइन इन करीं, फेर अपना खाता पेज से ई जोड़ीं।
+acct_err_generic	कुछ गड़बड़ हो गइल।
+acct_method_password	ईमेल आ पासवर्ड
+acct_pw_hint_change	आपन पासवर्ड बदलीं। अबहीं के पासवर्ड से पक्का करे के पड़ी।
+acct_pw_hint_add	एगो पासवर्ड जोड़ीं ताकि ईमेल से भी साइन इन कर सकीं (कवनो प्रोवाइडर ना मिले त काम आई)।
+acct_pw_change	पासवर्ड बदलीं
+acct_pw_add	पासवर्ड जोड़ीं
+acct_billing_off	क्लाउड API पर बिलिंग अबहीं चालू नइखे।
+price_quote	कोटेशन
+price_per_year	₹{amount}/साल, टैक्स छोड़ के
+acct_pay_received	भुगतान मिल गइल — राउर प्लान ताजा होत बा…
+acct_pay_declined	भुगतान ना मानल गइल भा फेल हो गइल
+acct_pay_failed_detail	{detail}। राउर प्लान ना बदलल।
+acct_checkout_closed	चेकआउट बंद हो गइल — कवनो भुगतान पूरा ना भइल। राउर प्लान जस के तस बा।
+acct_checkout_failed	चेकआउट फेल हो गइल
+acct_pay_with	{provider} से भुगतान करीं
+acct_plan_until	{plan} · {date} ले
+acct_unavailable	उपलब्ध नइखे
+acct_continue_hint	ईमेल, प्रोवाइडर भा फोन से आगे बढ़ीं।
+acct_signed_in_fallback	(साइन इन हो गइल)
+acct_email_verified	ईमेल पक्का हो गइल
+acct_email_unverified	ईमेल अबहीं पक्का नइखे — आपन इनबॉक्स देखीं
+acct_signed_in_phone	फोन से साइन इन भइल
+acct_none_listed	अबहीं ले कुछुओ लिस्ट में नइखे
+acct_signed_in_status	रउआ साइन इन बानी।
+acct_created	खाता बन गइल। फुरसत में पुष्टि खातिर आपन ईमेल देखीं।
+acct_reset_sent	अगर एह ईमेल के खाता बा, त रीसेट लिंक आवत बा। आपन इनबॉक्स देखीं।
+acct_another_method	दोसर तरीका
+acct_exists_via	{email} के खाता {method} से पहिलहीं से बा। पहिले ओही तरीका से साइन इन करीं, फेर अपना खाता पेज से ई प्रोवाइडर जोड़ीं।
+acct_enter_current_pw	आपन अबहीं के पासवर्ड लिखीं।
+acct_relogin_retry	साइन आउट क के फेर से साइन इन करीं, फेर दोबारा कोसिस करीं।
+acct_pw_mismatch	नया पासवर्ड आ पुष्टि मेल नइखे खात।
+acct_pw_updated	पासवर्ड अपडेट हो गइल।
+acct_enter_email_pw	पासवर्ड साइन-इन खातिर एगो ईमेल लिखीं।
+acct_pw_added	पासवर्ड जुड़ गइल। अब ईमेल से भी साइन इन कर सकीले।
+acct_method_linked	साइन-इन तरीका जुड़ गइल।
+acct_phone_linked	फोन एह खाता से जुड़ गइल।
+acct_verify_sent	पुष्टि ईमेल भेजल गइल — आपन इनबॉक्स देखीं।
+shop_pricing_soon	दाम जल्दिए आई
+shop_request_quote	कोटेशन माँगीं
+shop_add_to_cart	कार्ट में जोड़ीं
+shop_notify_later	बाद में हमरा के बताईं
+shop_included	शामिल
+shop_in_cart	{plan} राउर कार्ट में बा।
+shop_remove	हटाईं
+shop_cart_is_empty	कार्ट खाली बा।
+shop_prices_unpublished	एह प्रोडक्ट के खुद से खरीदे वाला दाम अबहीं ले छपल नइखे। कस्टम कोटेशन माँगीं भा बाद में फेर देखीं।
+shop_cart_cleared	कार्ट खाली हो गइल।
+plan_free_title	हमेशा मुफ्त
+plan_free_blurb	राउर डिवाइस पर पूरा लोकल प्रोडक्ट। कवनो क्लाउड फीस नइखे।
+plan_steady_blurb	लाइव क्लाउड · 10 GB · कम बैंडविड्थ
+plan_swift_blurb	लाइव क्लाउड · 25 GB · बीच के बैंडविड्थ
+plan_priority_blurb	लाइव क्लाउड · 50 GB · सबसे ऊँच मानक बैंडविड्थ
+plan_custom_title	कस्टम
+plan_custom_blurb	तय कोटा आ बैंडविड्थ। कोटेशन Steady से कम भा Priority से बेसी हो सकेला।
+boot_reload	फेर से लोड करीं
+lang_search_placeholder	{n} भाषा में खोजीं…
+lang_search_label	भाषा खोजीं
+lang_no_match	कुछ ना मिलल

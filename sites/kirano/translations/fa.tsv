@@ -1,0 +1,235 @@
+# Persian — فارسی (fa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	نمونه
+download_free	دانلود رایگان
+whatsapp_for_a_demo	برای دمو در WhatsApp پیام دهید
+free_on_android_windows_and	رایگان روی Android، Windows و Linux.
+the_grocery_counter	پیشخوان خواربارفروشی
+busy_counter	پیشخوان شلوغ
+kirano_the_grocery_counter	KIRANO · پیشخوان خواربارفروشی
+busy_counter_no_internet_still	پیشخوان شلوغ. بدون اینترنت. همچنان صدور صورتحساب.
+sell_khata_stock_and_the	فروش، دفتر نسیه، موجودی و دفتر روز — روی دستگاه‌های خودتان. دفاتر · فروش · خرید · کالاها. بدون سالن، بدون آشپزخانه، بدون میز.
+tap_the_bill_to_walk	روی صورتحساب بزنید تا یک فروش پشت پیشخوان را دنبال کنید
+cash_memo	فاکتور نقدی
+ready	آماده
+total	جمع
+tap_to_add_the_first	برای افزودن نخستین کالا بزنید
+example_grocery_lines_not_a	ردیف‌های نمونه خواربار، نه یک صندوق واقعی. Kirano همین مسیر را دنبال می‌کند: فروش ← تسویه ← دفتر روز.
+n_2_counter_sell	2 · فروش پشت پیشخوان
+item_quantity_pay_three_taps	کالا، مقدار، پرداخت — سه لمس.
+upi_qr_ready	UPI QR آماده
+example_bill	صورتحساب نمونه
+search_by_name_or_short	جستجو با نام یا کد کوتاه
+type_atta_at5_or_an	atta، AT5 یا یک نام جایگزین تایپ کنید — ردیف روی صورتحساب می‌نشیند.
+kg_g_pc_l_ml	کیلو، گرم، عدد، لیتر، میلی‌لیتر
+quantity_in_the_unit_the	مقدار به واحدی که بسته به کار می‌برد؛ قیمت از آن پیروی می‌کند.
+cash_upi_or_split	نقد، UPI یا تقسیمی
+settle_on_the_counter_the	پشت پیشخوان تسویه کنید؛ دفتر روز روش پرداخت را ثبت می‌کند.
+n_3_khata	3 · دفتر نسیه
+credit_without_a_crm_put	نسیه بدون CRM — آن را در دفتر نسیه‌شان بنویسید.
+ramesh_customer	رامش · مشتری
+due_from_earlier	بدهی قبلی
+today_s_sale_due	+ فروش امروز (بدهی)
+balance	مانده
+settle_later_in_parties_part	بعداً در طرف‌ها تسویه کنید — بخشی نقد، بخشی UPI، ردیف را صاف کنید.
+due_on_the_bill	بدهی روی صورتحساب
+what_s_left_goes_on	باقی‌مانده به دفتر نسیه مشتری می‌رود — بدون برنامه دفتر کل جداگانه.
+one_party_two_roles	یک طرف، دو نقش
+customer_ar_and_supplier_ap	دریافتنی‌های مشتری و پرداختنی‌های تأمین‌کننده در همان دفتر طرف‌ها هستند.
+who_when_how_much	چه کسی، کی، چقدر
+every_credit_and_settlement_stays	هر نسیه و تسویه در دفتر روز می‌ماند.
+n_4_buy_stock	4 · خرید و موجودی
+buy_from_the_wholesaler_stock	از عمده‌فروش بخرید — موجودی و بدهی شما با هم به‌روز می‌شوند.
+purchase_sharma_wholesale	خرید · عمده‌فروشی شارما
+stock_50_kg_ap_7	موجودی +50 kg · پرداختنی ₹ 7,200
+stock_12_l_ap_1	موجودی +12 L · پرداختنی ₹ 1,560
+resale_stock_not_kitchen_raw	موجودی برای فروش دوباره — نه مواد خام آشپزخانه. سری ساخت و تاریخ انقضا در خرید اختیاری است.
+buy_creates_stock	خرید موجودی می‌سازد
+receive_the_goods_the_catalogue	کالا را تحویل بگیرید؛ مقدار در کاتالوگ بالا می‌رود.
+who_we_owe	به چه کسی بدهکاریم
+supplier_balance_sits_on_the	مانده تأمین‌کننده روی همان طرفی است که دفتر نسیه مشتری هست.
+low_stock_at_a_glance	موجودی کم در یک نگاه
+inventory_shows_what_is_running	انبار نشان می‌دهد پیش از شلوغی بعدی چه چیزی رو به اتمام است.
+n_5_day_book	5 · دفتر روز
+cash_vs_upi_counted_and	نقد در برابر UPI، شمرده‌شده — و اختلاف با نام مشخص.
+today_s_drawer	کشوی امروز
+opening_float	موجودی اولیه
+cash_sales	+ فروش نقدی
+upi_sales	+ فروش UPI
+cash_paid_out	− نقد پرداختی
+expected_cash	نقد مورد انتظار
+counted	شمرده‌شده
+short	کسری
+tenders_stay_separate	روش‌های پرداخت جدا می‌مانند
+cash_and_upi_never_mix	نقد و UPI هرگز در یک جمع مبهم قاطی نمی‌شوند.
+shift_close	بستن شیفت
+close_the_shift_print_the	شیفت را ببندید، برگه را چاپ کنید، شیفت بعدی را تمیز شروع کنید.
+gst_facing_bills	صورتحساب‌های مناسب GST
+tax_invoice_or_cash_memo	فاکتور مالیاتی یا فاکتور نقدی — گزارش روز هر دو را دارد.
+books_sell_buy_items_four	دفاتر · فروش · خرید · کالاها — چهار صفحه، و بدون سالن رستوران.
+n_6_internet_down	6 · اینترنت قطع است؟
+the_internet_drops_the_counter	اینترنت قطع می‌شود. پیشخوان به فروش ادامه می‌دهد.
+router_no_internet	روتر: بدون اینترنت
+main_counter_selling_and_settling	پیشخوان اصلی: در حال فروش و تسویه
+second_till_joined_on_your	صندوق دوم: متصل روی Wi-Fi خودتان
+books_live_on_the_shop	دفاتر روی دستگاه‌های فروشگاه است
+when_the_internet_drops_mid	وقتی وسط شلوغی اینترنت قطع می‌شود، هیچ چیز پشت پیشخوان منتظر آن نمی‌ماند.
+one_server_lan_clients	یک سرور، کلاینت‌های LAN
+extra_tills_share_the_same	صندوق‌های اضافه از طریق شبکه فروشگاه همان دفاتر را به اشتراک می‌گذارند.
+n_7_free_forever_locally	7 · به‌صورت محلی برای همیشه رایگان
+free_forever_on_your_devices	روی دستگاه‌های شما برای همیشه رایگان.
+no_per_bill_charge	بدون هزینه برای هر صورتحساب
+no_fee_per_sale_item	در نصب محلی هیچ هزینه‌ای برای هر فروش، کالا، صندوق یا PIN کارکنان نیست.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	همان Kirano روی گوشی پشت پیشخوان و صندوق رومیزی.
+optional_kumkaj_cloud	Kumkaj Cloud اختیاری
+yearly_steady_6k_swift_12k	سالانه Steady ₹6k · Swift ₹14k · Priority ₹28k بدون مالیات (یا پیش‌فاکتور سفارشی). خرید در /shop.
+n_8_start	8 · شروع
+put_kirano_on_the_counter	Kirano را روی پیشخوان بگذارید.
+download_free_or_whatsapp_for	رایگان دانلود کنید، یا برای معرفی همراه نوع فروشگاه و شهرتان در WhatsApp پیام دهید.
+privacy	حریم خصوصی
+terms	شرایط
+cancellation	لغو
+cloud_shop	فروشگاه ابری
+account	حساب
+chapter_counter_sell	فروش پشت پیشخوان
+chapter_khata	دفتر نسیه
+chapter_buy_stock	خرید و موجودی
+chapter_day_book	دفتر روز
+chapter_extra_till	صندوق اضافه
+chapter_offline	آفلاین
+chapter_start	شروع
+bill_selling	در حال فروش
+bill_settle	تسویه
+bill_paid	پرداخت شد
+bill_next_item	برای افزودن کالای بعدی بزنید
+bill_settle_hint	برای تسویه بزنید — نقد یا UPI
+bill_cash_return	نقد ₹ 600 · بقیه ₹ 15
+bill_paid_line	پرداخت شد · دفتر روز به‌روز شد
+lan_eyebrow	6 · صندوق اضافه
+lan_title	یک صندوق دیگر روی Wi-Fi فروشگاه.
+cta_installers_note	نصب‌کننده‌ها پس از اینکه هر کدام روی یک دستگاه تمیز با موفقیت نصب شد، اینجا قرار می‌گیرند. تا آن زمان در WhatsApp درخواست دمو کنید.
+cta_whatsapp_soon	خط دموی WhatsApp به‌زودی باز می‌شود. پیام شما چنین خواهد بود: «{message}».
+acct_page_title	حساب — Kirano
+acct_lede	یک حساب برای سایت و برنامه‌ها — همان فرم، چه تازه‌وارد باشید چه بازگشته.
+acct_email	ایمیل
+acct_name_optional	نام (اختیاری)
+acct_password	گذرواژه
+acct_continue	ادامه
+acct_forgot	گذرواژه را فراموش کرده‌اید؟
+acct_reset_hint	پیوند بازنشانی را ایمیل می‌کنیم. از همان نشانی‌ای که با آن ثبت‌نام کرده‌اید استفاده کنید.
+acct_send_reset	ارسال پیوند بازنشانی
+acct_cancel	لغو
+acct_or_continue	یا ادامه با
+acct_phone	تلفن
+acct_mobile	شماره موبایل
+acct_send_sms	ارسال کد پیامکی
+acct_sms_code	کد پیامکی
+acct_sms_expired	نشست پیامک منقضی شد — کد جدید درخواست کنید.
+acct_auth_timeout	دسترسی به خدمات ورود ممکن نشد. اتصال اینترنت خود را بررسی کنید و صفحه را بازخوانی کنید.
+acct_confirm_code	تأیید کد
+acct_signed_in	وارد شده
+acct_signed_in_as	وارد شده با نام
+acct_status	وضعیت
+acct_sign_in_methods	روش‌های ورود
+acct_cloud_username	نام کاربری ابری
+acct_plan	طرح
+acct_resend_verify	ارسال دوباره ایمیل تأیید
+acct_sign_out	خروج
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	گذرواژه فعلی
+acct_email_for_password	ایمیل برای ورود با گذرواژه
+acct_new_password	گذرواژه جدید
+acct_confirm_new_password	تأیید گذرواژه جدید
+acct_add_way	افزودن روش دیگری برای ورود
+acct_link_hint	روش‌ها را به همان حساب پیوند دهید تا اگر یکی از کار افتاد، بتوانید دوباره دسترسی بگیرید.
+acct_link_google	پیوند Google
+acct_link_microsoft	پیوند Microsoft
+acct_link_github	پیوند GitHub
+acct_link_phone	پیوند تلفن
+acct_send_sms_link	ارسال پیامک برای پیوند
+acct_confirm_link_phone	تأیید و پیوند تلفن
+shop_page_title	فروشگاه — Kirano
+shop_lede	طرح‌های ابری سالانه — مالیات هنگام پرداخت افزوده می‌شود. برنامه کامل Kirano روی دستگاه‌های خودتان برای همیشه رایگان و بدون تبلیغ می‌ماند.
+shop_cart	سبد خرید
+shop_cart_empty_hint	سبد خرید شما خالی است. Steady، Swift یا Priority را اضافه کنید.
+shop_checkout	پرداخت
+shop_clear	پاک کردن
+shop_checkout_hint	پرداخت ابتدا شما را در حساب وارد می‌کند، سپس پرداخت را آغاز می‌کند.
+acct_billing_hint	طرح‌های سالانه — مالیات هنگام پرداخت توسط درگاه افزوده می‌شود. استفاده محلی برای همیشه رایگان می‌ماند. سفارشی یعنی پیش‌فاکتور (ممکن است کمتر از Steady یا بیشتر از Priority باشد).
+shop_cloud_plans	طرح‌های ابری
+acct_federated	ورود فدرال
+acct_err_invalid_email	یک نشانی ایمیل معتبر وارد کنید.
+acct_err_weak_password	گذرواژه‌ای با دست‌کم 6 نویسه به کار ببرید.
+acct_err_wrong_password	گذرواژه نادرست است.
+acct_err_invalid_credential	ایمیل یا گذرواژه نادرست است.
+acct_err_popup_closed	پنجره ورود بسته شد.
+acct_err_popup_cancelled	ورود لغو شد.
+acct_err_unauthorized_domain	این دامنه برای Firebase Auth مجاز نیست.
+acct_err_method_disabled	این روش ورود هنوز فعال نشده است.
+acct_err_too_many	تلاش‌ها بیش از حد است. بعداً دوباره امتحان کنید.
+acct_err_phone_format	شماره تلفن کامل با کد کشور به کار ببرید (مثلاً +91…).
+acct_err_sms_code	این کد پیامکی نادرست یا منقضی است.
+acct_err_no_account	حسابی با این ایمیل نیست. برای ساختن یکی ادامه دهید، یا از روش دیگری استفاده کنید.
+acct_err_recent_login	برای امنیت، دوباره وارد شوید و سپس این تغییر را دوباره امتحان کنید.
+acct_err_credential_in_use	این روش ورود قبلاً توسط حساب دیگری استفاده شده است.
+acct_err_email_in_use	این ایمیل قبلاً توسط حساب دیگری استفاده شده است.
+acct_err_already_linked	این روش قبلاً به این حساب پیوند خورده است.
+acct_err_exists_other_method	حسابی با این ایمیل و روش ورود دیگری از قبل وجود دارد. ابتدا با همان روش وارد شوید، سپس این یکی را از صفحه حساب خود پیوند دهید.
+acct_err_generic	مشکلی پیش آمد.
+acct_method_password	ایمیل و گذرواژه
+acct_pw_hint_change	گذرواژه خود را تغییر دهید. با گذرواژه فعلی تأیید خواهید کرد.
+acct_pw_hint_add	یک گذرواژه اضافه کنید تا بتوانید با ایمیل هم وارد شوید (اگر ارائه‌دهنده‌ای در دسترس نباشد مفید است).
+acct_pw_change	تغییر گذرواژه
+acct_pw_add	افزودن گذرواژه
+acct_billing_off	صورتحساب‌دهی هنوز روی API ابری فعال نشده است.
+price_quote	پیش‌فاکتور
+price_per_year	₹{amount}/سال بدون مالیات
+acct_pay_received	پرداخت دریافت شد — در حال به‌روزرسانی طرح شما…
+acct_pay_declined	پرداخت رد شد یا ناموفق بود
+acct_pay_failed_detail	{detail}. طرح شما تغییر نکرد.
+acct_checkout_closed	صفحه پرداخت بسته شد — هیچ پرداختی انجام نشد. طرح شما بدون تغییر است.
+acct_checkout_failed	پرداخت ناموفق بود
+acct_pay_with	پرداخت با {provider}
+acct_plan_until	{plan} · تا {date}
+acct_unavailable	در دسترس نیست
+acct_continue_hint	با ایمیل، یک ارائه‌دهنده یا تلفن ادامه دهید.
+acct_signed_in_fallback	(وارد شده)
+acct_email_verified	ایمیل تأیید شد
+acct_email_unverified	ایمیل هنوز تأیید نشده — صندوق ورودی را بررسی کنید
+acct_signed_in_phone	با تلفن وارد شده
+acct_none_listed	هنوز چیزی فهرست نشده
+acct_signed_in_status	وارد شده‌اید.
+acct_created	حساب ساخته شد. هر وقت توانستید برای تأیید، ایمیل خود را بررسی کنید.
+acct_reset_sent	اگر حسابی با این ایمیل وجود داشته باشد، پیوند بازنشانی در راه است. صندوق ورودی را بررسی کنید.
+acct_another_method	روشی دیگر
+acct_exists_via	حسابی برای {email} از طریق {method} از قبل وجود دارد. ابتدا از همان راه وارد شوید، سپس این ارائه‌دهنده را از صفحه حساب خود پیوند دهید.
+acct_enter_current_pw	گذرواژه فعلی خود را وارد کنید.
+acct_relogin_retry	خارج شوید و دوباره وارد شوید، سپس دوباره امتحان کنید.
+acct_pw_mismatch	گذرواژه جدید و تکرار آن یکسان نیستند.
+acct_pw_updated	گذرواژه به‌روزرسانی شد.
+acct_enter_email_pw	ایمیلی برای ورود با گذرواژه وارد کنید.
+acct_pw_added	گذرواژه اضافه شد. اکنون می‌توانید با ایمیل هم وارد شوید.
+acct_method_linked	روش ورود پیوند خورد.
+acct_phone_linked	تلفن به این حساب پیوند خورد.
+acct_verify_sent	ایمیل تأیید فرستاده شد — صندوق ورودی را بررسی کنید.
+shop_pricing_soon	قیمت‌ها به‌زودی
+shop_request_quote	درخواست پیش‌فاکتور
+shop_add_to_cart	افزودن به سبد
+shop_notify_later	بعداً خبرم کنید
+shop_included	شامل
+shop_in_cart	{plan} در سبد خرید شماست.
+shop_remove	حذف
+shop_cart_is_empty	سبد خرید خالی است.
+shop_prices_unpublished	قیمت‌های خرید مستقیم این محصول هنوز منتشر نشده است. پیش‌فاکتور سفارشی درخواست کنید یا بعداً سر بزنید.
+shop_cart_cleared	سبد خرید پاک شد.
+plan_free_title	رایگان برای همیشه
+plan_free_blurb	محصول کامل محلی روی دستگاه‌های شما. بدون هزینه ابری.
+plan_steady_blurb	ابر زنده · 10 GB · پهنای باند کمتر
+plan_swift_blurb	ابر زنده · 25 GB · پهنای باند متوسط
+plan_priority_blurb	ابر زنده · 50 GB · بالاترین پهنای باند استاندارد
+plan_custom_title	سفارشی
+plan_custom_blurb	سهمیه و پهنای باند توافقی. پیش‌فاکتور ممکن است کمتر از Steady یا بیشتر از Priority باشد.
+boot_reload	بارگذاری مجدد
+lang_search_placeholder	جستجو در {n} زبان…
+lang_search_label	جستجوی زبان‌ها
+lang_no_match	هیچ زبانی پیدا نشد

@@ -1,0 +1,235 @@
+# Belarusian — Беларуская (be). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Прыклад
+download_free	Спампаваць бясплатна
+whatsapp_for_a_demo	Дэма ў WhatsApp
+free_on_android_windows_and	Бясплатна для Android, Windows і Linux.
+the_grocery_counter	каса прадуктовай крамы
+busy_counter	Чарга на касе
+kirano_the_grocery_counter	KIRANO · КАСА ПРАДУКТОВАЙ КРАМЫ
+busy_counter_no_internet_still	Чарга на касе. Інтэрнэту няма. Продаж працягваецца.
+sell_khata_stock_and_the	Продаж, даўгавы сшытак, запасы і дзённая кніга — на вашых уласных прыладах. Кнігі · Прадаць · Закупка · Тавары. Без залы, без кухні, без сталоў.
+tap_the_bill_to_walk	Націсніце на рахунак, каб прайсці продаж на касе
+cash_memo	Таварны чэк
+ready	Гатова
+total	Разам
+tap_to_add_the_first	Націсніце, каб дадаць першы тавар
+example_grocery_lines_not_a	Прыкладныя радкі з прадуктовай крамы, не сапраўдная каса. Kirano ідзе тым жа шляхам: продаж → разлік → дзённая кніга.
+n_2_counter_sell	2 · ПРОДАЖ НА КАСЕ
+item_quantity_pay_three_taps	Тавар, колькасць, аплата — тры дотыкі.
+upi_qr_ready	UPI QR гатовы
+example_bill	Прыклад рахунку
+search_by_name_or_short	Пошук па назве або кароткім кодзе
+type_atta_at5_or_an	Увядзіце atta, AT5 або псеўданім — радок трапляе ў рахунак.
+kg_g_pc_l_ml	кг, г, шт., л, мл
+quantity_in_the_unit_the	Колькасць у адзінках упакоўкі; цана пералічваецца сама.
+cash_upi_or_split	Наяўныя, UPI або змешаная аплата
+settle_on_the_counter_the	Разлічыцеся на касе; дзённая кніга запісвае спосаб аплаты.
+n_3_khata	3 · ДАЎГАВЫ СШЫТАК
+credit_without_a_crm_put	Крэдыт без CRM — запішыце ў іх даўгавы сшытак.
+ramesh_customer	Рамеш · Кліент
+due_from_earlier	Ранейшы доўг
+today_s_sale_due	+ сённяшні продаж (у доўг)
+balance	Баланс
+settle_later_in_parties_part	Разлічыцеся пазней у «Баках» — частку наяўнымі, частку праз UPI, і радок закрыты.
+due_on_the_bill	Доўг па рахунку
+what_s_left_goes_on	Рэшта ідзе ў даўгавы сшытак кліента — без асобнай праграмы для ўліку.
+one_party_two_roles	Адзін бок, дзве ролі
+customer_ar_and_supplier_ap	Даўгі кліентаў вам і вашы даўгі пастаўшчыкам вядуцца ў адной кнізе бакоў.
+who_when_how_much	Хто, калі, колькі
+every_credit_and_settlement_stays	Кожны крэдыт і кожны разлік застаюцца ў дзённай кнізе.
+n_4_buy_stock	4 · ЗАКУПКА І ЗАПАСЫ
+buy_from_the_wholesaler_stock	Закупляйце ў оптавіка — запасы і вашы даўгі абнаўляюцца разам.
+purchase_sharma_wholesale	Закупка · Sharma Wholesale
+stock_50_kg_ap_7	Запас +50 kg · Доўг ₹ 7 200
+stock_12_l_ap_1	Запас +12 L · Доўг ₹ 1 560
+resale_stock_not_kitchen_raw	Тавар для перапродажу — не кухонная сыравіна. Партыя і тэрмін прыдатнасці пры закупцы — па жаданні.
+buy_creates_stock	Закупка папаўняе запас
+receive_the_goods_the_catalogue	Прыміце тавар — колькасць у каталогу павялічваецца.
+who_we_owe	Каму мы вінны
+supplier_balance_sits_on_the	Баланс пастаўшчыка захоўваецца ў тым жа раздзеле «Бакі», што і даўгавы сшытак кліентаў.
+low_stock_at_a_glance	Тавары, што заканчваюцца, — з аднаго погляду
+inventory_shows_what_is_running	Склад паказвае, што заканчваецца, яшчэ да наступнага наплыву.
+n_5_day_book	5 · ДЗЁННАЯ КНІГА
+cash_vs_upi_counted_and	Наяўныя і UPI пералічаны асобна — і розніца названа.
+today_s_drawer	Сённяшняя каса
+opening_float	Размен на пачатак
+cash_sales	+ продажы за наяўныя
+upi_sales	+ продажы праз UPI
+cash_paid_out	− выдадзеныя наяўныя
+expected_cash	Павінна быць наяўных
+counted	Пералічана
+short	Недахоп
+tenders_stay_separate	Спосабы аплаты не змешваюцца
+cash_and_upi_never_mix	Наяўныя і UPI ніколі не зліваюцца ў адну незразумелую суму.
+shift_close	Закрыццё змены
+close_the_shift_print_the	Закрыйце змену, надрукуйце справаздачу і пачніце наступную з чыстага аркуша.
+gst_facing_bills	Рахункі з GST
+tax_invoice_or_cash_memo	Падатковы рахунак-фактура або таварны чэк — дзённая справаздача ўтрымлівае абодва.
+books_sell_buy_items_four	Кнігі · Прадаць · Закупка · Тавары — чатыры экраны і ніякай рэстараннай залы.
+n_6_internet_down	6 · ІНТЭРНЭТ ЗНІК?
+the_internet_drops_the_counter	Інтэрнэт знікае. Каса працягвае прадаваць.
+router_no_internet	Роўтар: няма інтэрнэту
+main_counter_selling_and_settling	Галоўная каса: прадае і разлічвае
+second_till_joined_on_your	Другая каса: падключана праз ваш уласны Wi-Fi
+books_live_on_the_shop	Кнігі захоўваюцца на прыладах крамы
+when_the_internet_drops_mid	Калі інтэрнэт знікае ў разгар наплыву, нішто на касе яго не чакае.
+one_server_lan_clients	Адзін сервер, кліенты ў LAN
+extra_tills_share_the_same	Дадатковыя касы карыстаюцца тымі ж кнігамі праз сетку крамы.
+n_7_free_forever_locally	7 · ЛАКАЛЬНА — БЯСПЛАТНА НАЗАЎСЁДЫ
+free_forever_on_your_devices	Бясплатна назаўсёды на вашых прыладах.
+no_per_bill_charge	Без платы за рахунак
+no_fee_per_sale_item	У лакальнай усталёўцы няма платы за продаж, тавар, касу або PIN супрацоўніка.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Той самы Kirano на тэлефоне за прылаўкам і на настольнай касе.
+optional_kumkaj_cloud	Kumkaj Cloud па жаданні
+yearly_steady_6k_swift_12k	Гадавыя Steady ₹6k · Swift ₹14k · Priority ₹28k без падаткаў (або індывідуальная прапанова). Пакупка — у /shop.
+n_8_start	8 · ПАЧНІЦЕ
+put_kirano_on_the_counter	Пастаўце Kirano на касу.
+download_free_or_whatsapp_for	Спампуйце бясплатна або напішыце ў WhatsApp, каб атрымаць дэманстрацыю з улікам тыпу вашай крамы і горада.
+privacy	Канфідэнцыйнасць
+terms	Умовы
+cancellation	Скасаванне
+cloud_shop	Воблачная крама
+account	Уліковы запіс
+chapter_counter_sell	Продаж на касе
+chapter_khata	Даўгавы сшытак
+chapter_buy_stock	Закупка і запасы
+chapter_day_book	Дзённая кніга
+chapter_extra_till	Дадатковая каса
+chapter_offline	Афлайн
+chapter_start	Пачатак
+bill_selling	Ідзе продаж
+bill_settle	Разлік
+bill_paid	Аплачана
+bill_next_item	Націсніце, каб дадаць наступны тавар
+bill_settle_hint	Націсніце для разліку — наяўнымі або праз UPI
+bill_cash_return	Наяўныя ₹ 600 · рэшта ₹ 15
+bill_paid_line	Аплачана · дзённая кніга абноўлена
+lan_eyebrow	6 · ДАДАТКОВАЯ КАСА
+lan_title	Яшчэ адна каса ў Wi-Fi крамы.
+cta_installers_note	Усталёўшчыкі з’явяцца тут, як толькі кожны пройдзе праверку ўсталёўкі на чыстай машыне. А пакуль папрасіце дэма ў WhatsApp.
+cta_whatsapp_soon	Лінія дэма ў WhatsApp хутка адкрыецца. Ваша паведамленне будзе такім: «{message}».
+acct_page_title	Уліковы запіс — Kirano
+acct_lede	Адзін уліковы запіс для сайта і праграм — тая ж форма для новых і тых, хто вярнуўся.
+acct_email	Электронная пошта
+acct_name_optional	Імя (неабавязкова)
+acct_password	Пароль
+acct_continue	Працягнуць
+acct_forgot	Забылі пароль?
+acct_reset_hint	Мы адправім спасылку для скіду на пошту. Пазначце адрас, з якім вы рэгістраваліся.
+acct_send_reset	Адправіць спасылку для скіду
+acct_cancel	Адмяніць
+acct_or_continue	або працягнуць праз
+acct_phone	Тэлефон
+acct_mobile	Нумар мабільнага
+acct_send_sms	Адправіць SMS-код
+acct_sms_code	SMS-код
+acct_sms_expired	Сеанс SMS скончыўся — запытайце новы код.
+acct_auth_timeout	Не ўдалося звязацца са службамі ўваходу. Праверце злучэнне і абнавіце старонку.
+acct_confirm_code	Пацвердзіць код
+acct_signed_in	Уваход выкананы
+acct_signed_in_as	Вы ўвайшлі як
+acct_status	Статус
+acct_sign_in_methods	Спосабы ўваходу
+acct_cloud_username	Імя карыстальніка ў воблаку
+acct_plan	Тарыф
+acct_resend_verify	Адправіць ліст пацвярджэння яшчэ раз
+acct_sign_out	Выйсці
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Бягучы пароль
+acct_email_for_password	Пошта для ўваходу па паролі
+acct_new_password	Новы пароль
+acct_confirm_new_password	Пацвердзіце новы пароль
+acct_add_way	Дадаць іншы спосаб уваходу
+acct_link_hint	Прывяжыце некалькі спосабаў да аднаго ўліковага запісу, каб аднавіць доступ, калі адзін з іх адмовіць.
+acct_link_google	Прывязаць Google
+acct_link_microsoft	Прывязаць Microsoft
+acct_link_github	Прывязаць GitHub
+acct_link_phone	Прывязаць тэлефон
+acct_send_sms_link	Адправіць SMS для прывязкі
+acct_confirm_link_phone	Пацвердзіць і прывязаць тэлефон
+shop_page_title	Крама — Kirano
+shop_lede	Гадавыя воблачныя тарыфы — падатак дадаецца пры афармленні. Поўная праграма Kirano на вашых уласных прыладах застаецца бясплатнай назаўсёды і без рэкламы.
+shop_cart	Кошык
+shop_cart_empty_hint	Кошык пусты. Дадайце Steady, Swift або Priority.
+shop_checkout	Аформіць
+shop_clear	Ачысціць
+shop_checkout_hint	Афармленне спачатку выконвае ўваход ва ўліковы запіс, потым запускае аплату.
+acct_billing_hint	Гадавыя тарыфы — падатак дадае плацежны шлюз пры аплаце. Лакальнае выкарыстанне застаецца бясплатным назаўсёды. Індывідуальны тарыф — па запыце (можа быць ніжэй за Steady або вышэй за Priority).
+shop_cloud_plans	Воблачныя тарыфы
+acct_federated	Федэратыўны ўваход
+acct_err_invalid_email	Увядзіце правільны адрас электроннай пошты.
+acct_err_weak_password	Выкарыстоўвайце пароль не карацейшы за 6 сімвалаў.
+acct_err_wrong_password	Няправільны пароль.
+acct_err_invalid_credential	Няправільная пошта або пароль.
+acct_err_popup_closed	Акно ўваходу было зачынена.
+acct_err_popup_cancelled	Уваход адменены.
+acct_err_unauthorized_domain	Гэты дамен не аўтарызаваны для Firebase Auth.
+acct_err_method_disabled	Гэты спосаб уваходу пакуль не ўключаны.
+acct_err_too_many	Занадта шмат спроб. Паўтарыце пазней.
+acct_err_phone_format	Пазначце поўны нумар тэлефона з кодам краіны (напрыклад, +91…).
+acct_err_sms_code	Гэты SMS-код няправільны або тэрмін яго дзеяння скончыўся.
+acct_err_no_account	Уліковага запісу з гэтай поштай няма. Працягніце, каб стварыць яго, або выкарыстайце іншы спосаб.
+acct_err_recent_login	Дзеля бяспекі ўвайдзіце зноў, потым паўтарыце гэтую змену.
+acct_err_credential_in_use	Гэты спосаб уваходу ўжо выкарыстоўваецца іншым уліковым запісам.
+acct_err_email_in_use	Гэтая пошта ўжо выкарыстоўваецца іншым уліковым запісам.
+acct_err_already_linked	Гэты спосаб ужо прывязаны да гэтага ўліковага запісу.
+acct_err_exists_other_method	Уліковы запіс з гэтай поштай ужо існуе, але з іншым спосабам уваходу. Спачатку ўвайдзіце тым спосабам, потым прывяжыце гэты на старонцы ўліковага запісу.
+acct_err_generic	Нешта пайшло не так.
+acct_method_password	Пошта і пароль
+acct_pw_hint_change	Змяніце пароль. Змену вы пацвердзіце бягучым паролем.
+acct_pw_hint_add	Дадайце пароль, каб уваходзіць і праз пошту (карысна, калі правайдар недаступны).
+acct_pw_change	Змяніць пароль
+acct_pw_add	Дадаць пароль
+acct_billing_off	Аплата ў воблачным API пакуль не ўключана.
+price_quote	Прапанова
+price_per_year	₹{amount}/год без падаткаў
+acct_pay_received	Аплата атрымана — абнаўляем ваш тарыф…
+acct_pay_declined	Аплата адхілена або не прайшла
+acct_pay_failed_detail	{detail}. Ваш тарыф не зменены.
+acct_checkout_closed	Афармленне зачынена — аплата не завершана. Ваш тарыф не змяніўся.
+acct_checkout_failed	Не ўдалося аформіць
+acct_pay_with	Аплаціць праз {provider}
+acct_plan_until	{plan} · да {date}
+acct_unavailable	Недаступна
+acct_continue_hint	Працягніце з поштай, праз правайдара або па тэлефоне.
+acct_signed_in_fallback	(уваход выкананы)
+acct_email_verified	Пошта пацверджана
+acct_email_unverified	Пошта яшчэ не пацверджана — праверце ўваходныя
+acct_signed_in_phone	Уваход па тэлефоне
+acct_none_listed	Пакуль нічога няма
+acct_signed_in_status	Вы ўвайшлі.
+acct_created	Уліковы запіс створаны. Калі зможаце, праверце пошту, каб пацвердзіць яго.
+acct_reset_sent	Калі для гэтай пошты ёсць уліковы запіс, спасылка для скіду ўжо ў дарозе. Праверце ўваходныя.
+acct_another_method	іншы спосаб
+acct_exists_via	Уліковы запіс для {email} ужо існуе праз {method}. Спачатку ўвайдзіце гэтым спосабам, потым прывяжыце гэтага правайдара на старонцы ўліковага запісу.
+acct_enter_current_pw	Увядзіце бягучы пароль.
+acct_relogin_retry	Выйдзіце і ўвайдзіце зноў, потым паўтарыце.
+acct_pw_mismatch	Новы пароль і пацвярджэнне не супадаюць.
+acct_pw_updated	Пароль абноўлены.
+acct_enter_email_pw	Увядзіце пошту для ўваходу па паролі.
+acct_pw_added	Пароль дададзены. Цяпер можна ўваходзіць і праз пошту.
+acct_method_linked	Спосаб уваходу прывязаны.
+acct_phone_linked	Тэлефон прывязаны да гэтага ўліковага запісу.
+acct_verify_sent	Ліст для пацвярджэння адпраўлены — праверце ўваходныя.
+shop_pricing_soon	Цэны хутка
+shop_request_quote	Запытаць прапанову
+shop_add_to_cart	Дадаць у кошык
+shop_notify_later	Паведаміць мне пазней
+shop_included	Уключана
+shop_in_cart	{plan} ужо ў вашым кошыку.
+shop_remove	Выдаліць
+shop_cart_is_empty	Кошык пусты.
+shop_prices_unpublished	Цэны для самастойнай пакупкі гэтага прадукту яшчэ не апублікаваны. Запытайце індывідуальную прапанову або зазірніце пазней.
+shop_cart_cleared	Кошык ачышчаны.
+plan_free_title	Бясплатна назаўсёды
+plan_free_blurb	Поўны лакальны прадукт на вашых прыладах. Без платы за воблака.
+plan_steady_blurb	Жывое воблака · 10 ГБ · ніжэйшая прапускная здольнасць
+plan_swift_blurb	Жывое воблака · 25 ГБ · сярэдняя прапускная здольнасць
+plan_priority_blurb	Жывое воблака · 50 ГБ · найвышэйшая стандартная прапускная здольнасць
+plan_custom_title	Індывідуальны
+plan_custom_blurb	Узгоднены аб’ём і прапускная здольнасць. Прапанова можа быць ніжэй за Steady або вышэй за Priority.
+boot_reload	Перазагрузіць
+lang_search_placeholder	Пошук сярод {n} моў…
+lang_search_label	Пошук мовы
+lang_no_match	Няма супадзенняў

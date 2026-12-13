@@ -1,0 +1,235 @@
+# Filipino — Filipino (fil). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Halimbawa
+download_free	I-download nang libre
+whatsapp_for_a_demo	Mag-WhatsApp para sa demo
+free_on_android_windows_and	Libre sa Android, Windows at Linux.
+the_grocery_counter	ang kaunter ng groseri
+busy_counter	Abalang kaunter
+kirano_the_grocery_counter	KIRANO · ANG KAUNTER NG GROSERI
+busy_counter_no_internet_still	Abalang kaunter. Walang internet. Patuloy na naniningil.
+sell_khata_stock_and_the	Benta, listahan, stock at talaan ng araw — sa sarili mong mga device. Mga Libro · Magbenta · Bumili · Mga item. Walang bulwagan, walang kusina, walang mesa.
+tap_the_bill_to_walk	Pindutin ang resibo para sundan ang isang benta sa kaunter
+cash_memo	Resibo sa cash
+ready	Handa na
+total	Kabuuan
+tap_to_add_the_first	Pindutin para idagdag ang unang item
+example_grocery_lines_not_a	Halimbawang linya ng groseri, hindi totoong kaha. Pareho ang daan ng Kirano: magbenta → ayusin → talaan ng araw.
+n_2_counter_sell	2 · BENTA SA KAUNTER
+item_quantity_pay_three_taps	Item, dami, bayad — tatlong pindot.
+upi_qr_ready	Handa ang UPI QR
+example_bill	Halimbawang resibo
+search_by_name_or_short	Maghanap ayon sa pangalan o maikling code
+type_atta_at5_or_an	I-type ang atta, AT5 o ibang pangalan — mapupunta sa resibo ang linya.
+kg_g_pc_l_ml	kilo, gramo, piraso, litro, ml
+quantity_in_the_unit_the	Dami ayon sa unit na gamit ng pakete; sumusunod ang presyo.
+cash_upi_or_split	Cash, UPI o hati
+settle_on_the_counter_the	Ayusin sa kaunter; itinatala ng talaan ng araw ang paraan ng bayad.
+n_3_khata	3 · LISTAHAN
+credit_without_a_crm_put	Utang nang walang CRM — ilista ito sa kanilang listahan.
+ramesh_customer	Ramesh · Kostumer
+due_from_earlier	Dating utang
+today_s_sale_due	+ benta ngayon (utang)
+balance	Balanse
+settle_later_in_parties_part	Ayusin mamaya sa Mga account — bahagyang cash, bahagyang UPI, burahin ang linya.
+due_on_the_bill	Utang sa resibo
+what_s_left_goes_on	Napupunta sa listahan ng kostumer ang natira — walang hiwalay na app ng ledger.
+one_party_two_roles	Isang account, dalawang papel
+customer_ar_and_supplier_ap	Iisang libro ng account ang gamit ng singilin sa kostumer at bayarin sa tagatustos.
+who_when_how_much	Sino, kailan, magkano
+every_credit_and_settlement_stays	Nananatili sa talaan ng araw ang bawat utang at bayad.
+n_4_buy_stock	4 · BUMILI AT STOCK
+buy_from_the_wholesaler_stock	Bumili mula sa pakyawan — sabay na naa-update ang stock at kung kanino ka may utang.
+purchase_sharma_wholesale	Pagbili · Sharma Pakyawan
+stock_50_kg_ap_7	Stock +50 kg · Bayarin ₹ 7,200
+stock_12_l_ap_1	Stock +12 L · Bayarin ₹ 1,560
+resale_stock_not_kitchen_raw	Stock na muling ibebenta — hindi hilaw na sangkap ng kusina. Opsyonal ang lote at petsa ng pagkapaso sa pagbili.
+buy_creates_stock	Lumilikha ng stock ang pagbili
+receive_the_goods_the_catalogue	Tanggapin ang paninda; tumataas ang dami sa katalogo.
+who_we_owe	Kanino tayo may utang
+supplier_balance_sits_on_the	Nasa parehong account ng listahan ng kostumer ang balanse ng tagatustos.
+low_stock_at_a_glance	Paubos na stock sa isang tingin
+inventory_shows_what_is_running	Ipinapakita ng imbentaryo kung ano ang nauubos bago ang susunod na dagsa.
+n_5_day_book	5 · TALAAN NG ARAW
+cash_vs_upi_counted_and	Cash laban sa UPI, binilang — at tinukoy ang diperensya.
+today_s_drawer	Kaha ngayong araw
+opening_float	Panimulang pera
+cash_sales	+ benta sa cash
+upi_sales	+ benta sa UPI
+cash_paid_out	− nailabas na cash
+expected_cash	Inaasahang cash
+counted	Nabilang
+short	Kulang
+tenders_stay_separate	Hiwalay ang mga paraan ng bayad
+cash_and_upi_never_mix	Hindi kailanman naghahalo ang cash at UPI sa isang misteryosong kabuuan.
+shift_close	Pagsasara ng shift
+close_the_shift_print_the	Isara ang shift, i-imprenta ang slip, simulan nang malinis ang susunod.
+gst_facing_bills	Mga singil na pang-GST
+tax_invoice_or_cash_memo	Tax invoice o resibo sa cash — kapwa nasa ulat ng araw.
+books_sell_buy_items_four	Mga Libro · Magbenta · Bumili · Mga item — apat na screen, at walang bulwagan ng restawran.
+n_6_internet_down	6 · WALANG INTERNET?
+the_internet_drops_the_counter	Nawala ang internet. Tuloy ang benta ng kaunter.
+router_no_internet	Router: walang internet
+main_counter_selling_and_settling	Pangunahing kaunter: nagbebenta at nag-aayos ng bayad
+second_till_joined_on_your	Ikalawang kaha: nakakonekta sa sarili mong Wi-Fi
+books_live_on_the_shop	Nasa mga device ng tindahan ang mga libro
+when_the_internet_drops_mid	Kapag nawala ang internet sa gitna ng dagsa, walang naghihintay sa kaunter.
+one_server_lan_clients	Isang server, mga kliyente sa LAN
+extra_tills_share_the_same	Iisang libro ang gamit ng mga dagdag na kaha sa network ng tindahan.
+n_7_free_forever_locally	7 · LIBRE HABAMBUHAY SA LOKAL
+free_forever_on_your_devices	Libre habambuhay sa mga device mo.
+no_per_bill_charge	Walang singil bawat resibo
+no_fee_per_sale_item	Walang bayad bawat benta, item, kaha o PIN ng tauhan sa lokal na install.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Parehong Kirano sa telepono sa likod ng kaunter at sa kaha sa desktop.
+optional_kumkaj_cloud	Opsyonal na Kumkaj Cloud
+yearly_steady_6k_swift_12k	Taunang Steady ₹6k · Swift ₹14k · Priority ₹28k, hindi kasama ang buwis (o kuwotasyong Pasadya). Bumili sa /shop.
+n_8_start	8 · SIMULA
+put_kirano_on_the_counter	Ilagay ang Kirano sa kaunter.
+download_free_or_whatsapp_for	I-download nang libre, o mag-WhatsApp para sa pagpapakita ayon sa uri ng tindahan at lungsod mo.
+privacy	Pagkapribado
+terms	Mga tuntunin
+cancellation	Pagkansela
+cloud_shop	Tindahan sa cloud
+account	Akawnt
+chapter_counter_sell	Benta sa kaunter
+chapter_khata	Listahan
+chapter_buy_stock	Bumili at stock
+chapter_day_book	Talaan ng araw
+chapter_extra_till	Dagdag na kaha
+chapter_offline	Walang linya
+chapter_start	Simula
+bill_selling	Nagbebenta
+bill_settle	Ayusin
+bill_paid	Bayad na
+bill_next_item	Pindutin para idagdag ang susunod na item
+bill_settle_hint	Pindutin para magbayad — cash o UPI
+bill_cash_return	Cash ₹ 600 · sukli ₹ 15
+bill_paid_line	Bayad na · na-update ang talaan ng araw
+lan_eyebrow	6 · DAGDAG NA KAHA
+lan_title	Isa pang kaha sa Wi-Fi ng tindahan.
+cta_installers_note	Ilalagay dito ang mga installer kapag pumasa na ang bawat isa sa pag-install sa malinis na makina. Hanggang doon, humingi ng demo sa WhatsApp.
+cta_whatsapp_soon	Malapit nang magbukas ang linya ng demo sa WhatsApp. Ganito ang magiging mensahe mo: “{message}”.
+acct_page_title	Akawnt — Kirano
+acct_lede	Isang account para sa site at mga app — parehong form bago ka man o bumabalik.
+acct_email	E-mail
+acct_name_optional	Pangalan (opsyonal)
+acct_password	Kontrasenyas
+acct_continue	Magpatuloy
+acct_forgot	Nakalimutan ang kontrasenyas?
+acct_reset_hint	Magpapadala kami ng link para sa pag-reset sa e-mail. Gamitin ang parehong address na ginamit mo sa pag-sign up.
+acct_send_reset	Ipadala ang link sa pag-reset
+acct_cancel	Kanselahin
+acct_or_continue	o magpatuloy gamit ang
+acct_phone	Telepono
+acct_mobile	Numero ng mobile
+acct_send_sms	Ipadala ang SMS code
+acct_sms_code	Code sa SMS
+acct_sms_expired	Nag-expire na ang SMS session — humingi ng bagong code.
+acct_auth_timeout	Hindi makakonekta sa mga serbisyo ng pag-sign in. Tingnan ang koneksyon mo sa internet at i-refresh ang pahina.
+acct_confirm_code	Kumpirmahin ang code
+acct_signed_in	Naka-sign in
+acct_signed_in_as	Naka-sign in bilang
+acct_status	Katayuan
+acct_sign_in_methods	Mga paraan ng pag-sign in
+acct_cloud_username	Username sa cloud
+acct_plan	Plano
+acct_resend_verify	Ipadala muli ang e-mail ng beripikasyon
+acct_sign_out	Mag-sign out
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Kasalukuyang kontrasenyas
+acct_email_for_password	E-mail para sa pag-sign in gamit ang kontrasenyas
+acct_new_password	Bagong kontrasenyas
+acct_confirm_new_password	Kumpirmahin ang bagong kontrasenyas
+acct_add_way	Magdagdag ng ibang paraan ng pag-sign in
+acct_link_hint	Iugnay ang mga paraan sa iisang account para mabawi mo ang access kung pumalya ang isa.
+acct_link_google	Iugnay ang Google
+acct_link_microsoft	Iugnay ang Microsoft
+acct_link_github	Iugnay ang GitHub
+acct_link_phone	Iugnay ang telepono
+acct_send_sms_link	Magpadala ng SMS para iugnay
+acct_confirm_link_phone	Kumpirmahin at iugnay ang telepono
+shop_page_title	Tindahan — Kirano
+shop_lede	Mga taunang plano sa cloud — idinadagdag ang buwis sa pagbabayad. Libre habambuhay ang buong Kirano app sa sarili mong mga device, walang ads.
+shop_cart	Kariton
+shop_cart_empty_hint	Walang laman ang kariton mo. Magdagdag ng Steady, Swift o Priority.
+shop_checkout	Magbayad
+shop_clear	Burahin
+shop_checkout_hint	Ipapasok ka muna ng pagbabayad sa Akawnt, saka sisimulan ang bayad.
+acct_billing_hint	Mga taunang plano — idinadagdag ng gateway ang buwis sa pagbabayad. Libre habambuhay ang lokal na paggamit. Ang Pasadya ay isang kuwotasyon (maaaring mas mababa sa Steady o mas mataas sa Priority).
+shop_cloud_plans	Mga plano sa cloud
+acct_federated	Pinagsanib na pag-sign in
+acct_err_invalid_email	Maglagay ng wastong e-mail address.
+acct_err_weak_password	Gumamit ng kontrasenyas na may hindi bababa sa 6 na karakter.
+acct_err_wrong_password	Mali ang kontrasenyas.
+acct_err_invalid_credential	Mali ang e-mail o kontrasenyas.
+acct_err_popup_closed	Nasara ang window ng pag-sign in.
+acct_err_popup_cancelled	Kinansela ang pag-sign in.
+acct_err_unauthorized_domain	Hindi awtorisado ang domain na ito para sa Firebase Auth.
+acct_err_method_disabled	Hindi pa naka-enable ang paraang iyon ng pag-sign in.
+acct_err_too_many	Masyadong maraming pagsubok. Subukang muli mamaya.
+acct_err_phone_format	Gumamit ng buong numero ng telepono na may code ng bansa (hal. +91…).
+acct_err_sms_code	Mali o expired na ang SMS code na iyon.
+acct_err_no_account	Walang account sa e-mail na iyon. Magpatuloy para gumawa ng isa, o gumamit ng ibang paraan.
+acct_err_recent_login	Para sa seguridad, mag-sign in muli, saka ulitin ang pagbabagong ito.
+acct_err_credential_in_use	Ginagamit na ng ibang account ang paraang iyon ng pag-sign in.
+acct_err_email_in_use	Ginagamit na ng ibang account ang e-mail na iyon.
+acct_err_already_linked	Nakaugnay na sa account na ito ang paraang iyon.
+acct_err_exists_other_method	May account nang gumagamit ng e-mail na ito sa ibang paraan ng pag-sign in. Mag-sign in muna gamit ang paraang iyon, saka iugnay ito mula sa pahina ng iyong account.
+acct_err_generic	May nangyaring mali.
+acct_method_password	E-mail at kontrasenyas
+acct_pw_hint_change	Palitan ang kontrasenyas mo. Kukumpirmahin mo ito gamit ang kasalukuyan.
+acct_pw_hint_add	Magdagdag ng kontrasenyas para makapag-sign in ka rin gamit ang e-mail (kapaki-pakinabang kung hindi magamit ang isang provider).
+acct_pw_change	Palitan ang kontrasenyas
+acct_pw_add	Magdagdag ng kontrasenyas
+acct_billing_off	Hindi pa naka-enable ang paniningil sa cloud API.
+price_quote	Kuwotasyon
+price_per_year	₹{amount}/taon, hindi kasama ang buwis
+acct_pay_received	Natanggap ang bayad — nire-refresh ang plano mo…
+acct_pay_declined	Tinanggihan o pumalya ang bayad
+acct_pay_failed_detail	{detail}. Hindi nabago ang plano mo.
+acct_checkout_closed	Isinara ang pagbabayad — walang natapos na bayad. Hindi nagbago ang plano mo.
+acct_checkout_failed	Pumalya ang pagbabayad
+acct_pay_with	Magbayad gamit ang {provider}
+acct_plan_until	{plan} · hanggang {date}
+acct_unavailable	Hindi available
+acct_continue_hint	Magpatuloy gamit ang e-mail, isang provider, o telepono.
+acct_signed_in_fallback	(naka-sign in)
+acct_email_verified	Na-verify ang e-mail
+acct_email_unverified	Hindi pa na-verify ang e-mail — tingnan ang inbox mo
+acct_signed_in_phone	Naka-sign in gamit ang telepono
+acct_none_listed	Wala pang nakalista
+acct_signed_in_status	Naka-sign in ka na.
+acct_created	Nagawa ang account. Tingnan ang e-mail mo para mag-verify kapag kaya mo na.
+acct_reset_sent	Kung may account para sa e-mail na iyon, papunta na ang link sa pag-reset. Tingnan ang inbox mo.
+acct_another_method	ibang paraan
+acct_exists_via	May account na para sa {email} sa pamamagitan ng {method}. Mag-sign in muna sa paraang iyon, saka iugnay ang provider na ito mula sa pahina ng iyong account.
+acct_enter_current_pw	Ilagay ang kasalukuyang kontrasenyas mo.
+acct_relogin_retry	Mag-sign out at mag-sign in muli, saka subukang muli.
+acct_pw_mismatch	Hindi magkatugma ang bagong kontrasenyas at ang kumpirmasyon.
+acct_pw_updated	Na-update ang kontrasenyas.
+acct_enter_email_pw	Maglagay ng e-mail na gagamitin sa pag-sign in gamit ang kontrasenyas.
+acct_pw_added	Naidagdag ang kontrasenyas. Makakapag-sign in ka na rin gamit ang e-mail.
+acct_method_linked	Naiugnay ang paraan ng pag-sign in.
+acct_phone_linked	Naiugnay ang telepono sa account na ito.
+acct_verify_sent	Naipadala ang e-mail ng beripikasyon — tingnan ang inbox mo.
+shop_pricing_soon	Paparating ang presyo
+shop_request_quote	Humingi ng kuwotasyon
+shop_add_to_cart	Idagdag sa kariton
+shop_notify_later	Abisuhan ako mamaya
+shop_included	Kasama
+shop_in_cart	Nasa kariton mo ang {plan}.
+shop_remove	Alisin
+shop_cart_is_empty	Walang laman ang kariton.
+shop_prices_unpublished	Hindi pa nailalathala ang presyong pang-self-serve para sa produktong ito. Humingi ng kuwotasyong Pasadya o bumalik mamaya.
+shop_cart_cleared	Nabura ang laman ng kariton.
+plan_free_title	Libre habambuhay
+plan_free_blurb	Buong lokal na produkto sa mga device mo. Walang bayad sa cloud.
+plan_steady_blurb	Live na cloud · 10 GB · mas mababang bandwidth
+plan_swift_blurb	Live na cloud · 25 GB · katamtamang bandwidth
+plan_priority_blurb	Live na cloud · 50 GB · pinakamataas na karaniwang bandwidth
+plan_custom_title	Pasadya
+plan_custom_blurb	Napagkasunduang quota at bandwidth. Maaaring mas mababa sa Steady o mas mataas sa Priority ang kuwotasyon.
+boot_reload	I-reload
+lang_search_placeholder	Maghanap sa {n} wika…
+lang_search_label	Maghanap ng wika
+lang_no_match	Walang tumutugma

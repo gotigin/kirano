@@ -1,0 +1,235 @@
+# Icelandic — Íslenska (is). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Dæmi
+download_free	Sækja ókeypis
+whatsapp_for_a_demo	Kynning á WhatsApp
+free_on_android_windows_and	Ókeypis fyrir Android, Windows og Linux.
+the_grocery_counter	kassinn í matvöruversluninni
+busy_counter	Biðröð við kassann
+kirano_the_grocery_counter	KIRANO · KASSINN Í MATVÖRUVERSLUNINNI
+busy_counter_no_internet_still	Biðröð við kassann. Ekkert net. Salan heldur áfram.
+sell_khata_stock_and_the	Sala, skuldabók, lager og dagbók — á þínum eigin tækjum. Bókhald · Sala · Innkaup · Vörur. Enginn salur, ekkert eldhús, engin borð.
+tap_the_bill_to_walk	Ýttu á kvittunina til að fara í gegnum sölu við kassann
+cash_memo	Sölukvittun
+ready	Tilbúið
+total	Samtals
+tap_to_add_the_first	Ýttu til að bæta við fyrstu vörunni
+example_grocery_lines_not_a	Dæmi um línur úr matvöruverslun, ekki raunverulegur kassi. Kirano fer sömu leið: sala → uppgjör → dagbók.
+n_2_counter_sell	2 · SALA VIÐ KASSANN
+item_quantity_pay_three_taps	Vara, magn, greiðsla — þrjár snertingar.
+upi_qr_ready	UPI-QR tilbúinn
+example_bill	Dæmi um kvittun
+search_by_name_or_short	Leit eftir heiti eða stuttum kóða
+type_atta_at5_or_an	Sláðu inn atta, AT5 eða samheiti — línan lendir á kvittuninni.
+kg_g_pc_l_ml	kg, g, stk., l, ml
+quantity_in_the_unit_the	Magn í einingunni sem pakkningin notar; verðið fylgir.
+cash_upi_or_split	Reiðufé, UPI eða skipt
+settle_on_the_counter_the	Gerðu upp við kassann; dagbókin skráir greiðslumátann.
+n_3_khata	3 · SKULDABÓK
+credit_without_a_crm_put	Lánsviðskipti án CRM — skrifaðu það í skuldabók viðskiptavinarins.
+ramesh_customer	Ramesh · Viðskiptavinur
+due_from_earlier	Fyrri skuld
+today_s_sale_due	+ sala dagsins (skuld)
+balance	Staða
+settle_later_in_parties_part	Gerðu upp síðar undir Aðilar — hluti í reiðufé, hluti með UPI, og línan er núlluð.
+due_on_the_bill	Skuld á kvittun
+what_s_left_goes_on	Það sem eftir stendur fer í skuldabók viðskiptavinarins — ekkert sérstakt bókhaldsapp.
+one_party_two_roles	Einn aðili, tvö hlutverk
+customer_ar_and_supplier_ap	Viðskiptakröfur og viðskiptaskuldir eru í sömu aðilabók.
+who_when_how_much	Hver, hvenær, hve mikið
+every_credit_and_settlement_stays	Hver lánsfærsla og hvert uppgjör verður eftir í dagbókinni.
+n_4_buy_stock	4 · INNKAUP OG LAGER
+buy_from_the_wholesaler_stock	Keyptu af heildsalanum — lagerinn og það sem þú skuldar uppfærist saman.
+purchase_sharma_wholesale	Innkaup · Sharma Wholesale
+stock_50_kg_ap_7	Lager +50 kg · Skuld ₹ 7.200
+stock_12_l_ap_1	Lager +12 L · Skuld ₹ 1.560
+resale_stock_not_kitchen_raw	Endursöluvörur — ekki hráefni fyrir eldhús. Lota og fyrningardagur valfrjáls við innkaup.
+buy_creates_stock	Innkaup búa til lager
+receive_the_goods_the_catalogue	Taktu á móti vörunum; magnið í vörulistanum hækkar.
+who_we_owe	Hverjum við skuldum
+supplier_balance_sits_on_the	Staða birgis er á sama stað undir Aðilar og skuldabók viðskiptavina.
+low_stock_at_a_glance	Lítill lager í einni sjónhendingu
+inventory_shows_what_is_running	Birgðaskráin sýnir hvað er að klárast fyrir næstu ös.
+n_5_day_book	5 · DAGBÓK
+cash_vs_upi_counted_and	Reiðufé og UPI talið sér — og mismunurinn nefndur.
+today_s_drawer	Kassinn í dag
+opening_float	Upphafleg skiptimynt
+cash_sales	+ sala í reiðufé
+upi_sales	+ sala með UPI
+cash_paid_out	− útgreitt reiðufé
+expected_cash	Væntanlegt reiðufé
+counted	Talið
+short	Vantar
+tenders_stay_separate	Greiðslumátar haldast aðskildir
+cash_and_upi_never_mix	Reiðufé og UPI blandast aldrei saman í eina dularfulla heildartölu.
+shift_close	Vaktalok
+close_the_shift_print_the	Lokaðu vaktinni, prentaðu skýrsluna og byrjaðu þá næstu hreint.
+gst_facing_bills	Kvittanir með GST
+tax_invoice_or_cash_memo	Skattreikningur eða sölukvittun — dagskýrslan inniheldur hvort tveggja.
+books_sell_buy_items_four	Bókhald · Sala · Innkaup · Vörur — fjórir skjáir og enginn veitingasalur.
+n_6_internet_down	6 · NETIÐ DOTTIÐ ÚT?
+the_internet_drops_the_counter	Netið dettur út. Kassinn heldur áfram að selja.
+router_no_internet	Beinir: ekkert net
+main_counter_selling_and_settling	Aðalkassi: selur og gerir upp
+second_till_joined_on_your	Annar kassi: tengdur á þínu eigin Wi-Fi
+books_live_on_the_shop	Bókhaldið er á tækjum verslunarinnar
+when_the_internet_drops_mid	Þegar netið dettur út í miðri ös bíður ekkert við kassann eftir því.
+one_server_lan_clients	Einn þjónn, LAN-biðlarar
+extra_tills_share_the_same	Aukakassar deila sama bókhaldi yfir net verslunarinnar.
+n_7_free_forever_locally	7 · ÓKEYPIS AÐ EILÍFU Á STAÐNUM
+free_forever_on_your_devices	Ókeypis að eilífu á tækjunum þínum.
+no_per_bill_charge	Ekkert gjald á kvittun
+no_fee_per_sale_item	Ekkert gjald á sölu, vöru, kassa eða PIN starfsmanns í staðbundinni uppsetningu.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Sama Kirano í símanum bak við afgreiðsluborðið og í borðtölvukassanum.
+optional_kumkaj_cloud	Valfrjálst Kumkaj Cloud
+yearly_steady_6k_swift_12k	Árlega Steady ₹6k · Swift ₹14k · Priority ₹28k án skatta (eða sérsniðið tilboð). Verslaðu á /shop.
+n_8_start	8 · BYRJAÐU
+put_kirano_on_the_counter	Settu Kirano á kassann.
+download_free_or_whatsapp_for	Sæktu ókeypis, eða sendu okkur skilaboð á WhatsApp til að fá kynningu sem hentar tegund verslunar og borg.
+privacy	Persónuvernd
+terms	Skilmálar
+cancellation	Afpöntun
+cloud_shop	Skýjaverslun
+account	Aðgangur
+chapter_counter_sell	Sala við kassann
+chapter_khata	Skuldabók
+chapter_buy_stock	Innkaup og lager
+chapter_day_book	Dagbók
+chapter_extra_till	Aukakassi
+chapter_offline	Án tengingar
+chapter_start	Byrjun
+bill_selling	Sala í gangi
+bill_settle	Uppgjör
+bill_paid	Greitt
+bill_next_item	Ýttu til að bæta við næstu vöru
+bill_settle_hint	Ýttu til að gera upp — reiðufé eða UPI
+bill_cash_return	Reiðufé ₹ 600 · til baka ₹ 15
+bill_paid_line	Greitt · dagbók uppfærð
+lan_eyebrow	6 · AUKAKASSI
+lan_title	Annar kassi á Wi-Fi verslunarinnar.
+cta_installers_note	Uppsetningarforrit birtast hér þegar hvert þeirra stenst uppsetningu á hreinni vél. Þangað til skaltu biðja um kynningu á WhatsApp.
+cta_whatsapp_soon	Kynningarlínan á WhatsApp opnar fljótlega. Skilaboðin þín verða: „{message}“.
+acct_page_title	Aðgangur — Kirano
+acct_lede	Einn aðgangur fyrir vefinn og öppin — sama eyðublað hvort sem þú ert nýr notandi eða kemur aftur.
+acct_email	Netfang
+acct_name_optional	Nafn (valfrjálst)
+acct_password	Lykilorð
+acct_continue	Halda áfram
+acct_forgot	Gleymt lykilorð?
+acct_reset_hint	Við sendum þér endurstillingartengil í tölvupósti. Notaðu sama netfang og þú skráðir þig með.
+acct_send_reset	Senda endurstillingartengil
+acct_cancel	Hætta við
+acct_or_continue	eða halda áfram með
+acct_phone	Sími
+acct_mobile	Farsímanúmer
+acct_send_sms	Senda SMS-kóða
+acct_sms_code	SMS-kóði
+acct_sms_expired	SMS-lotan rann út — biddu um nýjan kóða.
+acct_auth_timeout	Ekki náðist samband við innskráningarþjónustuna. Athugaðu nettenginguna og endurhladdu síðuna.
+acct_confirm_code	Staðfesta kóða
+acct_signed_in	Innskráð
+acct_signed_in_as	Innskráð sem
+acct_status	Staða
+acct_sign_in_methods	Innskráningarleiðir
+acct_cloud_username	Notandanafn í skýinu
+acct_plan	Áskrift
+acct_resend_verify	Senda staðfestingarpóst aftur
+acct_sign_out	Skrá út
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Núverandi lykilorð
+acct_email_for_password	Netfang fyrir innskráningu með lykilorði
+acct_new_password	Nýtt lykilorð
+acct_confirm_new_password	Staðfestu nýja lykilorðið
+acct_add_way	Bæta við annarri innskráningarleið
+acct_link_hint	Tengdu fleiri leiðir við sama aðgang svo þú getir endurheimt aðganginn ef ein bregst.
+acct_link_google	Tengja Google
+acct_link_microsoft	Tengja Microsoft
+acct_link_github	Tengja GitHub
+acct_link_phone	Tengja síma
+acct_send_sms_link	Senda SMS til að tengja
+acct_confirm_link_phone	Staðfesta og tengja síma
+shop_page_title	Verslun — Kirano
+shop_lede	Árlegar skýjaáskriftir — skattur bætist við við greiðslu. Allt Kirano-appið á þínum eigin tækjum er ókeypis að eilífu, án auglýsinga.
+shop_cart	Karfa
+shop_cart_empty_hint	Karfan þín er tóm. Bættu við Steady, Swift eða Priority.
+shop_checkout	Ganga frá kaupum
+shop_clear	Hreinsa
+shop_checkout_hint	Við frágang kaupa skráirðu þig fyrst inn á aðgangssíðunni þinni og svo hefst greiðslan.
+acct_billing_hint	Árlegar áskriftir — greiðslugáttin bætir skattinum við við greiðslu. Staðbundin notkun er ókeypis að eilífu. Sérsniðin áskrift er eftir tilboði (getur verið undir Steady eða yfir Priority).
+shop_cloud_plans	Skýjaáskriftir
+acct_federated	Sambandsinnskráning
+acct_err_invalid_email	Sláðu inn gilt netfang.
+acct_err_weak_password	Notaðu lykilorð með minnst 6 stöfum.
+acct_err_wrong_password	Rangt lykilorð.
+acct_err_invalid_credential	Netfang eða lykilorð er rangt.
+acct_err_popup_closed	Innskráningarglugganum var lokað.
+acct_err_popup_cancelled	Hætt var við innskráningu.
+acct_err_unauthorized_domain	Þetta lén hefur ekki heimild fyrir Firebase Auth.
+acct_err_method_disabled	Þessi innskráningarleið er ekki virk enn.
+acct_err_too_many	Of margar tilraunir. Reyndu aftur síðar.
+acct_err_phone_format	Notaðu fullt símanúmer með landsnúmeri (t.d. +91…).
+acct_err_sms_code	Þessi SMS-kóði er rangur eða útrunninn.
+acct_err_no_account	Enginn aðgangur er með þessu netfangi. Haltu áfram til að stofna hann, eða notaðu aðra leið.
+acct_err_recent_login	Af öryggisástæðum skaltu skrá þig inn aftur og reyna svo þessa breytingu aftur.
+acct_err_credential_in_use	Þessi innskráningarleið er þegar notuð af öðrum aðgangi.
+acct_err_email_in_use	Þetta netfang er þegar notað af öðrum aðgangi.
+acct_err_already_linked	Þessi leið er þegar tengd þessum aðgangi.
+acct_err_exists_other_method	Aðgangur með þessu netfangi er þegar til, en með annarri innskráningarleið. Skráðu þig fyrst inn með þeirri leið og tengdu svo þessa á aðgangssíðunni þinni.
+acct_err_generic	Eitthvað fór úrskeiðis.
+acct_method_password	Netfang og lykilorð
+acct_pw_hint_change	Breyttu lykilorðinu þínu. Þú staðfestir með núverandi lykilorði.
+acct_pw_hint_add	Bættu við lykilorði svo þú getir líka skráð þig inn með netfangi (gagnlegt ef þjónustuaðili er ekki tiltækur).
+acct_pw_change	Breyta lykilorði
+acct_pw_add	Bæta við lykilorði
+acct_billing_off	Greiðslur eru ekki enn virkar í skýja-API-inu.
+price_quote	Tilboð
+price_per_year	₹{amount}/ár án skatta
+acct_pay_received	Greiðsla móttekin — uppfærum áskriftina þína…
+acct_pay_declined	Greiðslu var hafnað eða hún mistókst
+acct_pay_failed_detail	{detail}. Áskriftinni þinni var ekki breytt.
+acct_checkout_closed	Greiðslusíðu lokað — engin greiðsla kláruð. Áskriftin þín er óbreytt.
+acct_checkout_failed	Greiðsla mistókst
+acct_pay_with	Greiða með {provider}
+acct_plan_until	{plan} · til {date}
+acct_unavailable	Ekki tiltækt
+acct_continue_hint	Haltu áfram með netfangi, þjónustuaðila eða síma.
+acct_signed_in_fallback	(innskráð)
+acct_email_verified	Netfang staðfest
+acct_email_unverified	Netfang ekki staðfest enn — athugaðu pósthólfið
+acct_signed_in_phone	Innskráð með síma
+acct_none_listed	Ekkert skráð enn
+acct_signed_in_status	Innskráning tókst.
+acct_created	Aðgangur stofnaður. Athugaðu tölvupóstinn til að staðfesta þegar þú getur.
+acct_reset_sent	Ef aðgangur er til fyrir þetta netfang er endurstillingartengill á leiðinni. Athugaðu pósthólfið.
+acct_another_method	önnur leið
+acct_exists_via	Aðgangur fyrir {email} er þegar til með {method}. Skráðu þig fyrst inn á þann hátt og tengdu svo þennan þjónustuaðila á aðgangssíðunni þinni.
+acct_enter_current_pw	Sláðu inn núverandi lykilorð.
+acct_relogin_retry	Skráðu þig út og inn aftur og reyndu svo aftur.
+acct_pw_mismatch	Nýja lykilorðið og staðfestingin passa ekki saman.
+acct_pw_updated	Lykilorð uppfært.
+acct_enter_email_pw	Sláðu inn netfang fyrir innskráningu með lykilorði.
+acct_pw_added	Lykilorði bætt við. Nú geturðu líka skráð þig inn með netfangi.
+acct_method_linked	Innskráningarleið tengd.
+acct_phone_linked	Sími tengdur þessum aðgangi.
+acct_verify_sent	Staðfestingarpóstur sendur — athugaðu pósthólfið.
+shop_pricing_soon	Verð væntanlegt
+shop_request_quote	Biðja um tilboð
+shop_add_to_cart	Setja í körfu
+shop_notify_later	Láta mig vita síðar
+shop_included	Innifalið
+shop_in_cart	{plan} er í körfunni þinni.
+shop_remove	Fjarlægja
+shop_cart_is_empty	Karfan er tóm.
+shop_prices_unpublished	Sjálfsafgreiðsluverð hafa ekki verið birt fyrir þessa vöru enn. Biddu um sérsniðið tilboð eða kíktu aftur síðar.
+shop_cart_cleared	Karfan tæmd.
+plan_free_title	Ókeypis að eilífu
+plan_free_blurb	Öll staðbundna varan á tækjunum þínum. Ekkert skýjagjald.
+plan_steady_blurb	Virkt ský · 10 GB · minni bandbreidd
+plan_swift_blurb	Virkt ský · 25 GB · miðlungs bandbreidd
+plan_priority_blurb	Virkt ský · 50 GB · mesta staðlaða bandbreidd
+plan_custom_title	Sérsniðið
+plan_custom_blurb	Umsaminn kvóti og bandbreidd. Tilboðið getur verið undir Steady eða yfir Priority.
+boot_reload	Endurhlaða
+lang_search_placeholder	Leita í {n} tungumálum…
+lang_search_label	Leita að tungumáli
+lang_no_match	Ekkert passar

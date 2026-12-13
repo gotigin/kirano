@@ -1,0 +1,235 @@
+# Nepali — नेपाली (ne). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	उदाहरण
+download_free	निःशुल्क डाउनलोड गर्नुहोस्
+whatsapp_for_a_demo	डेमोका लागि WhatsApp गर्नुहोस्
+free_on_android_windows_and	Android, Windows र Linux मा निःशुल्क।
+the_grocery_counter	किराना पसलको काउन्टर
+busy_counter	व्यस्त काउन्टर
+kirano_the_grocery_counter	KIRANO · किराना पसलको काउन्टर
+busy_counter_no_internet_still	काउन्टरमा भीड। इन्टरनेट छैन। तैपनि बिलिङ जारी।
+sell_khata_stock_and_the	बिक्री, खाता, स्टक र दैनिक खाता — तपाईंकै उपकरणमा। खाता · बेच्नुहोस् · खरिद · सामान। न फ्लोर, न भान्सा, न टेबल।
+tap_the_bill_to_walk	काउन्टरको एउटा बिक्री हेर्न बिलमा ट्याप गर्नुहोस्
+cash_memo	क्यास मेमो
+ready	तयार
+total	जम्मा
+tap_to_add_the_first	पहिलो सामान थप्न ट्याप गर्नुहोस्
+example_grocery_lines_not_a	उदाहरण किराना लाइन, वास्तविक बिलिङ काउन्टर होइन। Kirano उही बाटो पछ्याउँछ: बिक्री → हिसाब → दैनिक खाता।
+n_2_counter_sell	2 · काउन्टर बिक्री
+item_quantity_pay_three_taps	सामान, परिमाण, भुक्तानी — तीन ट्याप।
+upi_qr_ready	UPI QR तयार
+example_bill	उदाहरण बिल
+search_by_name_or_short	नाम वा छोटो कोडले खोज्नुहोस्
+type_atta_at5_or_an	आटा, AT5 वा उपनाम लेख्नुहोस् — लाइन बिलमा आउँछ।
+kg_g_pc_l_ml	किलो, ग्राम, गोटा, लिटर, मिलि
+quantity_in_the_unit_the	प्याकेटकै एकाइमा परिमाण; मूल्य आफैं आउँछ।
+cash_upi_or_split	नगद, UPI वा भाग लगाएर
+settle_on_the_counter_the	काउन्टरमै हिसाब मिलाउनुहोस्; दैनिक खाताले भुक्तानीको तरिका लेख्छ।
+n_3_khata	3 · खाता
+credit_without_a_crm_put	CRM बिना उधारो — उहाँको खातामा लेख्नुहोस्।
+ramesh_customer	रमेश · ग्राहक
+due_from_earlier	पहिलेको बाँकी
+today_s_sale_due	+ आजको बिक्री (बाँकी)
+balance	जम्मा बाँकी
+settle_later_in_parties_part	पछि पार्टीमा हिसाब मिलाउनुहोस् — केही नगद, केही UPI, खाता सफा।
+due_on_the_bill	बिलमा बाँकी
+what_s_left_goes_on	बाँकी रहेको ग्राहकको खातामा जान्छ — छुट्टै खाता एप चाहिँदैन।
+one_party_two_roles	एउटा पार्टी, दुई भूमिका
+customer_ar_and_supplier_ap	ग्राहकबाट पाउनुपर्ने (AR) र आपूर्तिकर्तालाई दिनुपर्ने (AP) एउटै पार्टी खातामा।
+who_when_how_much	को, कहिले, कति
+every_credit_and_settlement_stays	हरेक उधारो र हिसाब दैनिक खातामा रहन्छ।
+n_4_buy_stock	4 · खरिद र स्टक
+buy_from_the_wholesaler_stock	थोक व्यापारीबाट किन्नुहोस् — स्टक र कसलाई तिर्नुपर्ने, दुवै सँगै अद्यावधिक हुन्छन्।
+purchase_sharma_wholesale	खरिद · Sharma Wholesale
+stock_50_kg_ap_7	स्टक +50 kg · AP ₹ 7,200
+stock_12_l_ap_1	स्टक +12 L · AP ₹ 1,560
+resale_stock_not_kitchen_raw	बेच्ने स्टक — भान्साको काँचो सामान होइन। खरिदमा ऐच्छिक ब्याच र म्याद।
+buy_creates_stock	खरिदले स्टक बनाउँछ
+receive_the_goods_the_catalogue	सामान बुझ्नुहोस्; क्याटलगको परिमाण बढ्छ।
+who_we_owe	हामीले कसलाई तिर्नुपर्छ
+supplier_balance_sits_on_the	आपूर्तिकर्ताको बाँकी ग्राहकको खाता भएकै पार्टीमा रहन्छ।
+low_stock_at_a_glance	एक नजरमा कम स्टक
+inventory_shows_what_is_running	इन्भेन्टरीले अर्को भीडअघि के सकिँदैछ देखाउँछ।
+n_5_day_book	5 · दैनिक खाता
+cash_vs_upi_counted_and	नगद बनाम UPI, गनिएको — र फरक स्पष्ट।
+today_s_drawer	आजको दराज
+opening_float	सुरुको नगद
+cash_sales	+ नगद बिक्री
+upi_sales	+ UPI बिक्री
+cash_paid_out	− दिएको नगद
+expected_cash	अपेक्षित नगद
+counted	गनियो
+short	कम
+tenders_stay_separate	भुक्तानीका तरिका छुट्टै रहन्छन्
+cash_and_upi_never_mix	नगद र UPI कहिल्यै एउटा रहस्यमय जोडमा मिसिँदैनन्।
+shift_close	सिफ्ट बन्द
+close_the_shift_print_the	सिफ्ट बन्द गर्नुहोस्, स्लिप छाप्नुहोस्, अर्को सफासँग सुरु गर्नुहोस्।
+gst_facing_bills	GST बिल
+tax_invoice_or_cash_memo	कर बीजक वा क्यास मेमो — दिनको रिपोर्टमा दुवै हुन्छन्।
+books_sell_buy_items_four	खाता · बेच्नुहोस् · खरिद · सामान — चार स्क्रिन, र कुनै रेस्टुरेन्ट फ्लोर छैन।
+n_6_internet_down	6 · इन्टरनेट छैन?
+the_internet_drops_the_counter	इन्टरनेट गयो। काउन्टरले बेच्न जारी राख्छ।
+router_no_internet	राउटर: इन्टरनेट छैन
+main_counter_selling_and_settling	मुख्य काउन्टर: बिक्री र हिसाब जारी
+second_till_joined_on_your	दोस्रो बिलिङ काउन्टर: तपाईंकै Wi-Fi मा जोडिएको
+books_live_on_the_shop	खाता पसलकै उपकरणमा रहन्छ
+when_the_internet_drops_mid	भीडको बीचमा इन्टरनेट गए पनि काउन्टरमा केही पनि त्यसलाई पर्खिँदैन।
+one_server_lan_clients	एउटा सर्भर, LAN क्लाइन्ट
+extra_tills_share_the_same	थप बिलिङ काउन्टरले पसलको नेटवर्कमा उही खाता साझा गर्छन्।
+n_7_free_forever_locally	7 · स्थानीय रूपमा सधैं निःशुल्क
+free_forever_on_your_devices	तपाईंको उपकरणमा सधैं निःशुल्क।
+no_per_bill_charge	प्रति बिल शुल्क छैन
+no_fee_per_sale_item	स्थानीय इन्स्टलमा बिक्री, सामान, बिलिङ काउन्टर वा कर्मचारी PIN प्रति कुनै शुल्क छैन।
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	काउन्टरपछाडिको फोन र डेस्कटप बिलिङ काउन्टरमा उही Kirano।
+optional_kumkaj_cloud	ऐच्छिक Kumkaj Cloud
+yearly_steady_6k_swift_12k	वार्षिक Steady ₹6k · Swift ₹14k · Priority ₹28k, कर बाहेक (वा कस्टम कोटेसन)। /shop मा किन्नुहोस्।
+n_8_start	8 · सुरु गर्नुहोस्
+put_kirano_on_the_counter	Kirano काउन्टरमा राख्नुहोस्।
+download_free_or_whatsapp_for	निःशुल्क डाउनलोड गर्नुहोस्, वा आफ्नो पसलको प्रकार र सहर बताएर डेमोका लागि WhatsApp गर्नुहोस्।
+privacy	गोपनीयता
+terms	सर्तहरू
+cancellation	रद्द नीति
+cloud_shop	क्लाउड पसल
+account	खाता
+chapter_counter_sell	काउन्टर बिक्री
+chapter_khata	खाता
+chapter_buy_stock	खरिद र स्टक
+chapter_day_book	दैनिक खाता
+chapter_extra_till	थप बिलिङ काउन्टर
+chapter_offline	अफलाइन
+chapter_start	सुरु गर्नुहोस्
+bill_selling	बिक्री जारी
+bill_settle	भुक्तानी
+bill_paid	तिरियो
+bill_next_item	अर्को सामान थप्न ट्याप गर्नुहोस्
+bill_settle_hint	भुक्तानीका लागि ट्याप गर्नुहोस् — नगद वा UPI
+bill_cash_return	नगद ₹ 600 · फिर्ता ₹ 15
+bill_paid_line	तिरियो · दैनिक खाता अद्यावधिक
+lan_eyebrow	6 · थप बिलिङ काउन्टर
+lan_title	पसलको Wi-Fi मा अर्को बिलिङ काउन्टर।
+cta_installers_note	हरेक इन्स्टलर सफा मेसिनमा इन्स्टल परीक्षण पास गरेपछि यहाँ आउँछ। त्यतिन्जेल WhatsApp मा डेमो माग्नुहोस्।
+cta_whatsapp_soon	WhatsApp डेमो लाइन छिट्टै खुल्छ। तपाईंको सन्देश यस्तो हुनेछ: “{message}”।
+acct_page_title	खाता — Kirano
+acct_lede	साइट र एपका लागि एउटै खाता — नयाँ हुनुहोस् वा फर्केर आउनुभएको, उही फारम।
+acct_email	इमेल
+acct_name_optional	नाम (ऐच्छिक)
+acct_password	पासवर्ड
+acct_continue	जारी राख्नुहोस्
+acct_forgot	पासवर्ड बिर्सनुभयो?
+acct_reset_hint	हामी रिसेट लिङ्क इमेल गर्छौं। साइन अप गर्दाकै ठेगाना प्रयोग गर्नुहोस्।
+acct_send_reset	रिसेट लिङ्क पठाउनुहोस्
+acct_cancel	रद्द
+acct_or_continue	वा यसबाट जारी राख्नुहोस्
+acct_phone	फोन
+acct_mobile	मोबाइल नम्बर
+acct_send_sms	SMS कोड पठाउनुहोस्
+acct_sms_code	SMS कोड
+acct_sms_expired	एसएमएस सत्र सकियो — नयाँ कोड माग्नुहोस्।
+acct_auth_timeout	साइन-इन सेवाहरूसम्म पुग्न सकिएन। आफ्नो इन्टरनेट जडान जाँच गरेर पृष्ठ ताजा पार्नुहोस्।
+acct_confirm_code	कोड पुष्टि गर्नुहोस्
+acct_signed_in	साइन इन भयो
+acct_signed_in_as	यस रूपमा साइन इन
+acct_status	स्थिति
+acct_sign_in_methods	साइन-इनका तरिका
+acct_cloud_username	क्लाउड प्रयोगकर्ता नाम
+acct_plan	प्लान
+acct_resend_verify	प्रमाणीकरण इमेल फेरि पठाउनुहोस्
+acct_sign_out	साइन आउट
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	हालको पासवर्ड
+acct_email_for_password	पासवर्ड साइन-इनका लागि इमेल
+acct_new_password	नयाँ पासवर्ड
+acct_confirm_new_password	नयाँ पासवर्ड पुष्टि गर्नुहोस्
+acct_add_way	साइन इन गर्ने अर्को तरिका थप्नुहोस्
+acct_link_hint	तरिकाहरूलाई एउटै खातामा जोड्नुहोस्, ताकि एउटा असफल भए पनि पहुँच फिर्ता पाउन सक्नुहोस्।
+acct_link_google	Google जोड्नुहोस्
+acct_link_microsoft	Microsoft जोड्नुहोस्
+acct_link_github	GitHub जोड्नुहोस्
+acct_link_phone	फोन जोड्नुहोस्
+acct_send_sms_link	जोड्नका लागि SMS पठाउनुहोस्
+acct_confirm_link_phone	पुष्टि गरी फोन जोड्नुहोस्
+shop_page_title	पसल — Kirano
+shop_lede	वार्षिक क्लाउड प्लान — कर चेकआउटमा थपिन्छ। तपाईंकै उपकरणमा पूरा Kirano एप सधैं निःशुल्क रहन्छ, विज्ञापन बिना।
+shop_cart	कार्ट
+shop_cart_empty_hint	तपाईंको कार्ट खाली छ। Steady, Swift वा Priority थप्नुहोस्।
+shop_checkout	चेकआउट
+shop_clear	हटाउनुहोस्
+shop_checkout_hint	चेकआउटले तपाईंलाई खातामा साइन इन गराउँछ, अनि भुक्तानी सुरु गर्छ।
+acct_billing_hint	वार्षिक प्लान — चेकआउटमा गेटवेले कर थप्छ। स्थानीय प्रयोग सधैं निःशुल्क रहन्छ। कस्टम एउटा कोटेसन हो (Steady भन्दा कम वा Priority भन्दा बढी हुन सक्छ)।
+shop_cloud_plans	क्लाउड प्लान
+acct_federated	फेडेरेटेड साइन-इन
+acct_err_invalid_email	सही इमेल ठेगाना लेख्नुहोस्।
+acct_err_weak_password	कम्तीमा 6 अक्षरको पासवर्ड प्रयोग गर्नुहोस्।
+acct_err_wrong_password	गलत पासवर्ड।
+acct_err_invalid_credential	इमेल वा पासवर्ड गलत छ।
+acct_err_popup_closed	साइन-इन विन्डो बन्द भयो।
+acct_err_popup_cancelled	साइन-इन रद्द भयो।
+acct_err_unauthorized_domain	यो डोमेन Firebase Auth का लागि अधिकृत छैन।
+acct_err_method_disabled	यो साइन-इन तरिका अझै सक्रिय छैन।
+acct_err_too_many	धेरै प्रयास भए। पछि फेरि प्रयास गर्नुहोस्।
+acct_err_phone_format	देशको कोडसहित पूरा फोन नम्बर लेख्नुहोस् (जस्तै +91…)।
+acct_err_sms_code	त्यो SMS कोड गलत छ वा म्याद सकियो।
+acct_err_no_account	त्यो इमेलमा कुनै खाता छैन। नयाँ बनाउन जारी राख्नुहोस्, वा अर्को तरिका प्रयोग गर्नुहोस्।
+acct_err_recent_login	सुरक्षाका लागि फेरि साइन इन गर्नुहोस्, अनि यो परिवर्तन फेरि गर्नुहोस्।
+acct_err_credential_in_use	त्यो साइन-इन तरिका अर्को खाताले पहिले नै प्रयोग गरिरहेको छ।
+acct_err_email_in_use	त्यो इमेल अर्को खाताले पहिले नै प्रयोग गरिरहेको छ।
+acct_err_already_linked	त्यो तरिका यो खातासँग पहिले नै जोडिएको छ।
+acct_err_exists_other_method	यो इमेलको खाता फरक साइन-इन तरिकाबाट पहिले नै छ। पहिले त्यही तरिकाले साइन इन गर्नुहोस्, अनि आफ्नो खाता पृष्ठबाट यो जोड्नुहोस्।
+acct_err_generic	केही गडबड भयो।
+acct_method_password	इमेल र पासवर्ड
+acct_pw_hint_change	आफ्नो पासवर्ड बदल्नुहोस्। हालको पासवर्डले पुष्टि गर्नुपर्छ।
+acct_pw_hint_add	पासवर्ड थप्नुहोस् ताकि इमेलबाट पनि साइन इन गर्न सक्नुहोस् (कुनै प्रदायक उपलब्ध नभएमा काम लाग्छ)।
+acct_pw_change	पासवर्ड बदल्नुहोस्
+acct_pw_add	पासवर्ड थप्नुहोस्
+acct_billing_off	क्लाउड API मा बिलिङ अझै सक्रिय छैन।
+price_quote	कोटेसन
+price_per_year	₹{amount}/वर्ष, कर बाहेक
+acct_pay_received	भुक्तानी प्राप्त भयो — तपाईंको प्लान ताजा हुँदैछ…
+acct_pay_declined	भुक्तानी अस्वीकृत वा असफल भयो
+acct_pay_failed_detail	{detail}। तपाईंको प्लान परिवर्तन भएन।
+acct_checkout_closed	चेकआउट बन्द भयो — कुनै भुक्तानी पूरा भएन। तपाईंको प्लान उस्तै छ।
+acct_checkout_failed	चेकआउट असफल भयो
+acct_pay_with	{provider} बाट तिर्नुहोस्
+acct_plan_until	{plan} · {date} सम्म
+acct_unavailable	उपलब्ध छैन
+acct_continue_hint	इमेल, प्रदायक वा फोनबाट जारी राख्नुहोस्।
+acct_signed_in_fallback	(साइन इन भयो)
+acct_email_verified	इमेल प्रमाणित
+acct_email_unverified	इमेल अझै प्रमाणित भएको छैन — आफ्नो इनबक्स हेर्नुहोस्
+acct_signed_in_phone	फोनबाट साइन इन भयो
+acct_none_listed	अहिलेसम्म केही सूचीमा छैन
+acct_signed_in_status	तपाईं साइन इन हुनुहुन्छ।
+acct_created	खाता बन्यो। सकेको बेला प्रमाणीकरणका लागि आफ्नो इमेल हेर्नुहोस्।
+acct_reset_sent	त्यो इमेलको खाता छ भने, रिसेट लिङ्क आउँदैछ। आफ्नो इनबक्स हेर्नुहोस्।
+acct_another_method	अर्को तरिका
+acct_exists_via	{email} को खाता {method} बाट पहिले नै छ। पहिले त्यसरी साइन इन गर्नुहोस्, अनि आफ्नो खाता पृष्ठबाट यो प्रदायक जोड्नुहोस्।
+acct_enter_current_pw	आफ्नो हालको पासवर्ड लेख्नुहोस्।
+acct_relogin_retry	साइन आउट गरेर फेरि साइन इन गर्नुहोस्, अनि फेरि प्रयास गर्नुहोस्।
+acct_pw_mismatch	नयाँ पासवर्ड र पुष्टि मिलेन।
+acct_pw_updated	पासवर्ड अद्यावधिक भयो।
+acct_enter_email_pw	पासवर्ड साइन-इनका लागि एउटा इमेल लेख्नुहोस्।
+acct_pw_added	पासवर्ड थपियो। अब इमेलबाट पनि साइन इन गर्न सक्नुहुन्छ।
+acct_method_linked	साइन-इन तरिका जोडियो।
+acct_phone_linked	फोन यो खातासँग जोडियो।
+acct_verify_sent	प्रमाणीकरण इमेल पठाइयो — आफ्नो इनबक्स हेर्नुहोस्।
+shop_pricing_soon	मूल्य छिट्टै आउँदैछ
+shop_request_quote	कोटेसन माग्नुहोस्
+shop_add_to_cart	कार्टमा थप्नुहोस्
+shop_notify_later	पछि मलाई जानकारी दिनुहोस्
+shop_included	समावेश
+shop_in_cart	{plan} तपाईंको कार्टमा छ।
+shop_remove	हटाउनुहोस्
+shop_cart_is_empty	कार्ट खाली छ।
+shop_prices_unpublished	यो उत्पादनका लागि आफैं किन्ने मूल्य अझै प्रकाशित छैन। कस्टम कोटेसन माग्नुहोस् वा पछि फेरि हेर्नुहोस्।
+shop_cart_cleared	कार्ट खाली गरियो।
+plan_free_title	सधैं निःशुल्क
+plan_free_blurb	तपाईंको उपकरणमा पूरा स्थानीय उत्पादन। क्लाउड शुल्क छैन।
+plan_steady_blurb	लाइभ क्लाउड · 10 GB · कम ब्यान्डविथ
+plan_swift_blurb	लाइभ क्लाउड · 25 GB · मध्यम ब्यान्डविथ
+plan_priority_blurb	लाइभ क्लाउड · 50 GB · सबैभन्दा उच्च मानक ब्यान्डविथ
+plan_custom_title	कस्टम
+plan_custom_blurb	सहमत कोटा र ब्यान्डविथ। कोटेसन Steady भन्दा कम वा Priority भन्दा बढी हुन सक्छ।
+boot_reload	पुनः लोड गर्नुहोस्
+lang_search_placeholder	{n} भाषामा खोज्नुहोस्…
+lang_search_label	भाषा खोज्नुहोस्
+lang_no_match	केही मिलेन

@@ -1,0 +1,235 @@
+# Albanian — Shqip (sq). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Shembull
+download_free	Shkarkoje falas
+whatsapp_for_a_demo	Demonstrim në WhatsApp
+free_on_android_windows_and	Falas për Android, Windows dhe Linux.
+the_grocery_counter	arka e dyqanit ushqimor
+busy_counter	Radhë te arka
+kirano_the_grocery_counter	KIRANO · ARKA E DYQANIT USHQIMOR
+busy_counter_no_internet_still	Radhë te arka. Pa internet. Shitja vazhdon.
+sell_khata_stock_and_the	Shitje, fletore borxhesh, stok dhe libri i ditës — në pajisjet e tua. Librat · Shitje · Blerje · Artikujt. Pa sallë, pa kuzhinë, pa tavolina.
+tap_the_bill_to_walk	Prek kuponin për të kaluar një shitje në arkë
+cash_memo	Kupon arke
+ready	Gati
+total	Totali
+tap_to_add_the_first	Prek për të shtuar artikullin e parë
+example_grocery_lines_not_a	Rreshta shembull nga një dyqan ushqimor, jo arkë e vërtetë. Kirano ndjek të njëjtën rrugë: shitje → shlyerje → libri i ditës.
+n_2_counter_sell	2 · SHITJE NË ARKË
+item_quantity_pay_three_taps	Artikull, sasi, pagesë — tri prekje.
+upi_qr_ready	QR-ja e UPI gati
+example_bill	Kupon shembull
+search_by_name_or_short	Kërko sipas emrit ose kodit të shkurtër
+type_atta_at5_or_an	Shkruaj atta, AT5 ose një pseudonim — rreshti shkon në kupon.
+kg_g_pc_l_ml	kg, g, copë, l, ml
+quantity_in_the_unit_the	Sasia në njësinë e paketimit; çmimi pason.
+cash_upi_or_split	Para në dorë, UPI ose e ndarë
+settle_on_the_counter_the	Shlyej në arkë; libri i ditës regjistron mënyrën e pagesës.
+n_3_khata	3 · FLETORJA E BORXHEVE
+credit_without_a_crm_put	Kredi pa CRM — shënoje në fletoren e borxheve të klientit.
+ramesh_customer	Ramesh · Klient
+due_from_earlier	Borxh i mëparshëm
+today_s_sale_due	+ shitja e sotme (me borxh)
+balance	Gjendja
+settle_later_in_parties_part	Shlyej më vonë te Palët — pjesë me para në dorë, pjesë me UPI, dhe rreshti mbyllet.
+due_on_the_bill	Borxh në kupon
+what_s_left_goes_on	Ajo që mbetet shkon në fletoren e borxheve të klientit — pa aplikacion të veçantë kontabiliteti.
+one_party_two_roles	Një palë, dy role
+customer_ar_and_supplier_ap	Arkëtimet nga klientët dhe detyrimet ndaj furnitorëve ndajnë të njëjtin libër palësh.
+who_when_how_much	Kush, kur, sa
+every_credit_and_settlement_stays	Çdo kredi dhe shlyerje mbetet në librin e ditës.
+n_4_buy_stock	4 · BLERJE DHE STOK
+buy_from_the_wholesaler_stock	Bli nga shitësi me shumicë — stoku dhe borxhet e tua përditësohen bashkë.
+purchase_sharma_wholesale	Blerje · Sharma Wholesale
+stock_50_kg_ap_7	Stok +50 kg · Detyrim ₹ 7 200
+stock_12_l_ap_1	Stok +12 L · Detyrim ₹ 1 560
+resale_stock_not_kitchen_raw	Stok për rishitje — jo lëndë e parë kuzhine. Partia dhe data e skadimit në blerje janë opsionale.
+buy_creates_stock	Blerja krijon stok
+receive_the_goods_the_catalogue	Prano mallin; sasia në katalog rritet.
+who_we_owe	Kujt i detyrohemi
+supplier_balance_sits_on_the	Gjendja e furnitorit qëndron te të njëjtat Palë si fletorja e borxheve të klientëve.
+low_stock_at_a_glance	Stok i ulët me një shikim
+inventory_shows_what_is_running	Inventari tregon çfarë po mbaron para nxitimit të radhës.
+n_5_day_book	5 · LIBRI I DITËS
+cash_vs_upi_counted_and	Para në dorë dhe UPI, të numëruara veç e veç — dhe diferenca e emërtuar.
+today_s_drawer	Arka e sotme
+opening_float	Kusuri fillestar
+cash_sales	+ shitje me para në dorë
+upi_sales	+ shitje me UPI
+cash_paid_out	− para të paguara
+expected_cash	Para në dorë të pritura
+counted	Numëruar
+short	Mungesë
+tenders_stay_separate	Mënyrat e pagesës mbeten të ndara
+cash_and_upi_never_mix	Paratë në dorë dhe UPI nuk përzihen kurrë në një total misterioz.
+shift_close	Mbyllja e turnit
+close_the_shift_print_the	Mbyll turnin, printo raportin dhe nis turnin tjetër nga e para.
+gst_facing_bills	Kupona me GST
+tax_invoice_or_cash_memo	Faturë tatimore ose kupon arke — raporti i ditës i ka të dyja.
+books_sell_buy_items_four	Librat · Shitje · Blerje · Artikujt — katër ekrane, dhe asnjë sallë restoranti.
+n_6_internet_down	6 · RA INTERNETI?
+the_internet_drops_the_counter	Interneti bie. Arka vazhdon të shesë.
+router_no_internet	Ruteri: pa internet
+main_counter_selling_and_settling	Arka kryesore: shet dhe shlyen
+second_till_joined_on_your	Arka e dytë: e lidhur në Wi-Fi-në tënde
+books_live_on_the_shop	Librat ndodhen në pajisjet e dyqanit
+when_the_internet_drops_mid	Kur interneti bie në mes të nxitimit, asgjë në arkë nuk e pret.
+one_server_lan_clients	Një server, klientë LAN
+extra_tills_share_the_same	Arkat shtesë ndajnë të njëjtët libra përmes rrjetit të dyqanit.
+n_7_free_forever_locally	7 · FALAS PËRGJITHMONË NË VEND
+free_forever_on_your_devices	Falas përgjithmonë në pajisjet e tua.
+no_per_bill_charge	Pa tarifë për kupon
+no_fee_per_sale_item	Pa tarifë për shitje, artikull, arkë ose PIN punonjësi në instalimin lokal.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	I njëjti Kirano në telefonin pas banakut dhe në arkën e kompjuterit.
+optional_kumkaj_cloud	Kumkaj Cloud opsional
+yearly_steady_6k_swift_12k	Vjetore Steady ₹6k · Swift ₹14k · Priority ₹28k pa taksa (ose ofertë e personalizuar). Bli në /shop.
+n_8_start	8 · FILLO
+put_kirano_on_the_counter	Vendose Kirano në arkë.
+download_free_or_whatsapp_for	Shkarkoje falas, ose na shkruaj në WhatsApp për një demonstrim sipas llojit të dyqanit dhe qytetit tënd.
+privacy	Privatësia
+terms	Kushtet
+cancellation	Anulimi
+cloud_shop	Dyqani cloud
+account	Llogaria
+chapter_counter_sell	Shitje në arkë
+chapter_khata	Fletorja e borxheve
+chapter_buy_stock	Blerje dhe stok
+chapter_day_book	Libri i ditës
+chapter_extra_till	Arkë shtesë
+chapter_offline	Pa lidhje
+chapter_start	Fillimi
+bill_selling	Po shitet
+bill_settle	Shlyerja
+bill_paid	E paguar
+bill_next_item	Prek për të shtuar artikullin e radhës
+bill_settle_hint	Prek për të shlyer — para në dorë ose UPI
+bill_cash_return	Para në dorë ₹ 600 · kusur ₹ 15
+bill_paid_line	E paguar · libri i ditës u përditësua
+lan_eyebrow	6 · ARKË SHTESË
+lan_title	Një arkë tjetër në Wi-Fi-në e dyqanit.
+cta_installers_note	Instaluesit do të shfaqen këtu sapo secili të kalojë instalimin në një makinë të pastër. Deri atëherë, kërko një demonstrim në WhatsApp.
+cta_whatsapp_soon	Linja e demonstrimit në WhatsApp hapet së shpejti. Mesazhi yt do të jetë: „{message}“.
+acct_page_title	Llogaria — Kirano
+acct_lede	Një llogari për faqen dhe aplikacionet — i njëjti formular, qoftë i ri apo i rikthyer.
+acct_email	Posta elektronike
+acct_name_optional	Emri (opsional)
+acct_password	Fjalëkalimi
+acct_continue	Vazhdo
+acct_forgot	Harrove fjalëkalimin?
+acct_reset_hint	Do të të dërgojmë me email një lidhje rivendosjeje. Përdor të njëjtën adresë me të cilën u regjistrove.
+acct_send_reset	Dërgo lidhjen e rivendosjes
+acct_cancel	Anulo
+acct_or_continue	ose vazhdo me
+acct_phone	Telefoni
+acct_mobile	Numri i celularit
+acct_send_sms	Dërgo kodin SMS
+acct_sms_code	Kodi SMS
+acct_sms_expired	Sesioni SMS ka skaduar — kërkoni një kod të ri.
+acct_auth_timeout	Nuk u arrit lidhja me shërbimet e hyrjes. Kontrollo lidhjen me internetin dhe rifresko faqen.
+acct_confirm_code	Konfirmo kodin
+acct_signed_in	Hyrja u krye
+acct_signed_in_as	Hyrje si
+acct_status	Statusi
+acct_sign_in_methods	Mënyrat e hyrjes
+acct_cloud_username	Emri i përdoruesit në cloud
+acct_plan	Plani
+acct_resend_verify	Ridërgo email-in e verifikimit
+acct_sign_out	Dil
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Fjalëkalimi aktual
+acct_email_for_password	Email për hyrje me fjalëkalim
+acct_new_password	Fjalëkalimi i ri
+acct_confirm_new_password	Konfirmo fjalëkalimin e ri
+acct_add_way	Shto një mënyrë tjetër hyrjeje
+acct_link_hint	Lidh disa mënyra me të njëjtën llogari që të rikuperosh qasjen nëse njëra dështon.
+acct_link_google	Lidh Google
+acct_link_microsoft	Lidh Microsoft
+acct_link_github	Lidh GitHub
+acct_link_phone	Lidh telefonin
+acct_send_sms_link	Dërgo SMS për lidhjen
+acct_confirm_link_phone	Konfirmo dhe lidh telefonin
+shop_page_title	Dyqani — Kirano
+shop_lede	Plane vjetore cloud — taksat shtohen në pagesë. Aplikacioni i plotë Kirano në pajisjet e tua mbetet falas përgjithmonë, pa reklama.
+shop_cart	Shporta
+shop_cart_empty_hint	Shporta jote është bosh. Shto Steady, Swift ose Priority.
+shop_checkout	Paguaj
+shop_clear	Pastro
+shop_checkout_hint	Pagesa fillimisht të identifikon te Llogaria, pastaj nis pagesën.
+acct_billing_hint	Plane vjetore — taksat i shton portali i pagesave në pagesë. Përdorimi lokal mbetet falas përgjithmonë. Plani i personalizuar bëhet me ofertë (mund të jetë nën Steady ose mbi Priority).
+shop_cloud_plans	Planet cloud
+acct_federated	Hyrje e federuar
+acct_err_invalid_email	Fut një adresë email të vlefshme.
+acct_err_weak_password	Përdor një fjalëkalim me të paktën 6 karaktere.
+acct_err_wrong_password	Fjalëkalim i gabuar.
+acct_err_invalid_credential	Email-i ose fjalëkalimi është i gabuar.
+acct_err_popup_closed	Dritarja e hyrjes u mbyll.
+acct_err_popup_cancelled	Hyrja u anulua.
+acct_err_unauthorized_domain	Ky domen nuk është i autorizuar për Firebase Auth.
+acct_err_method_disabled	Kjo mënyrë hyrjeje nuk është aktivizuar ende.
+acct_err_too_many	Shumë përpjekje. Provo përsëri më vonë.
+acct_err_phone_format	Përdor numrin e plotë të telefonit me kodin e vendit (p.sh. +91…).
+acct_err_sms_code	Ky kod SMS është i gabuar ose ka skaduar.
+acct_err_no_account	Nuk ka llogari me këtë email. Vazhdo për të krijuar një, ose përdor një mënyrë tjetër.
+acct_err_recent_login	Për siguri, hyr përsëri, pastaj provo sërish këtë ndryshim.
+acct_err_credential_in_use	Kjo mënyrë hyrjeje përdoret tashmë nga një llogari tjetër.
+acct_err_email_in_use	Ky email përdoret tashmë nga një llogari tjetër.
+acct_err_already_linked	Kjo mënyrë është tashmë e lidhur me këtë llogari.
+acct_err_exists_other_method	Ekziston tashmë një llogari me këtë email, por me një mënyrë tjetër hyrjeje. Hyr fillimisht me atë mënyrë, pastaj lidhe këtë nga faqja e llogarisë.
+acct_err_generic	Diçka shkoi keq.
+acct_method_password	Email dhe fjalëkalim
+acct_pw_hint_change	Ndrysho fjalëkalimin. Do ta konfirmosh me atë aktual.
+acct_pw_hint_add	Shto një fjalëkalim që të mund të hysh edhe me email (e dobishme nëse një ofrues nuk është i disponueshëm).
+acct_pw_change	Ndrysho fjalëkalimin
+acct_pw_add	Shto fjalëkalim
+acct_billing_off	Faturimi nuk është aktivizuar ende në API-në cloud.
+price_quote	Ofertë
+price_per_year	₹{amount}/vit pa taksa
+acct_pay_received	Pagesa u mor — po rifreskojmë planin tënd…
+acct_pay_declined	Pagesa u refuzua ose dështoi
+acct_pay_failed_detail	{detail}. Plani yt nuk u ndryshua.
+acct_checkout_closed	Pagesa u mbyll — asnjë pagesë nuk u krye. Plani yt mbetet i pandryshuar.
+acct_checkout_failed	Pagesa dështoi
+acct_pay_with	Paguaj me {provider}
+acct_plan_until	{plan} · deri më {date}
+acct_unavailable	I padisponueshëm
+acct_continue_hint	Vazhdo me email, një ofrues ose telefon.
+acct_signed_in_fallback	(hyrje e kryer)
+acct_email_verified	Email-i u verifikua
+acct_email_unverified	Email-i nuk është verifikuar ende — kontrollo kutinë postare
+acct_signed_in_phone	Hyrje me telefon
+acct_none_listed	Asnjë ende
+acct_signed_in_status	Ke hyrë.
+acct_created	Llogaria u krijua. Kontrollo email-in për ta verifikuar kur të mundesh.
+acct_reset_sent	Nëse ekziston një llogari për këtë email, lidhja e rivendosjes është rrugës. Kontrollo kutinë postare.
+acct_another_method	një mënyrë tjetër
+acct_exists_via	Një llogari për {email} ekziston tashmë përmes {method}. Hyr fillimisht në atë mënyrë, pastaj lidhe këtë ofrues nga faqja e llogarisë.
+acct_enter_current_pw	Fut fjalëkalimin aktual.
+acct_relogin_retry	Dil dhe hyr përsëri, pastaj provo sërish.
+acct_pw_mismatch	Fjalëkalimi i ri dhe konfirmimi nuk përputhen.
+acct_pw_updated	Fjalëkalimi u përditësua.
+acct_enter_email_pw	Fut një email për hyrjen me fjalëkalim.
+acct_pw_added	Fjalëkalimi u shtua. Tani mund të hysh edhe me email.
+acct_method_linked	Mënyra e hyrjes u lidh.
+acct_phone_linked	Telefoni u lidh me këtë llogari.
+acct_verify_sent	Email-i i verifikimit u dërgua — kontrollo kutinë postare.
+shop_pricing_soon	Çmimet së shpejti
+shop_request_quote	Kërko ofertë
+shop_add_to_cart	Shto në shportë
+shop_notify_later	Më njofto më vonë
+shop_included	Përfshirë
+shop_in_cart	{plan} është në shportën tënde.
+shop_remove	Hiq
+shop_cart_is_empty	Shporta është bosh.
+shop_prices_unpublished	Çmimet e vetëshërbimit për këtë produkt nuk janë publikuar ende. Kërko një ofertë të personalizuar ose kthehu më vonë.
+shop_cart_cleared	Shporta u pastrua.
+plan_free_title	Falas përgjithmonë
+plan_free_blurb	Produkti i plotë lokal në pajisjet e tua. Pa tarifë cloud.
+plan_steady_blurb	Cloud aktiv · 10 GB · gjerësi brezi më e ulët
+plan_swift_blurb	Cloud aktiv · 25 GB · gjerësi brezi mesatare
+plan_priority_blurb	Cloud aktiv · 50 GB · gjerësia më e lartë standarde e brezit
+plan_custom_title	I personalizuar
+plan_custom_blurb	Kuota dhe gjerësi brezi të rëna dakord. Oferta mund të jetë nën Steady ose mbi Priority.
+boot_reload	Ringarko
+lang_search_placeholder	Kërko në {n} gjuhë…
+lang_search_label	Kërkimi i gjuhëve
+lang_no_match	Asnjë gjuhë nuk përputhet

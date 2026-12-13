@@ -1,0 +1,235 @@
+# Czech — Čeština (cs). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Příklad
+download_free	Stáhnout zdarma
+whatsapp_for_a_demo	Demo přes WhatsApp
+free_on_android_windows_and	Zdarma pro Android, Windows a Linux.
+the_grocery_counter	pokladna potravin
+busy_counter	Plná pokladna
+kirano_the_grocery_counter	KIRANO · POKLADNA POTRAVIN
+busy_counter_no_internet_still	Plná pokladna. Bez internetu. Prodej běží dál.
+sell_khata_stock_and_the	Prodej, kniha dlužníků, sklad a denní kniha — na vašich vlastních zařízeních. Knihy · Prodej · Nákup · Položky. Žádná jídelna, žádná kuchyně, žádné stoly.
+tap_the_bill_to_walk	Klepněte na účtenku a projděte prodej u pokladny
+cash_memo	Účtenka
+ready	Hotovo
+total	Celkem
+tap_to_add_the_first	Klepnutím přidáte první položku
+example_grocery_lines_not_a	Ukázkové řádky z potravin, ne skutečná pokladna. Kirano jde stejnou cestou: prodej → vyúčtování → denní kniha.
+n_2_counter_sell	2 · PRODEJ U POKLADNY
+item_quantity_pay_three_taps	Položka, množství, platba — tři klepnutí.
+upi_qr_ready	QR pro UPI připraven
+example_bill	Ukázková účtenka
+search_by_name_or_short	Hledejte podle názvu nebo krátkého kódu
+type_atta_at5_or_an	Napište atta, AT5 nebo alias — řádek přistane na účtence.
+kg_g_pc_l_ml	kg, g, ks, l, ml
+quantity_in_the_unit_the	Množství v jednotce balení; cena se přizpůsobí.
+cash_upi_or_split	Hotovost, UPI nebo rozdělené
+settle_on_the_counter_the	Vyúčtujte u pokladny; denní kniha zaznamená způsob platby.
+n_3_khata	3 · KNIHA DLUŽNÍKŮ
+credit_without_a_crm_put	Úvěr bez CRM — zapište to do jejich knihy dlužníků.
+ramesh_customer	Ramesh · Zákazník
+due_from_earlier	Dřívější dluh
+today_s_sale_due	+ dnešní prodej (na dluh)
+balance	Zůstatek
+settle_later_in_parties_part	Vyrovnejte později v sekci Strany — část hotově, část přes UPI, a řádek je vynulovaný.
+due_on_the_bill	Dluh na účtence
+what_s_left_goes_on	Zbytek jde do knihy dlužníků zákazníka — bez samostatné účetní aplikace.
+one_party_two_roles	Jedna strana, dvě role
+customer_ar_and_supplier_ap	Pohledávky za zákazníky a závazky vůči dodavatelům sdílejí stejnou knihu stran.
+who_when_how_much	Kdo, kdy, kolik
+every_credit_and_settlement_stays	Každý úvěr i vyrovnání zůstává v denní knize.
+n_4_buy_stock	4 · NÁKUP A SKLAD
+buy_from_the_wholesaler_stock	Nakupte u velkoobchodu — sklad i to, komu dlužíte, se aktualizují společně.
+purchase_sharma_wholesale	Nákup · Sharma velkoobchod
+stock_50_kg_ap_7	Sklad +50 kg · K úhradě ₹ 7 200
+stock_12_l_ap_1	Sklad +12 L · K úhradě ₹ 1 560
+resale_stock_not_kitchen_raw	Zboží k dalšímu prodeji — ne suroviny pro kuchyni. Šarže a datum spotřeby při nákupu volitelně.
+buy_creates_stock	Nákup vytváří sklad
+receive_the_goods_the_catalogue	Přijměte zboží; množství v katalogu vzroste.
+who_we_owe	Komu dlužíme
+supplier_balance_sits_on_the	Zůstatek dodavatele je u stejné strany jako kniha dlužníků zákazníka.
+low_stock_at_a_glance	Nízký stav na první pohled
+inventory_shows_what_is_running	Sklad ukazuje, co dochází, ještě před dalším návalem.
+n_5_day_book	5 · DENNÍ KNIHA
+cash_vs_upi_counted_and	Hotovost a UPI počítané zvlášť — a rozdíl pojmenovaný.
+today_s_drawer	Dnešní zásuvka
+opening_float	Počáteční stav
+cash_sales	+ prodej v hotovosti
+upi_sales	+ prodej přes UPI
+cash_paid_out	− vyplacená hotovost
+expected_cash	Očekávaná hotovost
+counted	Napočítáno
+short	Manko
+tenders_stay_separate	Způsoby platby zůstávají oddělené
+cash_and_upi_never_mix	Hotovost a UPI se nikdy nesmíchají do jednoho záhadného součtu.
+shift_close	Uzávěrka směny
+close_the_shift_print_the	Uzavřete směnu, vytiskněte doklad, další začněte načisto.
+gst_facing_bills	Účty pro GST
+tax_invoice_or_cash_memo	Daňový doklad nebo účtenka — denní přehled obsahuje obojí.
+books_sell_buy_items_four	Knihy · Prodej · Nákup · Položky — čtyři obrazovky a žádná restaurační jídelna.
+n_6_internet_down	6 · VYPADL INTERNET?
+the_internet_drops_the_counter	Internet vypadne. Pokladna prodává dál.
+router_no_internet	Router: bez internetu
+main_counter_selling_and_settling	Hlavní pokladna: prodává a vyúčtovává
+second_till_joined_on_your	Druhá pokladna: připojená k vaší vlastní Wi-Fi
+books_live_on_the_shop	Knihy jsou na zařízeních obchodu
+when_the_internet_drops_mid	Když internet vypadne uprostřed návalu, nic u pokladny na něj nečeká.
+one_server_lan_clients	Jeden server, klienti v LAN
+extra_tills_share_the_same	Další pokladny sdílejí stejné knihy přes síť obchodu.
+n_7_free_forever_locally	7 · MÍSTNĚ NAVŽDY ZDARMA
+free_forever_on_your_devices	Navždy zdarma na vašich zařízeních.
+no_per_bill_charge	Žádný poplatek za účtenku
+no_fee_per_sale_item	Žádný poplatek za prodej, položku, pokladnu ani PIN zaměstnance u místní instalace.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Stejné Kirano na telefonu za pultem i na stolní pokladně.
+optional_kumkaj_cloud	Volitelný Kumkaj Cloud
+yearly_steady_6k_swift_12k	Ročně Steady ₹6k · Swift ₹14k · Priority ₹28k bez daně (nebo nabídka na míru). Nákup na /shop.
+n_8_start	8 · ZAČNĚTE
+put_kirano_on_the_counter	Postavte Kirano k pokladně.
+download_free_or_whatsapp_for	Stáhněte zdarma, nebo napište na WhatsApp o ukázku podle typu vašeho obchodu a města.
+privacy	Soukromí
+terms	Podmínky
+cancellation	Zrušení
+cloud_shop	Cloudový obchod
+account	Můj účet
+chapter_counter_sell	Prodej u pokladny
+chapter_khata	Kniha dlužníků
+chapter_buy_stock	Nákup a sklad
+chapter_day_book	Denní kniha
+chapter_extra_till	Další pokladna
+chapter_offline	Bez internetu
+chapter_start	Začátek
+bill_selling	Prodej probíhá
+bill_settle	Vyúčtovat
+bill_paid	Zaplaceno
+bill_next_item	Klepnutím přidáte další položku
+bill_settle_hint	Klepnutím vyúčtujete — hotově nebo přes UPI
+bill_cash_return	Hotově ₹ 600 · vrátit ₹ 15
+bill_paid_line	Zaplaceno · denní kniha aktualizována
+lan_eyebrow	6 · DALŠÍ POKLADNA
+lan_title	Další pokladna na Wi-Fi obchodu.
+cta_installers_note	Instalační balíčky sem přidáme, jakmile každý projde instalací na čistém počítači. Do té doby si řekněte o demo na WhatsAppu.
+cta_whatsapp_soon	Linka pro demo na WhatsAppu brzy otevře. Vaše zpráva bude znít: „{message}“.
+acct_page_title	Účet — Kirano
+acct_lede	Jeden účet pro web i aplikace — stejný formulář pro nové i vracející se.
+acct_email	E-mail
+acct_name_optional	Jméno (nepovinné)
+acct_password	Heslo
+acct_continue	Pokračovat
+acct_forgot	Zapomněli jste heslo?
+acct_reset_hint	Pošleme vám e-mailem odkaz pro obnovení. Použijte stejnou adresu, se kterou jste se registrovali.
+acct_send_reset	Poslat odkaz pro obnovení
+acct_cancel	Zrušit
+acct_or_continue	nebo pokračovat přes
+acct_phone	Telefon
+acct_mobile	Číslo mobilu
+acct_send_sms	Poslat kód SMS
+acct_sms_code	Kód z SMS
+acct_sms_expired	Relace SMS vypršela — vyžádejte si nový kód.
+acct_auth_timeout	Nepodařilo se spojit se službami přihlášení. Zkontrolujte připojení k internetu a obnovte stránku.
+acct_confirm_code	Potvrdit kód
+acct_signed_in	Přihlášeno
+acct_signed_in_as	Přihlášený účet
+acct_status	Stav
+acct_sign_in_methods	Způsoby přihlášení
+acct_cloud_username	Uživatelské jméno v cloudu
+acct_plan	Tarif
+acct_resend_verify	Znovu poslat ověřovací e-mail
+acct_sign_out	Odhlásit se
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Současné heslo
+acct_email_for_password	E-mail pro přihlášení heslem
+acct_new_password	Nové heslo
+acct_confirm_new_password	Potvrďte nové heslo
+acct_add_way	Přidat další způsob přihlášení
+acct_link_hint	Propojte způsoby se stejným účtem, abyste mohli obnovit přístup, když jeden selže.
+acct_link_google	Propojit Google
+acct_link_microsoft	Propojit Microsoft
+acct_link_github	Propojit GitHub
+acct_link_phone	Propojit telefon
+acct_send_sms_link	Poslat SMS k propojení
+acct_confirm_link_phone	Potvrdit a propojit telefon
+shop_page_title	Obchod — Kirano
+shop_lede	Roční cloudové tarify — daň se přičte při platbě. Plná aplikace Kirano na vašich vlastních zařízeních zůstává navždy zdarma a bez reklam.
+shop_cart	Košík
+shop_cart_empty_hint	Košík je prázdný. Přidejte Steady, Swift nebo Priority.
+shop_checkout	K pokladně
+shop_clear	Vyprázdnit
+shop_checkout_hint	Pokladna vás nejdřív přihlásí k účtu a pak spustí platbu.
+acct_billing_hint	Roční tarify — daň přičte platební brána při platbě. Místní používání zůstává navždy zdarma. Na míru je nabídka (může být pod Steady i nad Priority).
+shop_cloud_plans	Cloudové tarify
+acct_federated	Federované přihlášení
+acct_err_invalid_email	Zadejte platnou e-mailovou adresu.
+acct_err_weak_password	Použijte heslo s alespoň 6 znaky.
+acct_err_wrong_password	Nesprávné heslo.
+acct_err_invalid_credential	Nesprávný e-mail nebo heslo.
+acct_err_popup_closed	Okno přihlášení bylo zavřeno.
+acct_err_popup_cancelled	Přihlášení bylo zrušeno.
+acct_err_unauthorized_domain	Tato doména není pro Firebase Auth autorizována.
+acct_err_method_disabled	Tento způsob přihlášení zatím není zapnutý.
+acct_err_too_many	Příliš mnoho pokusů. Zkuste to později.
+acct_err_phone_format	Použijte celé telefonní číslo s předvolbou země (např. +91…).
+acct_err_sms_code	Tento kód z SMS je nesprávný nebo vypršel.
+acct_err_no_account	S tímto e-mailem žádný účet není. Pokračujte a vytvořte ho, nebo použijte jiný způsob.
+acct_err_recent_login	Z bezpečnostních důvodů se znovu přihlaste a pak změnu zopakujte.
+acct_err_credential_in_use	Tento způsob přihlášení už používá jiný účet.
+acct_err_email_in_use	Tento e-mail už používá jiný účet.
+acct_err_already_linked	Tento způsob je už propojen s tímto účtem.
+acct_err_exists_other_method	S tímto e-mailem už existuje účet s jiným způsobem přihlášení. Nejdřív se přihlaste tímto způsobem, pak tento propojte na stránce účtu.
+acct_err_generic	Něco se pokazilo.
+acct_method_password	E-mail a heslo
+acct_pw_hint_change	Změňte heslo. Potvrdíte ho tím současným.
+acct_pw_hint_add	Přidejte heslo, abyste se mohli přihlašovat i e-mailem (hodí se, když poskytovatel není dostupný).
+acct_pw_change	Změnit heslo
+acct_pw_add	Přidat heslo
+acct_billing_off	Účtování v cloudovém API zatím není zapnuté.
+price_quote	Nabídka
+price_per_year	₹{amount}/rok bez daně
+acct_pay_received	Platba přijata — obnovujeme váš tarif…
+acct_pay_declined	Platba byla zamítnuta nebo selhala
+acct_pay_failed_detail	{detail}. Váš tarif se nezměnil.
+acct_checkout_closed	Pokladna zavřena — žádná platba nebyla dokončena. Tarif beze změny.
+acct_checkout_failed	Platba selhala
+acct_pay_with	Zaplatit přes {provider}
+acct_plan_until	{plan} · do {date}
+acct_unavailable	Nedostupné
+acct_continue_hint	Pokračujte e-mailem, přes poskytovatele nebo telefonem.
+acct_signed_in_fallback	(přihlášeno)
+acct_email_verified	E-mail ověřen
+acct_email_unverified	E-mail zatím není ověřený — zkontrolujte doručenou poštu
+acct_signed_in_phone	Přihlášeno telefonem
+acct_none_listed	Zatím nic
+acct_signed_in_status	Jste přihlášeni.
+acct_created	Účet vytvořen. Až budete moci, ověřte ho v e-mailu.
+acct_reset_sent	Pokud pro tento e-mail účet existuje, odkaz pro obnovení je na cestě. Zkontrolujte doručenou poštu.
+acct_another_method	jiný způsob
+acct_exists_via	Účet pro {email} už existuje přes {method}. Nejdřív se přihlaste tímto způsobem, pak tohoto poskytovatele propojte na stránce účtu.
+acct_enter_current_pw	Zadejte současné heslo.
+acct_relogin_retry	Odhlaste se a znovu přihlaste, pak to zkuste znovu.
+acct_pw_mismatch	Nové heslo a potvrzení se neshodují.
+acct_pw_updated	Heslo aktualizováno.
+acct_enter_email_pw	Zadejte e-mail pro přihlašování heslem.
+acct_pw_added	Heslo přidáno. Teď se můžete přihlásit i e-mailem.
+acct_method_linked	Způsob přihlášení propojen.
+acct_phone_linked	Telefon propojen s tímto účtem.
+acct_verify_sent	Ověřovací e-mail odeslán — zkontrolujte doručenou poštu.
+shop_pricing_soon	Ceny brzy
+shop_request_quote	Vyžádat nabídku
+shop_add_to_cart	Přidat do košíku
+shop_notify_later	Upozornit později
+shop_included	V ceně
+shop_in_cart	{plan} je v košíku.
+shop_remove	Odebrat
+shop_cart_is_empty	Košík je prázdný.
+shop_prices_unpublished	Samoobslužné ceny tohoto produktu zatím nejsou zveřejněny. Vyžádejte si nabídku na míru, nebo se vraťte později.
+shop_cart_cleared	Košík vyprázdněn.
+plan_free_title	Navždy zdarma
+plan_free_blurb	Plný lokální produkt na vašich zařízeních. Žádný poplatek za cloud.
+plan_steady_blurb	Živý cloud · 10 GB · nižší propustnost
+plan_swift_blurb	Živý cloud · 25 GB · střední propustnost
+plan_priority_blurb	Živý cloud · 50 GB · nejvyšší standardní propustnost
+plan_custom_title	Na míru
+plan_custom_blurb	Dohodnutá kvóta a propustnost. Nabídka může být pod Steady i nad Priority.
+boot_reload	Načíst znovu
+lang_search_placeholder	Hledejte mezi {n} jazyky…
+lang_search_label	Hledání jazyků
+lang_no_match	Neodpovídá žádný jazyk

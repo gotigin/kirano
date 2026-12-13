@@ -1,0 +1,235 @@
+# Kinyarwanda — Ikinyarwanda (rw). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Urugero
+download_free	Kura ku buntu
+whatsapp_for_a_demo	Saba kwerekwa kuri WhatsApp
+free_on_android_windows_and	Ku buntu kuri Android, Windows na Linux.
+the_grocery_counter	kontwari ya butike
+busy_counter	Kontwari ihuze
+kirano_the_grocery_counter	KIRANO · KONTWARI YA BUTIKE
+busy_counter_no_internet_still	Kontwari ihuze. Nta interineti. Iracyakora inyemezabuguzi.
+sell_khata_stock_and_the	Kugurisha, igitabo cy’amadeni, ububiko n’igitabo cy’umunsi — ku bikoresho byawe. Igitabo cy’umunsi · Kugurisha · Kugura · Ibintu. Nta cyumba cyo kuriramo, nta gikoni, nta meza.
+tap_the_bill_to_walk	Kanda ku nyemezabuguzi kugira ngo ukurikire igurisha kuri kontwari
+cash_memo	Inyemezabwishyu
+ready	Byateguwe
+total	Igiteranyo
+tap_to_add_the_first	Kanda kugira ngo wongereho ikintu cya mbere
+example_grocery_lines_not_a	Imirongo y’urugero ya butike, si isanduku y’amafaranga nyayo. Kirano ikurikira inzira imwe: kugurisha → kwishyuza → igitabo cy’umunsi.
+n_2_counter_sell	2 · KUGURISHA KURI KONTWARI
+item_quantity_pay_three_taps	Ikintu, umubare, kwishyura — gukanda gatatu.
+upi_qr_ready	UPI QR yiteguye
+example_bill	Urugero rw’inyemezabuguzi
+search_by_name_or_short	Shakisha ukoresheje izina cyangwa kode ngufi
+type_atta_at5_or_an	Andika atta, AT5 cyangwa irindi zina — umurongo ugwa ku nyemezabuguzi.
+kg_g_pc_l_ml	kg, g, igice, l, ml
+quantity_in_the_unit_the	Umubare mu gipimo agapaki gakoresha; igiciro kirakurikira.
+cash_upi_or_split	Amafaranga mu ntoki, UPI cyangwa kugabanya
+settle_on_the_counter_the	Ishyuza kuri kontwari; igitabo cy’umunsi cyandika uburyo bwo kwishyura.
+n_3_khata	3 · IGITABO CY’AMADENI
+credit_without_a_crm_put	Ideni nta CRM — rishyire mu gitabo cyabo cy’amadeni.
+ramesh_customer	Ramesh · Umukiriya
+due_from_earlier	Ideni rya mbere
+today_s_sale_due	+ ibyagurishijwe uyu munsi (ideni)
+balance	Asigaye
+settle_later_in_parties_part	Ishyuza nyuma mu Bafatanyabikorwa — igice mu mafaranga mu ntoki, ikindi muri UPI, usibe umurongo.
+due_on_the_bill	Ideni ku nyemezabuguzi
+what_s_left_goes_on	Asigaye ajya mu gitabo cy’amadeni cy’umukiriya — nta yindi porogaramu y’ibitabo.
+one_party_two_roles	Umufatanyabikorwa umwe, inshingano ebyiri
+customer_ar_and_supplier_ap	Amadeni abakiriya bakurimo n’amadeni ubereyemo abatanga ibicuruzwa biri mu gitabo kimwe cy’abafatanyabikorwa.
+who_when_how_much	Nde, ryari, angahe
+every_credit_and_settlement_stays	Buri deni na buri bwishyu biguma mu gitabo cy’umunsi.
+n_4_buy_stock	4 · GURA KANDI UBIKE
+buy_from_the_wholesaler_stock	Gura ku mucuruzi uranguza — ububiko n’abo ubereyemo amadeni bivugururwa icyarimwe.
+purchase_sharma_wholesale	Kugura · Sharma Wholesale
+stock_50_kg_ap_7	Ububiko +50 kg · ideni ₹ 7 200
+stock_12_l_ap_1	Ububiko +12 L · ideni ₹ 1 560
+resale_stock_not_kitchen_raw	Ububiko bwo kongera kugurisha — si ibikoresho byo mu gikoni. Icyiciro n’itariki yo kurangira ku bushake igihe ugura.
+buy_creates_stock	Kugura birema ububiko
+receive_the_goods_the_catalogue	Akira ibicuruzwa; umubare uri mu rutonde rw’ibicuruzwa uriyongera.
+who_we_owe	Abo tubereyemo amadeni
+supplier_balance_sits_on_the	Amafaranga asigaye y’utanga ibicuruzwa ari mu Bafatanyabikorwa kimwe n’igitabo cy’amadeni cy’umukiriya.
+low_stock_at_a_glance	Ububiko buke mu kureba rimwe
+inventory_shows_what_is_running	Ububiko bwerekana ibirimo gushira mbere y’uko abakiriya benshi bagaruka.
+n_5_day_book	5 · IGITABO CY’UMUNSI
+cash_vs_upi_counted_and	Amafaranga mu ntoki na UPI, byabaruwe ukwabyo — kandi itandukaniro rirerekanwa.
+today_s_drawer	Isanduku y’uyu munsi
+opening_float	Amafaranga yo gutangiza
+cash_sales	+ ibyagurishijwe mu mafaranga mu ntoki
+upi_sales	+ ibyagurishijwe muri UPI
+cash_paid_out	− amafaranga mu ntoki yasohotse
+expected_cash	Amafaranga mu ntoki ateganyijwe
+counted	Byabaruwe
+short	Ibura
+tenders_stay_separate	Uburyo bwo kwishyura buguma butandukanye
+cash_and_upi_never_mix	Amafaranga mu ntoki na UPI ntibivangwa ngo bibe igiteranyo kimwe kitumvikana.
+shift_close	Gufunga igihe cy’akazi
+close_the_shift_print_the	Funga igihe cy’akazi, capa urupapuro, utangire igikurikira bundi bushya.
+gst_facing_bills	Inyemezabuguzi zifite GST
+tax_invoice_or_cash_memo	Inyemezabuguzi y’umusoro cyangwa inyemezabwishyu — raporo y’umunsi irimo zombi.
+books_sell_buy_items_four	Igitabo cy’umunsi · Kugurisha · Kugura · Ibintu — ekarani enye, kandi nta cyumba cyo kuriramo.
+n_6_internet_down	6 · INTERINETI YAVUYEHO?
+the_internet_drops_the_counter	Interineti iravaho. Kontwari ikomeza kugurisha.
+router_no_internet	Rawuteri: nta interineti
+main_counter_selling_and_settling	Kontwari nkuru: iragurisha kandi irishyuza
+second_till_joined_on_your	Isanduku ya kabiri: ihujwe kuri Wi-Fi yawe
+books_live_on_the_shop	Ibitabo biba ku bikoresho by’iduka
+when_the_internet_drops_mid	Iyo interineti ivuyeho hagati y’abakiriya benshi, nta kintu kuri kontwari kiyitegereza.
+one_server_lan_clients	Seriveri imwe, ibikoresho bya LAN
+extra_tills_share_the_same	Andi masanduku asangira ibitabo bimwe binyuze ku rusobe rw’iduka.
+n_7_free_forever_locally	7 · KU BUNTU ITEKA RYOSE KU BIKORESHO BYAWE
+free_forever_on_your_devices	Ku buntu iteka ryose ku bikoresho byawe.
+no_per_bill_charge	Nta kwishyuza kuri buri nyemezabuguzi
+no_fee_per_sale_item	Nta mafaranga kuri buri gurisha, ikintu, isanduku cyangwa PIN y’umukozi mu kwinjiza ku gikoresho cyawe.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Kirano imwe kuri telefone iri inyuma ya kontwari no ku isanduku ya mudasobwa.
+optional_kumkaj_cloud	Kumkaj Cloud y’ubushake
+yearly_steady_6k_swift_12k	Buri mwaka: Steady ₹6k · Swift ₹14k · Priority ₹28k hatarimo umusoro (cyangwa igereranyagiciro ryihariye). Gura kuri /shop.
+n_8_start	8 · TANGIRA
+put_kirano_on_the_counter	Shyira Kirano kuri kontwari.
+download_free_or_whatsapp_for	Kura ku buntu, cyangwa utwandikire kuri WhatsApp kugira ngo werekwe bijyanye n’ubwoko bw’iduka ryawe n’umujyi wawe.
+privacy	Ibanga
+terms	Amabwiriza
+cancellation	Guhagarika
+cloud_shop	Iduka ry’igicu
+account	Konti
+chapter_counter_sell	Kugurisha kuri kontwari
+chapter_khata	Igitabo cy’amadeni
+chapter_buy_stock	Kugura n’ububiko
+chapter_day_book	Igitabo cy’umunsi
+chapter_extra_till	Isanduku y’inyongera
+chapter_offline	Nta interineti
+chapter_start	Tangira
+bill_selling	Biragurishwa
+bill_settle	Kwishyuza
+bill_paid	Byishyuwe
+bill_next_item	Kanda kugira ngo wongereho ikintu gikurikira
+bill_settle_hint	Kanda kugira ngo wishyuze — amafaranga mu ntoki cyangwa UPI
+bill_cash_return	Amafaranga mu ntoki ₹ 600 · gusubiza ₹ 15
+bill_paid_line	Byishyuwe · igitabo cy’umunsi cyavuguruwe
+lan_eyebrow	6 · ISANDUKU Y’INYONGERA
+lan_title	Indi sanduku kuri Wi-Fi y’iduka.
+cta_installers_note	Porogaramu zo kwinjiza zizashyirwa hano buri imwe imaze gutsinda igerageza ryo kwinjizwa kuri mudasobwa nshya. Kugeza icyo gihe, saba kwerekwa kuri WhatsApp.
+cta_whatsapp_soon	Umurongo wo kwerekwa wa WhatsApp uzafungura vuba. Ubutumwa bwawe buzaba: “{message}”.
+acct_page_title	Konti — Kirano
+acct_lede	Konti imwe y’urubuga na porogaramu — ifishi imwe waba uri mushya cyangwa ugarutse.
+acct_email	Imeri
+acct_name_optional	Izina (ku bushake)
+acct_password	Ijambo ry’ibanga
+acct_continue	Komeza
+acct_forgot	Wibagiwe ijambo ry’ibanga?
+acct_reset_hint	Tuzakoherereza umuyoboro wo kongera gushyiraho kuri imeri. Koresha aderesi imwe wiyandikishijeho.
+acct_send_reset	Ohereza umuyoboro wo kongera gushyiraho
+acct_cancel	Hagarika
+acct_or_continue	cyangwa ukomeze ukoresheje
+acct_phone	Telefone
+acct_mobile	Nimero ya telefone igendanwa
+acct_send_sms	Ohereza kode ya SMS
+acct_sms_code	Kode ya SMS
+acct_sms_expired	Igihe cya SMS cyarangiye — saba kode nshya.
+acct_auth_timeout	Ntibyashobotse kugera kuri serivisi zo kwinjira. Reba ko interineti yawe ikora, hanyuma uvugurure urupapuro.
+acct_confirm_code	Emeza kode
+acct_signed_in	Winjiye
+acct_signed_in_as	Winjiye nka
+acct_status	Imiterere
+acct_sign_in_methods	Uburyo bwo kwinjira
+acct_cloud_username	Izina ukoresha ku gicu
+acct_plan	Ifatabuguzi
+acct_resend_verify	Ongera wohereze imeri yo kwemeza
+acct_sign_out	Sohoka
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Ijambo ry’ibanga ririho
+acct_email_for_password	Imeri yo kwinjira ukoresheje ijambo ry’ibanga
+acct_new_password	Ijambo ry’ibanga rishya
+acct_confirm_new_password	Emeza ijambo ry’ibanga rishya
+acct_add_way	Ongeraho ubundi buryo bwo kwinjira
+acct_link_hint	Huza uburyo butandukanye na konti imwe kugira ngo ushobore kugarura uburenganzira bwo kwinjira niba bumwe bunaniwe.
+acct_link_google	Huza Google
+acct_link_microsoft	Huza Microsoft
+acct_link_github	Huza GitHub
+acct_link_phone	Huza telefone
+acct_send_sms_link	Ohereza SMS kugira ngo uhuze
+acct_confirm_link_phone	Emeza kandi uhuze telefone
+shop_page_title	Iduka — Kirano
+shop_lede	Amafatabuguzi y’igicu ya buri mwaka — umusoro wongerwaho mu gihe cyo kwishyura. Porogaramu yuzuye ya Kirano ku bikoresho byawe iguma ku buntu iteka ryose, nta matangazo.
+shop_cart	Igitebo
+shop_cart_empty_hint	Igitebo cyawe kirimo ubusa. Ongeramo Steady, Swift cyangwa Priority.
+shop_checkout	Ishyura
+shop_clear	Siba
+shop_checkout_hint	Kwishyura bikwinjiza muri Konti, hanyuma bigatangira kwishyura.
+acct_billing_hint	Amafatabuguzi ya buri mwaka — irembo ryo kwishyura ryongeraho umusoro mu gihe cyo kwishyura. Gukoresha ku gikoresho cyawe biguma ku buntu iteka ryose. Iyihariye ni igereranyagiciro (ishobora kuba munsi ya Steady cyangwa hejuru ya Priority).
+shop_cloud_plans	Amafatabuguzi y’igicu
+acct_federated	Kwinjira ukoresheje indi konti
+acct_err_invalid_email	Andika aderesi ya imeri yemewe.
+acct_err_weak_password	Koresha ijambo ry’ibanga rifite nibura inyuguti 6.
+acct_err_wrong_password	Ijambo ry’ibanga si ryo.
+acct_err_invalid_credential	Imeri cyangwa ijambo ry’ibanga si byo.
+acct_err_popup_closed	Idirishya ryo kwinjira ryafunzwe.
+acct_err_popup_cancelled	Kwinjira byahagaritswe.
+acct_err_unauthorized_domain	Iyi domeni ntiyemerewe kuri Firebase Auth.
+acct_err_method_disabled	Ubwo buryo bwo kwinjira ntiburafungurwa.
+acct_err_too_many	Wagerageje inshuro nyinshi cyane. Ongera ugerageze nyuma.
+acct_err_phone_format	Koresha nimero ya telefone yuzuye ifite kode y’igihugu (urugero +91…).
+acct_err_sms_code	Iyo kode ya SMS si yo cyangwa yararengeje igihe.
+acct_err_no_account	Nta konti ifite iyo imeri. Komeza kugira ngo uyifungure, cyangwa ukoreshe ubundi buryo.
+acct_err_recent_login	Kubw’umutekano, ongera winjire, hanyuma wongere ugerageze iri hinduka.
+acct_err_credential_in_use	Ubwo buryo bwo kwinjira busanzwe bukoreshwa n’indi konti.
+acct_err_email_in_use	Iyo imeri isanzwe ikoreshwa n’indi konti.
+acct_err_already_linked	Ubwo buryo busanzwe buhujwe n’iyi konti.
+acct_err_exists_other_method	Hasanzwe hariho konti ifite iyi imeri ikoresha ubundi buryo bwo kwinjira. Banza winjire ukoresheje ubwo buryo, hanyuma uhuze ubu buryo uhereye ku ipaji ya konti yawe.
+acct_err_generic	Hari ikitagenze neza.
+acct_method_password	Imeri n’ijambo ry’ibanga
+acct_pw_hint_change	Hindura ijambo ry’ibanga ryawe. Uzemeza ukoresheje irisanzwe.
+acct_pw_hint_add	Ongeraho ijambo ry’ibanga kugira ngo ushobore no kwinjira ukoresheje imeri (bifasha iyo utanga serivisi atabonetse).
+acct_pw_change	Hindura ijambo ry’ibanga
+acct_pw_add	Ongeraho ijambo ry’ibanga
+acct_billing_off	Kwishyura ntikurafungurwa kuri API y’igicu.
+price_quote	Igereranyagiciro
+price_per_year	₹{amount}/umwaka hatarimo umusoro
+acct_pay_received	Ubwishyu bwakiriwe — ifatabuguzi ryawe ririmo kuvugururwa…
+acct_pay_declined	Ubwishyu bwanzwe cyangwa bwananiranye
+acct_pay_failed_detail	{detail}. Ifatabuguzi ryawe ntiryahinduwe.
+acct_checkout_closed	Kwishyura byafunzwe — nta bwishyu bwarangiye. Ifatabuguzi ryawe ntiryahindutse.
+acct_checkout_failed	Kwishyura byananiranye
+acct_pay_with	Ishyura ukoresheje {provider}
+acct_plan_until	{plan} · kugeza {date}
+acct_unavailable	Ntibiboneka
+acct_continue_hint	Komeza ukoresheje imeri, utanga serivisi, cyangwa telefone.
+acct_signed_in_fallback	(winjiye)
+acct_email_verified	Imeri yemejwe
+acct_email_unverified	Imeri ntiraremezwa — reba agasanduku k’ubutumwa bwawe
+acct_signed_in_phone	Winjiye ukoresheje telefone
+acct_none_listed	Nta na kimwe cyanditswe kugeza ubu
+acct_signed_in_status	Winjiye.
+acct_created	Konti yafunguwe. Reba imeri yawe kugira ngo uyemeze igihe ubonye umwanya.
+acct_reset_sent	Niba hari konti y’iyo imeri, umuyoboro wo kongera gushyiraho uri mu nzira. Reba agasanduku k’ubutumwa bwawe.
+acct_another_method	ubundi buryo
+acct_exists_via	Konti ya {email} isanzwe ihari binyuze kuri {method}. Banza winjire muri ubwo buryo, hanyuma uhuze uyu utanga serivisi uhereye ku ipaji ya konti yawe.
+acct_enter_current_pw	Andika ijambo ry’ibanga ryawe ririho.
+acct_relogin_retry	Sohoka wongere winjire, hanyuma wongere ugerageze.
+acct_pw_mismatch	Ijambo ry’ibanga rishya n’iryemeza ntibihuye.
+acct_pw_updated	Ijambo ry’ibanga ryavuguruwe.
+acct_enter_email_pw	Andika imeri uzakoresha winjira ukoresheje ijambo ry’ibanga.
+acct_pw_added	Ijambo ry’ibanga ryongeweho. Ubu ushobora no kwinjira ukoresheje imeri.
+acct_method_linked	Uburyo bwo kwinjira bwahujwe.
+acct_phone_linked	Telefone yahujwe n’iyi konti.
+acct_verify_sent	Imeri yo kwemeza yoherejwe — reba agasanduku k’ubutumwa bwawe.
+shop_pricing_soon	Ibiciro biraza vuba
+shop_request_quote	Saba igereranyagiciro
+shop_add_to_cart	Shyira mu gitebo
+shop_notify_later	Uzambwire nyuma
+shop_included	Birimo
+shop_in_cart	{plan} iri mu gitebo cyawe.
+shop_remove	Kuramo
+shop_cart_is_empty	Igitebo kirimo ubusa.
+shop_prices_unpublished	Ibiciro byo kwigurira ntibiratangazwa kuri iki gicuruzwa. Saba igereranyagiciro ryihariye cyangwa ugaruke nyuma.
+shop_cart_cleared	Igitebo cyasibwe.
+plan_free_title	Ku buntu iteka ryose
+plan_free_blurb	Igicuruzwa cyuzuye ku bikoresho byawe. Nta mafaranga y’igicu.
+plan_steady_blurb	Igicu gikora · 10 GB · umuvuduko wo kohereza muto
+plan_swift_blurb	Igicu gikora · 25 GB · umuvuduko wo kohereza uringaniye
+plan_priority_blurb	Igicu gikora · 50 GB · umuvuduko wo kohereza wo hejuru cyane
+plan_custom_title	Iyihariye
+plan_custom_blurb	Ingano n’umuvuduko wo kohereza byumvikanyweho. Igereranyagiciro rishobora kuba munsi ya Steady cyangwa hejuru ya Priority.
+boot_reload	Vugurura
+lang_search_placeholder	Shakisha mu ndimi {n}…
+lang_search_label	Shakisha indimi
+lang_no_match	Nta bihuye

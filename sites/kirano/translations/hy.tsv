@@ -1,0 +1,235 @@
+# Armenian — Հայերեն (hy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Օրինակ
+download_free	Ներբեռնել անվճար
+whatsapp_for_a_demo	Ցուցադրում WhatsApp-ով
+free_on_android_windows_and	Անվճար Android-ում, Windows-ում և Linux-ում։
+the_grocery_counter	մթերային վաճառասեղան
+busy_counter	Զբաղված վաճառասեղան
+kirano_the_grocery_counter	KIRANO · ՄԹԵՐԱՅԻՆ ՎԱՃԱՌԱՍԵՂԱՆ
+busy_counter_no_internet_still	Զբաղված վաճառասեղան։ Ինտերնետ չկա։ Հաշիվները շարունակվում են։
+sell_khata_stock_and_the	Վաճառք, ապառիկների մատյան, պաշար և օրվա մատյան՝ ձեր սարքերում։ Օրվա մատյան · Վաճառել · Գնում · Ապրանքներ։ Ո՛չ սրահ, ո՛չ խոհանոց, ո՛չ սեղաններ։
+tap_the_bill_to_walk	Հպեք հաշվին՝ վաճառասեղանի վաճառքը հետևելու համար
+cash_memo	Կանխիկ կտրոն
+ready	Պատրաստ
+total	Ընդամենը
+tap_to_add_the_first	Հպեք՝ առաջին ապրանքն ավելացնելու համար
+example_grocery_lines_not_a	Մթերային տողերի օրինակ, ոչ թե իրական դրամարկղ։ Kirano-ն գնում է նույն ճանապարհով՝ վաճառք → հաշվարկ → օրվա մատյան։
+n_2_counter_sell	2 · ՎԱՃԱՌՔ ՎԱՃԱՌԱՍԵՂԱՆԻ ՄՈՏ
+item_quantity_pay_three_taps	Ապրանք, քանակ, վճարում՝ երեք հպում։
+upi_qr_ready	UPI QR-ը պատրաստ է
+example_bill	Հաշվի օրինակ
+search_by_name_or_short	Որոնում անունով կամ կարճ կոդով
+type_atta_at5_or_an	Մուտքագրեք atta, AT5 կամ այլընտրանքային անուն՝ տողը կհայտնվի հաշվում։
+kg_g_pc_l_ml	կգ, գ, հատ, լ, մլ
+quantity_in_the_unit_the	Քանակը՝ փաթեթի միավորով. գինն ինքը կհաշվվի։
+cash_upi_or_split	Կանխիկ, UPI կամ բաժանված
+settle_on_the_counter_the	Հաշվարկեք վաճառասեղանի մոտ. օրվա մատյանը գրանցում է վճարման եղանակը։
+n_3_khata	3 · ԱՊԱՌԻԿՆԵՐԻ ՄԱՏՅԱՆ
+credit_without_a_crm_put	Ապառիկ առանց CRM-ի՝ գրեք նրանց ապառիկների մատյանում։
+ramesh_customer	Ramesh · Հաճախորդ
+due_from_earlier	Նախկին պարտք
+today_s_sale_due	+ այսօրվա վաճառք (պարտք)
+balance	Մնացորդ
+settle_later_in_parties_part	Մարեք ավելի ուշ «Գործընկերներ»-ում՝ մասամբ կանխիկ, մասամբ UPI, և փակեք տողը։
+due_on_the_bill	Պարտք հաշվում
+what_s_left_goes_on	Մնացածը գնում է հաճախորդի ապառիկների մատյան՝ առանց առանձին հաշվապահական հավելվածի։
+one_party_two_roles	Մեկ գործընկեր, երկու դեր
+customer_ar_and_supplier_ap	Հաճախորդների պարտքերը ձեզ և ձեր պարտքերը մատակարարներին նույն գործընկերների մատյանում են։
+who_when_how_much	Ով, երբ, որքան
+every_credit_and_settlement_stays	Յուրաքանչյուր ապառիկ և մարում մնում է օրվա մատյանում։
+n_4_buy_stock	4 · ԳՆՈՒՄ ԵՎ ՊԱՇԱՐ
+buy_from_the_wholesaler_stock	Գնեք մեծածախ վաճառողից՝ պաշարը և ում պարտք եք, թարմացվում են միասին։
+purchase_sharma_wholesale	Գնում · Sharma Wholesale
+stock_50_kg_ap_7	Պաշար +50 kg · պարտք ₹ 7 200
+stock_12_l_ap_1	Պաշար +12 L · պարտք ₹ 1 560
+resale_stock_not_kitchen_raw	Վերավաճառքի պաշար, ոչ թե խոհանոցի հումք։ Խմբաքանակը և պիտանելիության ժամկետը գնման ժամանակ ընտրովի են։
+buy_creates_stock	Գնումը ստեղծում է պաշար
+receive_the_goods_the_catalogue	Ընդունեք ապրանքը. քանակը կատալոգում աճում է։
+who_we_owe	Ում պարտք ենք
+supplier_balance_sits_on_the	Մատակարարի մնացորդը նույն գործընկերոջ մոտ է, ինչ հաճախորդի ապառիկների մատյանը։
+low_stock_at_a_glance	Սակավ պաշար մեկ հայացքով
+inventory_shows_what_is_running	Պաշարը ցույց է տալիս, թե ինչն է վերջանում մինչև հաջորդ եռուզեռը։
+n_5_day_book	5 · ՕՐՎԱ ՄԱՏՅԱՆ
+cash_vs_upi_counted_and	Կանխիկ և UPI՝ առանձին հաշված, և տարբերությունը՝ անվանված։
+today_s_drawer	Այսօրվա դրամարկղ
+opening_float	Սկզբնական գումար
+cash_sales	+ կանխիկ վաճառք
+upi_sales	+ UPI վաճառք
+cash_paid_out	− տրված կանխիկ
+expected_cash	Սպասվող կանխիկ
+counted	Հաշվված է
+short	Պակասորդ
+tenders_stay_separate	Վճարման եղանակները մնում են առանձին
+cash_and_upi_never_mix	Կանխիկը և UPI-ն երբեք չեն խառնվում մեկ անհասկանալի ընդհանուր գումարի մեջ։
+shift_close	Հերթափոխի փակում
+close_the_shift_print_the	Փակեք հերթափոխը, տպեք կտրոնը, սկսեք հաջորդը մաքուր։
+gst_facing_bills	GST-ով հաշիվներ
+tax_invoice_or_cash_memo	Հարկային հաշիվ-ապրանքագիր կամ կանխիկ կտրոն՝ օրվա հաշվետվությունը ներառում է երկուսն էլ։
+books_sell_buy_items_four	Օրվա մատյան · Վաճառել · Գնում · Ապրանքներ՝ չորս էկրան և ոչ մի ռեստորանային սրահ։
+n_6_internet_down	6 · ԻՆՏԵՐՆԵ՞ՏԸ ԱՆՋԱՏՎԵԼ Է
+the_internet_drops_the_counter	Ինտերնետն անջատվում է։ Վաճառասեղանը շարունակում է վաճառել։
+router_no_internet	Երթուղիչ՝ ինտերնետ չկա
+main_counter_selling_and_settling	Գլխավոր վաճառասեղան՝ վաճառում և հաշվարկում է
+second_till_joined_on_your	Երկրորդ դրամարկղ՝ միացված ձեր սեփական Wi-Fi-ին
+books_live_on_the_shop	Հաշվառումը պահվում է խանութի սարքերում
+when_the_internet_drops_mid	Երբ եռուզեռի մեջտեղում ինտերնետն անջատվում է, վաճառասեղանի մոտ ոչինչ դրան չի սպասում։
+one_server_lan_clients	Մեկ սերվեր, LAN հաճախորդներ
+extra_tills_share_the_same	Լրացուցիչ դրամարկղերը կիսում են նույն հաշվառումը խանութի ցանցով։
+n_7_free_forever_locally	7 · ՏԵՂԱՅԻՆ ՕԳՏԱԳՈՐԾՄԱՆ ՀԱՄԱՐ ԸՆԴՄԻՇՏ ԱՆՎՃԱՐ
+free_forever_on_your_devices	Ընդմիշտ անվճար ձեր սարքերում։
+no_per_bill_charge	Վճար չկա ըստ հաշվի
+no_fee_per_sale_item	Տեղային տեղադրման դեպքում վճար չկա ըստ վաճառքի, ապրանքի, դրամարկղի կամ աշխատակցի PIN-ի։
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Նույն Kirano-ն վաճառասեղանի ետևի հեռախոսում և համակարգչային դրամարկղում։
+optional_kumkaj_cloud	Ընտրովի Kumkaj Cloud
+yearly_steady_6k_swift_12k	Տարեկան՝ Steady ₹6k · Swift ₹14k · Priority ₹28k առանց հարկի (կամ անհատական առաջարկ)։ Գնեք /shop-ում։
+n_8_start	8 · ՍԿԻԶԲ
+put_kirano_on_the_counter	Տեղադրեք Kirano-ն վաճառասեղանին։
+download_free_or_whatsapp_for	Ներբեռնեք անվճար կամ գրեք WhatsApp-ով՝ ձեր խանութի տեսակի և քաղաքի համար ցուցադրում ստանալու համար։
+privacy	Գաղտնիություն
+terms	Պայմաններ
+cancellation	Չեղարկում
+cloud_shop	Ամպային խանութ
+account	Հաշիվ
+chapter_counter_sell	Վաճառք վաճառասեղանի մոտ
+chapter_khata	Ապառիկների մատյան
+chapter_buy_stock	Գնում և պաշար
+chapter_day_book	Օրվա մատյան
+chapter_extra_till	Լրացուցիչ դրամարկղ
+chapter_offline	Անցանց
+chapter_start	Սկիզբ
+bill_selling	Վաճառվում է
+bill_settle	Հաշվարկել
+bill_paid	Վճարված
+bill_next_item	Հպեք՝ հաջորդ ապրանքն ավելացնելու համար
+bill_settle_hint	Հպեք՝ հաշվարկելու համար՝ կանխիկ կամ UPI
+bill_cash_return	Կանխիկ ₹ 600 · մանր ₹ 15
+bill_paid_line	Վճարված է · օրվա մատյանը թարմացվեց
+lan_eyebrow	6 · ԼՐԱՑՈՒՑԻՉ ԴՐԱՄԱՐԿՂ
+lan_title	Եվս մեկ դրամարկղ խանութի Wi-Fi-ով։
+cta_installers_note	Տեղադրիչները կհայտնվեն այստեղ, երբ յուրաքանչյուրն անցնի մաքուր համակարգչի վրա տեղադրման ստուգումը։ Մինչ այդ ցուցադրում խնդրեք WhatsApp-ով։
+cta_whatsapp_soon	WhatsApp-ի ցուցադրման գիծը շուտով կբացվի։ Ձեր հաղորդագրությունը կլինի՝ «{message}»։
+acct_page_title	Հաշիվ — Kirano
+acct_lede	Մեկ հաշիվ կայքի և հավելվածների համար՝ նույն ձևը, լինեք նոր, թե վերադարձող։
+acct_email	Էլ. փոստ
+acct_name_optional	Անուն (ըստ ցանկության)
+acct_password	Գաղտնաբառ
+acct_continue	Շարունակել
+acct_forgot	Մոռացե՞լ եք գաղտնաբառը
+acct_reset_hint	Վերականգնման հղումը կուղարկենք էլ. փոստով։ Օգտագործեք նույն հասցեն, որով գրանցվել եք։
+acct_send_reset	Ուղարկել վերականգնման հղումը
+acct_cancel	Չեղարկել
+acct_or_continue	կամ շարունակել
+acct_phone	Հեռախոս
+acct_mobile	Բջջային համար
+acct_send_sms	Ուղարկել SMS կոդը
+acct_sms_code	SMS կոդ
+acct_sms_expired	SMS նստաշրջանը ավարտվել է — խնդրեք նոր կոդ։
+acct_auth_timeout	Չհաջողվեց կապ հաստատել մուտքի ծառայությունների հետ։ Ստուգեք ինտերնետային կապը և թարմացրեք էջը։
+acct_confirm_code	Հաստատել կոդը
+acct_signed_in	Մուտք եք գործել
+acct_signed_in_as	Մուտք եք գործել որպես
+acct_status	Կարգավիճակ
+acct_sign_in_methods	Մուտքի եղանակներ
+acct_cloud_username	Ամպի օգտանուն
+acct_plan	Պլան
+acct_resend_verify	Կրկին ուղարկել հաստատման նամակը
+acct_sign_out	Ելք
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Ընթացիկ գաղտնաբառ
+acct_email_for_password	Էլ. փոստ գաղտնաբառով մուտքի համար
+acct_new_password	Նոր գաղտնաբառ
+acct_confirm_new_password	Հաստատել նոր գաղտնաբառը
+acct_add_way	Ավելացնել մուտքի այլ եղանակ
+acct_link_hint	Կապեք եղանակները նույն հաշվին, որպեսզի կարողանաք վերականգնել մուտքը, եթե մեկը չաշխատի։
+acct_link_google	Կապել Google-ը
+acct_link_microsoft	Կապել Microsoft-ը
+acct_link_github	Կապել GitHub-ը
+acct_link_phone	Կապել հեռախոսը
+acct_send_sms_link	Ուղարկել SMS կապելու համար
+acct_confirm_link_phone	Հաստատել և կապել հեռախոսը
+shop_page_title	Խանութ — Kirano
+shop_lede	Տարեկան ամպային պլաններ՝ հարկն ավելանում է վճարման պահին։ Ամբողջական Kirano հավելվածը ձեր սարքերում մնում է ընդմիշտ անվճար, առանց գովազդի։
+shop_cart	Զամբյուղ
+shop_cart_empty_hint	Ձեր զամբյուղը դատարկ է։ Ավելացրեք Steady, Swift կամ Priority։
+shop_checkout	Վճարում
+shop_clear	Մաքրել
+shop_checkout_hint	Վճարման ժամանակ նախ մուտք եք գործում ձեր հաշվի էջում, ապա սկսվում է վճարումը։
+acct_billing_hint	Տարեկան պլաններ՝ հարկն ավելացնում է վճարային համակարգը վճարման պահին։ Տեղային օգտագործումը մնում է ընդմիշտ անվճար։ Անհատական պլանը գնային առաջարկ է (կարող է լինել Steady-ից ցածր կամ Priority-ից բարձր)։
+shop_cloud_plans	Ամպային պլաններ
+acct_federated	Մուտք այլ հաշվով
+acct_err_invalid_email	Մուտքագրեք վավեր էլ. փոստի հասցե։
+acct_err_weak_password	Օգտագործեք առնվազն 6 նիշից բաղկացած գաղտնաբառ։
+acct_err_wrong_password	Սխալ գաղտնաբառ։
+acct_err_invalid_credential	Էլ. փոստը կամ գաղտնաբառը սխալ է։
+acct_err_popup_closed	Մուտքի պատուհանը փակվեց։
+acct_err_popup_cancelled	Մուտքը չեղարկվեց։
+acct_err_unauthorized_domain	Այս տիրույթը թույլատրված չէ Firebase Auth-ի համար։
+acct_err_method_disabled	Մուտքի այդ եղանակը դեռ միացված չէ։
+acct_err_too_many	Չափազանց շատ փորձեր։ Փորձեք ավելի ուշ։
+acct_err_phone_format	Օգտագործեք հեռախոսի ամբողջական համարը՝ երկրի կոդով (օրինակ՝ +91…)։
+acct_err_sms_code	SMS կոդը սխալ է կամ ժամկետանց։
+acct_err_no_account	Այդ էլ. փոստով հաշիվ չկա։ Շարունակեք՝ նորը ստեղծելու համար, կամ օգտագործեք այլ եղանակ։
+acct_err_recent_login	Անվտանգության համար կրկին մուտք գործեք, ապա նորից փորձեք այս փոփոխությունը։
+acct_err_credential_in_use	Մուտքի այդ եղանակն արդեն օգտագործվում է այլ հաշվի կողմից։
+acct_err_email_in_use	Այդ էլ. փոստն արդեն օգտագործվում է այլ հաշվի կողմից։
+acct_err_already_linked	Այդ եղանակն արդեն կապված է այս հաշվին։
+acct_err_exists_other_method	Այս էլ. փոստով արդեն կա հաշիվ, որն օգտագործում է մուտքի այլ եղանակ։ Նախ մուտք գործեք այդ եղանակով, ապա կապեք սա ձեր հաշվի էջից։
+acct_err_generic	Ինչ-որ բան սխալ ընթացավ։
+acct_method_password	Էլ. փոստ և գաղտնաբառ
+acct_pw_hint_change	Փոխեք ձեր գաղտնաբառը։ Կհաստատեք ընթացիկով։
+acct_pw_hint_add	Ավելացրեք գաղտնաբառ, որպեսզի կարողանաք մուտք գործել նաև էլ. փոստով (օգտակար է, եթե մատակարարն անհասանելի է)։
+acct_pw_change	Փոխել գաղտնաբառը
+acct_pw_add	Ավելացնել գաղտնաբառ
+acct_billing_off	Ամպային API-ում վճարումները դեռ միացված չեն։
+price_quote	Գնային առաջարկ
+price_per_year	₹{amount}/տարի առանց հարկի
+acct_pay_received	Վճարումը ստացվեց՝ ձեր պլանը թարմացվում է…
+acct_pay_declined	Վճարումը մերժվեց կամ ձախողվեց
+acct_pay_failed_detail	{detail}։ Ձեր պլանը չի փոխվել։
+acct_checkout_closed	Վճարումը փակվեց՝ ոչ մի վճարում չի ավարտվել։ Ձեր պլանը չի փոխվել։
+acct_checkout_failed	Վճարումը ձախողվեց
+acct_pay_with	Վճարել {provider}-ով
+acct_plan_until	{plan} · մինչև {date}
+acct_unavailable	Անհասանելի է
+acct_continue_hint	Շարունակեք էլ. փոստով, մատակարարով կամ հեռախոսով։
+acct_signed_in_fallback	(մուտք եք գործել)
+acct_email_verified	Էլ. փոստը հաստատված է
+acct_email_unverified	Էլ. փոստը դեռ հաստատված չէ՝ ստուգեք մուտքային արկղը
+acct_signed_in_phone	Մուտք եք գործել հեռախոսով
+acct_none_listed	Դեռ ոչինչ չկա
+acct_signed_in_status	Դուք մուտք եք գործել։
+acct_created	Հաշիվը ստեղծված է։ Ստուգեք ձեր էլ. փոստը՝ հաստատելու համար, երբ հնարավորություն ունենաք։
+acct_reset_sent	Եթե այդ էլ. փոստով հաշիվ կա, վերականգնման հղումն արդեն ճանապարհին է։ Ստուգեք մուտքային արկղը։
+acct_another_method	այլ եղանակ
+acct_exists_via	{email}-ի հաշիվն արդեն կա {method}-ով։ Նախ մուտք գործեք այդ ճանապարհով, ապա կապեք այս մատակարարը ձեր հաշվի էջից։
+acct_enter_current_pw	Մուտքագրեք ընթացիկ գաղտնաբառը։
+acct_relogin_retry	Դուրս եկեք և կրկին մուտք գործեք, ապա նորից փորձեք։
+acct_pw_mismatch	Նոր գաղտնաբառը և հաստատումը չեն համընկնում։
+acct_pw_updated	Գաղտնաբառը թարմացվեց։
+acct_enter_email_pw	Մուտքագրեք էլ. փոստը գաղտնաբառով մուտքի համար։
+acct_pw_added	Գաղտնաբառն ավելացվեց։ Այժմ կարող եք մուտք գործել նաև էլ. փոստով։
+acct_method_linked	Մուտքի եղանակը կապվեց։
+acct_phone_linked	Հեռախոսը կապվեց այս հաշվին։
+acct_verify_sent	Հաստատման նամակն ուղարկվեց՝ ստուգեք մուտքային արկղը։
+shop_pricing_soon	Գները՝ շուտով
+shop_request_quote	Խնդրել գնային առաջարկ
+shop_add_to_cart	Ավելացնել զամբյուղ
+shop_notify_later	Տեղեկացնել ավելի ուշ
+shop_included	Ներառված է
+shop_in_cart	{plan}-ը ձեր զամբյուղում է։
+shop_remove	Հեռացնել
+shop_cart_is_empty	Զամբյուղը դատարկ է։
+shop_prices_unpublished	Այս ապրանքի ինքնասպասարկման գները դեռ հրապարակված չեն։ Խնդրեք անհատական առաջարկ կամ այցելեք ավելի ուշ։
+shop_cart_cleared	Զամբյուղը մաքրվեց։
+plan_free_title	Ընդմիշտ անվճար
+plan_free_blurb	Ամբողջական տեղային արտադրանք ձեր սարքերում։ Առանց ամպային վճարի։
+plan_steady_blurb	Կենդանի ամպ · 10 GB · ցածր թողունակություն
+plan_swift_blurb	Կենդանի ամպ · 25 GB · միջին թողունակություն
+plan_priority_blurb	Կենդանի ամպ · 50 GB · ամենաբարձր ստանդարտ թողունակություն
+plan_custom_title	Անհատական
+plan_custom_blurb	Համաձայնեցված քվոտա և թողունակություն։ Առաջարկը կարող է լինել Steady-ից ցածր կամ Priority-ից բարձր։
+boot_reload	Վերաբեռնել
+lang_search_placeholder	Որոնել {n} լեզուների մեջ…
+lang_search_label	Լեզուների որոնում
+lang_no_match	Համապատասխանություն չկա

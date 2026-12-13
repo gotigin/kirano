@@ -1,0 +1,235 @@
+# Kyrgyz — Кыргызча (ky). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Мисал
+download_free	Акысыз жүктөп алуу
+whatsapp_for_a_demo	Демо үчүн WhatsApp'ка жазыңыз
+free_on_android_windows_and	Android, Windows жана Linux'та акысыз.
+the_grocery_counter	азык-түлүк кассасы
+busy_counter	Кызуу касса
+kirano_the_grocery_counter	KIRANO · АЗЫК-ТҮЛҮК КАССАСЫ
+busy_counter_no_internet_still	Кызуу касса. Интернет жок. Соода жүрүп жатат.
+sell_khata_stock_and_the	Сатуу, карыз дептери, кор жана күн китеби — өз түзмөктөрүңүздө. Китептер · Сатуу · Сатып алуу · Товарлар. Зал жок, ашкана жок, стол жок.
+tap_the_bill_to_walk	Касса сатуусун көзөмөлдөө үчүн чекти басыңыз
+cash_memo	Накталай чек
+ready	Даяр
+total	Бардыгы
+tap_to_add_the_first	Биринчи товарды кошуу үчүн басыңыз
+example_grocery_lines_not_a	Азык-түлүк саптарынын үлгүсү, чыныгы касса эмес. Kirano ошол эле жол менен жүрөт: сатуу → эсептешүү → күн китеби.
+n_2_counter_sell	2 · КАССАДА САТУУ
+item_quantity_pay_three_taps	Товар, саны, төлөм — үч басуу.
+upi_qr_ready	UPI QR даяр
+example_bill	Үлгү чек
+search_by_name_or_short	Аты же кыска коду боюнча издөө
+type_atta_at5_or_an	atta, AT5 же лакап атты териңиз — сап чекке түшөт.
+kg_g_pc_l_ml	кг, г, даана, л, мл
+quantity_in_the_unit_the	Таңгак колдонгон бирдиктеги саны; баа ошого жараша.
+cash_upi_or_split	Накталай, UPI же бөлүнгөн
+settle_on_the_counter_the	Кассада эсептешиңиз; күн китеби төлөм ыкмасын жазат.
+n_3_khata	3 · КАРЫЗ ДЕПТЕРИ
+credit_without_a_crm_put	CRM'сиз насыя — алардын карыз дептерине жазыңыз.
+ramesh_customer	Рамеш · Кардар
+due_from_earlier	Мурунку карыз
+today_s_sale_due	+ бүгүнкү сатуу (карыз)
+balance	Калдык
+settle_later_in_parties_part	Кийин Тараптарда жабыңыз — бир бөлүгүн накталай, бир бөлүгүн UPI менен, сапты тазалаңыз.
+due_on_the_bill	Чектеги карыз
+what_s_left_goes_on	Калганы кардардын карыз дептерине кетет — өзүнчө бухгалтердик тиркеме керек эмес.
+one_party_two_roles	Бир тарап, эки роль
+customer_ar_and_supplier_ap	Кардардын дебитордук жана жабдуучунун кредитордук карызы бир тараптар китебин бөлүшөт.
+who_when_how_much	Ким, качан, канча
+every_credit_and_settlement_stays	Ар бир насыя жана жабуу күн китебинде калат.
+n_4_buy_stock	4 · САТЫП АЛУУ ЖАНА КОР
+buy_from_the_wholesaler_stock	Дүң соодагерден сатып алыңыз — кор жана кимге карыз экениңиз бирге жаңыланат.
+purchase_sharma_wholesale	Сатып алуу · Sharma Дүң соода
+stock_50_kg_ap_7	Кор +50 kg · Карыз ₹ 7,200
+stock_12_l_ap_1	Кор +12 L · Карыз ₹ 1,560
+resale_stock_not_kitchen_raw	Кайра сатуучу кор — ашкана чийки заты эмес. Сатып алууда партия жана жарактуулук мөөнөтү милдеттүү эмес.
+buy_creates_stock	Сатып алуу кор түзөт
+receive_the_goods_the_catalogue	Товарды кабыл алыңыз; каталогдогу саны көбөйөт.
+who_we_owe	Кимге карызбыз
+supplier_balance_sits_on_the	Жабдуучунун калдыгы кардардын карыз дептери менен бир тарапта турат.
+low_stock_at_a_glance	Азайган кор бир караганда
+inventory_shows_what_is_running	Кор кийинки кызуу маалга чейин эмне түгөнүп жатканын көрсөтөт.
+n_5_day_book	5 · КҮН КИТЕБИ
+cash_vs_upi_counted_and	Накталай жана UPI өзүнчө саналат — айырмасы аты менен көрсөтүлөт.
+today_s_drawer	Бүгүнкү касса
+opening_float	Ачылыш калдыгы
+cash_sales	+ накталай сатуу
+upi_sales	+ UPI сатуу
+cash_paid_out	− берилген накталай
+expected_cash	Күтүлгөн накталай
+counted	Саналды
+short	Кем
+tenders_stay_separate	Төлөм ыкмалары өзүнчө
+cash_and_upi_never_mix	Накталай менен UPI эч качан бир табышмактуу суммага аралашпайт.
+shift_close	Нөөмөттү жабуу
+close_the_shift_print_the	Нөөмөттү жаап, чекти басып чыгарып, кийинкисин таза баштаңыз.
+gst_facing_bills	GST'ге ылайык эсептер
+tax_invoice_or_cash_memo	Салык эсеп-фактурасы же накталай чек — күндүк отчетто экөө тең бар.
+books_sell_buy_items_four	Китептер · Сатуу · Сатып алуу · Товарлар — төрт экран, ресторан залы жок.
+n_6_internet_down	6 · ИНТЕРНЕТ ӨЧТҮБҮ?
+the_internet_drops_the_counter	Интернет үзүлөт. Касса сатууну улантат.
+router_no_internet	Роутер: интернет жок
+main_counter_selling_and_settling	Негизги касса: сатып, эсептешип жатат
+second_till_joined_on_your	Экинчи касса: өз Wi-Fi тармагыңызга туташкан
+books_live_on_the_shop	Китептер дүкөндүн түзмөктөрүндө
+when_the_internet_drops_mid	Кызуу маалдын ортосунда интернет үзүлсө, кассада эч нерсе аны күтпөйт.
+one_server_lan_clients	Бир сервер, LAN кардарлары
+extra_tills_share_the_same	Кошумча кассалар дүкөн тармагы аркылуу бир эле китептерди бөлүшөт.
+n_7_free_forever_locally	7 · ЖЕРГИЛИКТҮҮ ТҮБӨЛҮК АКЫСЫЗ
+free_forever_on_your_devices	Түзмөктөрүңүздө түбөлүк акысыз.
+no_per_bill_charge	Чек үчүн акы жок
+no_fee_per_sale_item	Жергиликтүү орнотууда сатуу, товар, касса же кызматкердин PIN'и үчүн акы жок.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Кассанын артындагы телефондо да, үстөл кассасында да ошол эле Kirano.
+optional_kumkaj_cloud	Милдеттүү эмес Kumkaj Cloud
+yearly_steady_6k_swift_12k	Жылдык Steady ₹6k · Swift ₹14k · Priority ₹28k, салыксыз (же жеке сунуш). /shop'тон сатып алыңыз.
+n_8_start	8 · БАШТАҢЫЗ
+put_kirano_on_the_counter	Kirano'ну кассага коюңуз.
+download_free_or_whatsapp_for	Акысыз жүктөп алыңыз же дүкөн түрүңүз жана шаарыңыз менен таанышуу үчүн WhatsApp'ка жазыңыз.
+privacy	Купуялык
+terms	Шарттар
+cancellation	Жокко чыгаруу
+cloud_shop	Булут дүкөнү
+account	Аккаунт
+chapter_counter_sell	Кассада сатуу
+chapter_khata	Карыз дептери
+chapter_buy_stock	Сатып алуу жана кор
+chapter_day_book	Күн китеби
+chapter_extra_till	Кошумча касса
+chapter_offline	Офлайн
+chapter_start	Баштоо
+bill_selling	Сатылууда
+bill_settle	Эсептешүү
+bill_paid	Төлөндү
+bill_next_item	Кийинки товарды кошуу үчүн басыңыз
+bill_settle_hint	Эсептешүү үчүн басыңыз — накталай же UPI
+bill_cash_return	Накталай ₹ 600 · кайтаруу ₹ 15
+bill_paid_line	Төлөндү · күн китеби жаңыртылды
+lan_eyebrow	6 · КОШУМЧА КАССА
+lan_title	Дүкөндүн Wi-Fi тармагындагы дагы бир касса.
+cta_installers_note	Орноткучтар ар бири таза компьютерде орнотуу текшерүүсүнөн өткөндө ушул жерге жайгаштырылат. Ага чейин WhatsApp'та демо сураңыз.
+cta_whatsapp_soon	WhatsApp демо линиясы жакында ачылат. Билдирүүңүз мындай болот: «{message}».
+acct_page_title	Аккаунт — Kirano
+acct_lede	Сайт жана тиркемелер үчүн бир аккаунт — жаңы болсоңуз да, кайра келсеңиз да бирдей форма.
+acct_email	Электрондук почта
+acct_name_optional	Аты (милдеттүү эмес)
+acct_password	Сырсөз
+acct_continue	Улантуу
+acct_forgot	Сырсөздү унуттуңузбу?
+acct_reset_hint	Калыбына келтирүү шилтемесин электрондук почтага жөнөтөбүз. Катталган дарегиңизди колдонуңуз.
+acct_send_reset	Калыбына келтирүү шилтемесин жөнөтүү
+acct_cancel	Жокко чыгаруу
+acct_or_continue	же муну менен улантыңыз
+acct_phone	Телефон
+acct_mobile	Мобилдик номер
+acct_send_sms	SMS кодун жөнөтүү
+acct_sms_code	SMS коду
+acct_sms_expired	SMS сеансынын мөөнөтү бүттү — жаңы код сураңыз.
+acct_auth_timeout	Кирүү кызматтарына туташуу мүмкүн болбоду. Интернет байланышын текшерип, баракты жаңылаңыз.
+acct_confirm_code	Кодду ырастоо
+acct_signed_in	Кирди
+acct_signed_in_as	Кирген аккаунт
+acct_status	Абалы
+acct_sign_in_methods	Кирүү ыкмалары
+acct_cloud_username	Булуттагы колдонуучу аты
+acct_plan	Тариф
+acct_resend_verify	Ырастоо катын кайра жөнөтүү
+acct_sign_out	Чыгуу
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Учурдагы сырсөз
+acct_email_for_password	Сырсөз менен кирүү үчүн почта
+acct_new_password	Жаңы сырсөз
+acct_confirm_new_password	Жаңы сырсөздү ырастаңыз
+acct_add_way	Кирүүнүн башка ыкмасын кошуу
+acct_link_hint	Бирөө иштебей калса, кирүүнү калыбына келтирүү үчүн ыкмаларды бир аккаунтка байланыштырыңыз.
+acct_link_google	Google байланыштыруу
+acct_link_microsoft	Microsoft байланыштыруу
+acct_link_github	GitHub байланыштыруу
+acct_link_phone	Телефонду байланыштыруу
+acct_send_sms_link	Байланыштыруу үчүн SMS жөнөтүү
+acct_confirm_link_phone	Ырастап, телефонду байланыштыруу
+shop_page_title	Дүкөн — Kirano
+shop_lede	Жылдык булут тарифтери — салык төлөөдө кошулат. Өз түзмөктөрүңүздөгү толук Kirano тиркемеси түбөлүк акысыз жана жарнамасыз.
+shop_cart	Себет
+shop_cart_empty_hint	Себетиңиз бош. Steady, Swift же Priority кошуңуз.
+shop_checkout	Төлөө
+shop_clear	Тазалоо
+shop_checkout_hint	Төлөө адегенде сизди Аккаунтка киргизет, андан кийин төлөмдү баштайт.
+acct_billing_hint	Жылдык тарифтер — салыкты төлөөдө төлөм шлюзу кошот. Жергиликтүү колдонуу түбөлүк акысыз. Жеке тариф — баа сунушу (Steady'ден төмөн же Priority'ден жогору болушу мүмкүн).
+shop_cloud_plans	Булут тарифтери
+acct_federated	Бириккен кирүү
+acct_err_invalid_email	Туура электрондук почта дарегин киргизиңиз.
+acct_err_weak_password	Кеминде 6 белгиден турган сырсөз колдонуңуз.
+acct_err_wrong_password	Сырсөз туура эмес.
+acct_err_invalid_credential	Электрондук почта же сырсөз туура эмес.
+acct_err_popup_closed	Кирүү терезеси жабылды.
+acct_err_popup_cancelled	Кирүү жокко чыгарылды.
+acct_err_unauthorized_domain	Бул доменге Firebase Auth уруксат берген эмес.
+acct_err_method_disabled	Бул кирүү ыкмасы азырынча күйгүзүлгөн эмес.
+acct_err_too_many	Аракеттер өтө көп. Кийинчерээк кайталаңыз.
+acct_err_phone_format	Өлкө коду менен толук телефон номерин колдонуңуз (мис. +91…).
+acct_err_sms_code	Бул SMS коду туура эмес же мөөнөтү өткөн.
+acct_err_no_account	Бул почта менен аккаунт жок. Түзүү үчүн улантыңыз же башка ыкманы колдонуңуз.
+acct_err_recent_login	Коопсуздук үчүн кайра кирип, бул өзгөртүүнү кайталаңыз.
+acct_err_credential_in_use	Бул кирүү ыкмасын башка аккаунт колдонуп жатат.
+acct_err_email_in_use	Бул электрондук почтаны башка аккаунт колдонуп жатат.
+acct_err_already_linked	Бул ыкма бул аккаунтка мурунтан эле байланган.
+acct_err_exists_other_method	Бул почта менен башка кирүү ыкмасын колдонгон аккаунт бар. Адегенде ошол ыкма менен кирип, андан кийин муну аккаунт барагыңыздан байланыштырыңыз.
+acct_err_generic	Бир нерсе туура эмес болду.
+acct_method_password	Электрондук почта жана сырсөз
+acct_pw_hint_change	Сырсөзүңүздү өзгөртүңүз. Учурдагы сырсөз менен ырастайсыз.
+acct_pw_hint_add	Электрондук почта менен да кире алыш үчүн сырсөз кошуңуз (провайдер жеткиликсиз болгондо пайдалуу).
+acct_pw_change	Сырсөздү өзгөртүү
+acct_pw_add	Сырсөз кошуу
+acct_billing_off	Булут API'синде төлөм системасы азырынча күйгүзүлгөн эмес.
+price_quote	Баа сунушу
+price_per_year	₹{amount}/жыл, салыксыз
+acct_pay_received	Төлөм алынды — тарифиңиз жаңыланууда…
+acct_pay_declined	Төлөм четке кагылды же ишке ашкан жок
+acct_pay_failed_detail	{detail}. Тарифиңиз өзгөргөн жок.
+acct_checkout_closed	Төлөө терезеси жабылды — төлөм аякталган жок. Тарифиңиз өзгөрүүсүз.
+acct_checkout_failed	Төлөө ишке ашкан жок
+acct_pay_with	{provider} аркылуу төлөө
+acct_plan_until	{plan} · {date} чейин
+acct_unavailable	Жеткиликсиз
+acct_continue_hint	Электрондук почта, провайдер же телефон менен улантыңыз.
+acct_signed_in_fallback	(кирди)
+acct_email_verified	Почта ырасталды
+acct_email_unverified	Почта азырынча ырасталган эмес — кирүүчү кутуну текшериңиз
+acct_signed_in_phone	Телефон менен кирди
+acct_none_listed	Азырынча эч нерсе жок
+acct_signed_in_status	Сиз кирдиңиз.
+acct_created	Аккаунт түзүлдү. Мүмкүнчүлүгүңүз болгондо ырастоо үчүн почтаңызды текшериңиз.
+acct_reset_sent	Бул почтага аккаунт болсо, калыбына келтирүү шилтемеси жолдо. Кирүүчү кутуну текшериңиз.
+acct_another_method	башка ыкма
+acct_exists_via	{email} үчүн аккаунт {method} аркылуу мурунтан бар. Адегенде ошол жол менен кирип, андан кийин бул провайдерди аккаунт барагыңыздан байланыштырыңыз.
+acct_enter_current_pw	Учурдагы сырсөздү киргизиңиз.
+acct_relogin_retry	Чыгып, кайра кириңиз, андан кийин кайталаңыз.
+acct_pw_mismatch	Жаңы сырсөз менен ырастоо дал келбейт.
+acct_pw_updated	Сырсөз жаңыртылды.
+acct_enter_email_pw	Сырсөз менен кирүүдө колдонула турган почтаны киргизиңиз.
+acct_pw_added	Сырсөз кошулду. Эми почта менен да кире аласыз.
+acct_method_linked	Кирүү ыкмасы байланыштырылды.
+acct_phone_linked	Телефон бул аккаунтка байланыштырылды.
+acct_verify_sent	Ырастоо каты жөнөтүлдү — кирүүчү кутуну текшериңиз.
+shop_pricing_soon	Баалар жакында
+shop_request_quote	Баа сунушун суроо
+shop_add_to_cart	Себетке кошуу
+shop_notify_later	Кийинчерээк кабарлаңыз
+shop_included	Кирет
+shop_in_cart	{plan} себетиңизде.
+shop_remove	Өчүрүү
+shop_cart_is_empty	Себет бош.
+shop_prices_unpublished	Бул продукт үчүн өз алдынча сатып алуу баалары азырынча жарыяланган эмес. Жеке баа сунушун сураңыз же кийинчерээк кайра караңыз.
+shop_cart_cleared	Себет тазаланды.
+plan_free_title	Түбөлүк акысыз
+plan_free_blurb	Түзмөктөрүңүздөгү толук жергиликтүү продукт. Булут акысы жок.
+plan_steady_blurb	Түз булут · 10 GB · төмөн өткөрүү жөндөмү
+plan_swift_blurb	Түз булут · 25 GB · орточо өткөрүү жөндөмү
+plan_priority_blurb	Түз булут · 50 GB · эң жогорку стандарттык өткөрүү жөндөмү
+plan_custom_title	Жеке
+plan_custom_blurb	Макулдашылган квота жана өткөрүү жөндөмү. Сунуш Steady'ден төмөн же Priority'ден жогору болушу мүмкүн.
+boot_reload	Кайра жүктөө
+lang_search_placeholder	{n} тилден издөө…
+lang_search_label	Тилдерди издөө
+lang_no_match	Туура келген натыйжа жок

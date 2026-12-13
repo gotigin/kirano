@@ -1,0 +1,235 @@
+# Tajik — Тоҷикӣ (tg). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Намуна
+download_free	Ройгон боргирӣ кунед
+whatsapp_for_a_demo	Барои намоиш ба WhatsApp нависед
+free_on_android_windows_and	Дар Android, Windows ва Linux ройгон.
+the_grocery_counter	кассаи хӯрокворӣ
+busy_counter	Кассаи серкор
+kirano_the_grocery_counter	KIRANO · КАССАИ ХӮРОКВОРӢ
+busy_counter_no_internet_still	Кассаи серкор. Интернет нест. Фурӯш идома дорад.
+sell_khata_stock_and_the	Фурӯш, дафтари қарз, захира ва дафтари рӯз — дар дастгоҳҳои худи шумо. Дафтарҳо · Фурӯш · Харид · Молҳо. На толор, на ошхона, на миз.
+tap_the_bill_to_walk	Барои дидани фурӯши касса ҳисобро пахш кунед
+cash_memo	Чеки нақд
+ready	Тайёр
+total	Ҷамъ
+tap_to_add_the_first	Барои илова кардани моли аввал пахш кунед
+example_grocery_lines_not_a	Сатрҳои намунавии хӯрокворӣ, на кассаи воқеӣ. Kirano ҳамон роҳро меравад: фурӯш → ҳисоббаробарӣ → дафтари рӯз.
+n_2_counter_sell	2 · ФУРӮШ ДАР КАССА
+item_quantity_pay_three_taps	Мол, миқдор, пардохт — се пахш.
+upi_qr_ready	UPI QR тайёр
+example_bill	Ҳисоби намунавӣ
+search_by_name_or_short	Ҷустуҷӯ аз рӯи ном ё рамзи кӯтоҳ
+type_atta_at5_or_an	atta, AT5 ё номи дигарро нависед — сатр ба ҳисоб меафтад.
+kg_g_pc_l_ml	кг, г, дона, л, мл
+quantity_in_the_unit_the	Миқдор бо воҳиде, ки баста истифода мебарад; нарх мувофиқи он.
+cash_upi_or_split	Нақд, UPI ё тақсимшуда
+settle_on_the_counter_the	Дар касса ҳисоббаробарӣ кунед; дафтари рӯз усули пардохтро сабт мекунад.
+n_3_khata	3 · ДАФТАРИ ҚАРЗ
+credit_without_a_crm_put	Қарз бе CRM — онро ба дафтари қарзи онҳо нависед.
+ramesh_customer	Рамеш · Муштарӣ
+due_from_earlier	Қарзи пешина
+today_s_sale_due	+ фурӯши имрӯза (қарз)
+balance	Бақия
+settle_later_in_parties_part	Баъдтар дар Тарафҳо пардохт кунед — қисман нақд, қисман UPI, сатрро тоза кунед.
+due_on_the_bill	Қарз дар ҳисоб
+what_s_left_goes_on	Боқимонда ба дафтари қарзи муштарӣ меравад — барномаи алоҳидаи ҳисобдорӣ лозим нест.
+one_party_two_roles	Як тараф, ду нақш
+customer_ar_and_supplier_ap	Қарзи муштариён ва қарз ба таъминкунандагон як дафтари тарафҳоро истифода мебаранд.
+who_when_how_much	Кӣ, кай, чӣ қадар
+every_credit_and_settlement_stays	Ҳар қарз ва пардохт дар дафтари рӯз мемонад.
+n_4_buy_stock	4 · ХАРИД ВА ЗАХИРА
+buy_from_the_wholesaler_stock	Аз яклухтфурӯш харед — захира ва қарзи шумо якҷоя нав мешаванд.
+purchase_sharma_wholesale	Харид · Sharma Яклухтфурӯшӣ
+stock_50_kg_ap_7	Захира +50 kg · Қарз ₹ 7,200
+stock_12_l_ap_1	Захира +12 L · Қарз ₹ 1,560
+resale_stock_not_kitchen_raw	Захира барои фурӯш — на ашёи хоми ошхона. Партия ва мӯҳлати истифода дар харид ихтиёрӣ.
+buy_creates_stock	Харид захира месозад
+receive_the_goods_the_catalogue	Молро қабул кунед; миқдор дар феҳрист зиёд мешавад.
+who_we_owe	Ба кӣ қарздорем
+supplier_balance_sits_on_the	Бақияи таъминкунанда дар ҳамон тараф бо дафтари қарзи муштарӣ меистад.
+low_stock_at_a_glance	Захираи кам дар як нигоҳ
+inventory_shows_what_is_running	Анбор нишон медиҳад, ки чӣ пеш аз издиҳоми навбатӣ тамом мешавад.
+n_5_day_book	5 · ДАФТАРИ РӮЗ
+cash_vs_upi_counted_and	Нақд ва UPI алоҳида ҳисоб мешаванд — ва фарқ бо ном нишон дода мешавад.
+today_s_drawer	Қуттии пули имрӯза
+opening_float	Пули ибтидоӣ
+cash_sales	+ фурӯши нақд
+upi_sales	+ фурӯши UPI
+cash_paid_out	− нақди додашуда
+expected_cash	Нақди интизоршуда
+counted	Ҳисоб шуд
+short	Камбуд
+tenders_stay_separate	Усулҳои пардохт алоҳида мемонанд
+cash_and_upi_never_mix	Нақд ва UPI ҳеҷ гоҳ ба як маблағи пурасрор омехта намешаванд.
+shift_close	Пӯшидани смена
+close_the_shift_print_the	Сменаро пӯшед, чекро чоп кунед, сменаи навбатиро тоза оғоз кунед.
+gst_facing_bills	Ҳисобҳои мувофиқ ба GST
+tax_invoice_or_cash_memo	Ҳисобнома-фактураи андоз ё чеки нақд — ҳисоботи рӯз ҳардуро дар бар мегирад.
+books_sell_buy_items_four	Дафтарҳо · Фурӯш · Харид · Молҳо — чор экран ва бе толори тарабхона.
+n_6_internet_down	6 · ИНТЕРНЕТ ҚАТЪ ШУД?
+the_internet_drops_the_counter	Интернет қатъ мешавад. Касса фурӯшро идома медиҳад.
+router_no_internet	Роутер: интернет нест
+main_counter_selling_and_settling	Кассаи асосӣ: мефурӯшад ва ҳисоббаробарӣ мекунад
+second_till_joined_on_your	Кассаи дуюм: ба Wi-Fi-и худи шумо пайваст
+books_live_on_the_shop	Дафтарҳо дар дастгоҳҳои мағоза нигоҳ дошта мешаванд
+when_the_internet_drops_mid	Вақте ки интернет дар миёнаи издиҳом қатъ мешавад, дар касса ҳеҷ чиз онро интизор намешавад.
+one_server_lan_clients	Як сервер, мизоҷони LAN
+extra_tills_share_the_same	Кассаҳои иловагӣ тавассути шабакаи мағоза ҳамон дафтарҳоро истифода мебаранд.
+n_7_free_forever_locally	7 · ДАР МАҲАЛ ҲАМЕША РОЙГОН
+free_forever_on_your_devices	Дар дастгоҳҳои шумо ҳамеша ройгон.
+no_per_bill_charge	Пардохт барои ҳисоб нест
+no_fee_per_sale_item	Дар насби маҳаллӣ барои фурӯш, мол, касса ё PIN-и корманд пардохт нест.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Ҳамон Kirano дар телефони паси касса ва дар кассаи мизӣ.
+optional_kumkaj_cloud	Kumkaj Cloud-и ихтиёрӣ
+yearly_steady_6k_swift_12k	Солона Steady ₹6k · Swift ₹14k · Priority ₹28k бе андоз (ё пешниҳоди фардӣ). Дар /shop харед.
+n_8_start	8 · ОҒОЗ
+put_kirano_on_the_counter	Kirano-ро дар касса гузоред.
+download_free_or_whatsapp_for	Ройгон боргирӣ кунед ё барои шиносоӣ бо навъи мағоза ва шаҳри худ ба WhatsApp нависед.
+privacy	Махфият
+terms	Шартҳо
+cancellation	Бекоркунӣ
+cloud_shop	Мағозаи абрӣ
+account	Аккаунт
+chapter_counter_sell	Фурӯш дар касса
+chapter_khata	Дафтари қарз
+chapter_buy_stock	Харид ва захира
+chapter_day_book	Дафтари рӯз
+chapter_extra_till	Кассаи иловагӣ
+chapter_offline	Офлайн
+chapter_start	Оғоз
+bill_selling	Фурӯш меравад
+bill_settle	Ҳисоббаробарӣ
+bill_paid	Пардохт шуд
+bill_next_item	Барои илова кардани моли навбатӣ пахш кунед
+bill_settle_hint	Барои ҳисоббаробарӣ пахш кунед — нақд ё UPI
+bill_cash_return	Нақд ₹ 600 · бақия ₹ 15
+bill_paid_line	Пардохт шуд · дафтари рӯз нав шуд
+lan_eyebrow	6 · КАССАИ ИЛОВАГӢ
+lan_title	Кассаи дигар дар Wi-Fi-и мағоза.
+cta_installers_note	Насбкунандаҳо ҳар кадом пас аз гузаштани санҷиши насб дар компютери тоза дар ин ҷо гузошта мешаванд. То он вақт дар WhatsApp намоиш дархост кунед.
+cta_whatsapp_soon	Хатти намоиши WhatsApp ба зудӣ кушода мешавад. Паёми шумо чунин хоҳад буд: «{message}».
+acct_page_title	Аккаунт — Kirano
+acct_lede	Як аккаунт барои сайт ва барномаҳо — ҳамон шакл, хоҳ нав бошед, хоҳ баргашта.
+acct_email	Почтаи электронӣ
+acct_name_optional	Ном (ихтиёрӣ)
+acct_password	Парол
+acct_continue	Давом додан
+acct_forgot	Паролро фаромӯш кардед?
+acct_reset_hint	Мо пайванди барқароркуниро ба почтаи электронӣ мефиристем. Ҳамон суроғаеро истифода баред, ки бо он ба қайд гирифта шудаед.
+acct_send_reset	Фиристодани пайванди барқароркунӣ
+acct_cancel	Бекор кардан
+acct_or_continue	ё бо ин давом диҳед
+acct_phone	Телефон
+acct_mobile	Рақами мобилӣ
+acct_send_sms	Фиристодани рамзи SMS
+acct_sms_code	Рамзи SMS
+acct_sms_expired	Сессияи SMS ба охир расид — рамзи нав дархост кунед.
+acct_auth_timeout	Ба хадамоти воридшавӣ пайваст шудан нашуд. Пайвасти интернетро санҷед ва саҳифаро нав кунед.
+acct_confirm_code	Тасдиқи рамз
+acct_signed_in	Ворид шудед
+acct_signed_in_as	Ворид шуда ҳамчун
+acct_status	Ҳолат
+acct_sign_in_methods	Усулҳои воридшавӣ
+acct_cloud_username	Номи корбар дар абр
+acct_plan	Тариф
+acct_resend_verify	Номаи тасдиқро бори дигар фиристед
+acct_sign_out	Баромадан
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Пароли ҷорӣ
+acct_email_for_password	Почта барои воридшавӣ бо парол
+acct_new_password	Пароли нав
+acct_confirm_new_password	Пароли навро тасдиқ кунед
+acct_add_way	Роҳи дигари воридшавиро илова кунед
+acct_link_hint	Усулҳоро ба як аккаунт пайваст кунед, то агар яке кор накунад, дастрасиро барқарор карда тавонед.
+acct_link_google	Пайваст кардани Google
+acct_link_microsoft	Пайваст кардани Microsoft
+acct_link_github	Пайваст кардани GitHub
+acct_link_phone	Пайваст кардани телефон
+acct_send_sms_link	Барои пайваст SMS фиристед
+acct_confirm_link_phone	Тасдиқ ва пайваст кардани телефон
+shop_page_title	Мағоза — Kirano
+shop_lede	Тарифҳои солонаи абрӣ — андоз ҳангоми пардохт илова мешавад. Барномаи пурраи Kirano дар дастгоҳҳои худи шумо ҳамеша ройгон ва бе реклама мемонад.
+shop_cart	Сабад
+shop_cart_empty_hint	Сабади шумо холӣ аст. Steady, Swift ё Priority илова кунед.
+shop_checkout	Пардохт
+shop_clear	Тоза кардан
+shop_checkout_hint	Пардохт аввал шуморо ба Аккаунт ворид мекунад, баъд пардохтро оғоз мекунад.
+acct_billing_hint	Тарифҳои солона — андозро шлюзи пардохт ҳангоми пардохт илова мекунад. Истифодаи маҳаллӣ ҳамеша ройгон мемонад. Тарифи фардӣ — пешниҳоди нарх (метавонад аз Steady пасттар ё аз Priority баландтар бошад).
+shop_cloud_plans	Тарифҳои абрӣ
+acct_federated	Воридшавии муттаҳид
+acct_err_invalid_email	Суроғаи дурусти почтаи электрониро ворид кунед.
+acct_err_weak_password	Паролеро истифода баред, ки на камтар аз 6 аломат дошта бошад.
+acct_err_wrong_password	Парол нодуруст аст.
+acct_err_invalid_credential	Почта ё парол нодуруст аст.
+acct_err_popup_closed	Равзанаи воридшавӣ баста шуд.
+acct_err_popup_cancelled	Воридшавӣ бекор карда шуд.
+acct_err_unauthorized_domain	Ин домен барои Firebase Auth иҷозат надорад.
+acct_err_method_disabled	Ин усули воридшавӣ ҳоло фаъол нашудааст.
+acct_err_too_many	Кӯшишҳо аз ҳад зиёданд. Баъдтар боз кӯшиш кунед.
+acct_err_phone_format	Рақами пурраи телефонро бо рамзи кишвар истифода баред (масалан +91…).
+acct_err_sms_code	Ин рамзи SMS нодуруст аст ё мӯҳлаташ гузаштааст.
+acct_err_no_account	Бо ин почта аккаунт нест. Барои сохтани он давом диҳед ё усули дигарро истифода баред.
+acct_err_recent_login	Барои амният бори дигар ворид шавед, баъд ин тағйиротро такрор кунед.
+acct_err_credential_in_use	Ин усули воридшавиро аккаунти дигар истифода мебарад.
+acct_err_email_in_use	Ин почтаи электрониро аккаунти дигар истифода мебарад.
+acct_err_already_linked	Ин усул аллакай ба ин аккаунт пайваст аст.
+acct_err_exists_other_method	Бо ин почта аккаунте бо усули дигари воридшавӣ аллакай вуҷуд дорад. Аввал бо ҳамон усул ворид шавед, баъд инро аз саҳифаи аккаунти худ пайваст кунед.
+acct_err_generic	Хатое рух дод.
+acct_method_password	Почтаи электронӣ ва парол
+acct_pw_hint_change	Пароли худро иваз кунед. Бо пароли ҷорӣ тасдиқ мекунед.
+acct_pw_hint_add	Парол илова кунед, то бо почтаи электронӣ низ ворид шавед (агар провайдер дастрас набошад, муфид аст).
+acct_pw_change	Иваз кардани парол
+acct_pw_add	Илова кардани парол
+acct_billing_off	Системаи пардохт дар API-и абрӣ ҳоло фаъол нашудааст.
+price_quote	Пешниҳоди нарх
+price_per_year	₹{amount}/сол бе андоз
+acct_pay_received	Пардохт гирифта шуд — тарифи шумо нав мешавад…
+acct_pay_declined	Пардохт рад шуд ё анҷом наёфт
+acct_pay_failed_detail	{detail}. Тарифи шумо тағйир наёфт.
+acct_checkout_closed	Равзанаи пардохт баста шуд — пардохт анҷом наёфт. Тарифи шумо бетағйир аст.
+acct_checkout_failed	Пардохт анҷом наёфт
+acct_pay_with	Пардохт бо {provider}
+acct_plan_until	{plan} · то {date}
+acct_unavailable	Дастнорас
+acct_continue_hint	Бо почтаи электронӣ, провайдер ё телефон давом диҳед.
+acct_signed_in_fallback	(ворид шудааст)
+acct_email_verified	Почта тасдиқ шуд
+acct_email_unverified	Почта ҳанӯз тасдиқ нашудааст — қуттии воридотиро санҷед
+acct_signed_in_phone	Бо телефон ворид шуд
+acct_none_listed	Ҳоло ҳеҷ чиз нест
+acct_signed_in_status	Шумо ворид шудед.
+acct_created	Аккаунт сохта шуд. Вақте имкон доред, барои тасдиқ почтаи худро санҷед.
+acct_reset_sent	Агар барои ин почта аккаунт бошад, пайванди барқароркунӣ дар роҳ аст. Қуттии воридотиро санҷед.
+acct_another_method	усули дигар
+acct_exists_via	Аккаунт барои {email} тавассути {method} аллакай вуҷуд дорад. Аввал бо ҳамон роҳ ворид шавед, баъд ин провайдерро аз саҳифаи аккаунти худ пайваст кунед.
+acct_enter_current_pw	Пароли ҷории худро ворид кунед.
+acct_relogin_retry	Бароед ва бори дигар ворид шавед, баъд такрор кунед.
+acct_pw_mismatch	Пароли нав ва тасдиқи он мувофиқат намекунанд.
+acct_pw_updated	Парол нав карда шуд.
+acct_enter_email_pw	Почтаеро ворид кунед, ки бо воридшавии паролӣ истифода мешавад.
+acct_pw_added	Парол илова шуд. Акнун бо почтаи электронӣ низ ворид шуда метавонед.
+acct_method_linked	Усули воридшавӣ пайваст шуд.
+acct_phone_linked	Телефон ба ин аккаунт пайваст шуд.
+acct_verify_sent	Номаи тасдиқ фиристода шуд — қуттии воридотиро санҷед.
+shop_pricing_soon	Нархҳо ба зудӣ
+shop_request_quote	Дархости пешниҳоди нарх
+shop_add_to_cart	Ба сабад илова кардан
+shop_notify_later	Баъдтар хабар диҳед
+shop_included	Дохил аст
+shop_in_cart	{plan} дар сабади шумост.
+shop_remove	Хориҷ кардан
+shop_cart_is_empty	Сабад холӣ аст.
+shop_prices_unpublished	Нархҳои харидани мустақил барои ин маҳсулот ҳоло нашр нашудаанд. Пешниҳоди нархи фардӣ дархост кунед ё баъдтар баргардед.
+shop_cart_cleared	Сабад тоза шуд.
+plan_free_title	Ҳамеша ройгон
+plan_free_blurb	Маҳсулоти пурраи маҳаллӣ дар дастгоҳҳои шумо. Пардохти абрӣ нест.
+plan_steady_blurb	Абри фаъол · 10 GB · суръати интиқоли пасттар
+plan_swift_blurb	Абри фаъол · 25 GB · суръати интиқоли миёна
+plan_priority_blurb	Абри фаъол · 50 GB · баландтарин суръати стандартии интиқол
+plan_custom_title	Фардӣ
+plan_custom_blurb	Квота ва суръати интиқоли мувофиқашуда. Пешниҳод метавонад аз Steady пасттар ё аз Priority баландтар бошад.
+boot_reload	Аз нав бор кардан
+lang_search_placeholder	Ҷустуҷӯ дар {n} забон…
+lang_search_label	Ҷустуҷӯи забонҳо
+lang_no_match	Натиҷаи мувофиқ нест

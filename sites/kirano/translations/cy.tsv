@@ -1,0 +1,235 @@
+# Welsh — Cymraeg (cy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Enghraifft
+download_free	Lawrlwytho am ddim
+whatsapp_for_a_demo	Demo ar WhatsApp
+free_on_android_windows_and	Am ddim ar Android, Windows a Linux.
+the_grocery_counter	cownter y siop fwyd
+busy_counter	Cownter prysur
+kirano_the_grocery_counter	KIRANO · COWNTER Y SIOP FWYD
+busy_counter_no_internet_still	Cownter prysur. Dim rhyngrwyd. Yn dal i filio.
+sell_khata_stock_and_the	Gwerthu, llyfr dyledion, stoc a llyfr y dydd — ar eich dyfeisiau eich hun. Llyfrau · Gwerthu · Prynu · Eitemau. Dim llawr bwyta, dim cegin, dim byrddau.
+tap_the_bill_to_walk	Tapiwch y bil i gerdded drwy werthiant cownter
+cash_memo	Derbynneb arian parod
+ready	Yn barod
+total	Cyfanswm
+tap_to_add_the_first	Tapiwch i ychwanegu’r eitem gyntaf
+example_grocery_lines_not_a	Llinellau siop fwyd enghreifftiol, nid til byw. Mae Kirano yn dilyn yr un llwybr: gwerthu → setlo → llyfr y dydd.
+n_2_counter_sell	2 · GWERTHU WRTH Y COWNTER
+item_quantity_pay_three_taps	Eitem, maint, talu — tri thap.
+upi_qr_ready	QR UPI yn barod
+example_bill	Bil enghreifftiol
+search_by_name_or_short	Chwilio yn ôl enw neu god byr
+type_atta_at5_or_an	Teipiwch atta, AT5 neu enw arall — mae’r llinell yn glanio ar y bil.
+kg_g_pc_l_ml	kg, g, darn, l, ml
+quantity_in_the_unit_the	Maint yn yr uned y mae’r pecyn yn ei defnyddio; mae’r pris yn dilyn.
+cash_upi_or_split	Arian parod, UPI neu wedi’i rannu
+settle_on_the_counter_the	Setlwch wrth y cownter; mae llyfr y dydd yn cofnodi’r dull talu.
+n_3_khata	3 · LLYFR DYLEDION
+credit_without_a_crm_put	Credyd heb CRM — rhowch ef ar eu llyfr dyledion.
+ramesh_customer	Ramesh · Cwsmer
+due_from_earlier	Yn ddyledus o’r blaen
+today_s_sale_due	+ gwerthiant heddiw (dyled)
+balance	Balans
+settle_later_in_parties_part	Setlwch yn nes ymlaen yn Partïon — rhan arian parod, rhan UPI, a chliriwch y llinell.
+due_on_the_bill	Yn ddyledus ar y bil
+what_s_left_goes_on	Mae’r hyn sy’n weddill yn mynd ar lyfr dyledion y cwsmer — dim ap cyfriflyfr ar wahân.
+one_party_two_roles	Un parti, dwy rôl
+customer_ar_and_supplier_ap	Mae dyledwyr cwsmeriaid a chredydwyr cyflenwyr yn rhannu’r un llyfr partïon.
+who_when_how_much	Pwy, pryd, faint
+every_credit_and_settlement_stays	Mae pob credyd a setliad yn aros yn llyfr y dydd.
+n_4_buy_stock	4 · PRYNU A STOC
+buy_from_the_wholesaler_stock	Prynwch gan y cyfanwerthwr — mae’r stoc a’r hyn sy’n ddyledus gennych yn diweddaru gyda’i gilydd.
+purchase_sharma_wholesale	Pryniant · Sharma Wholesale
+stock_50_kg_ap_7	Stoc +50 kg · I’w dalu ₹ 7,200
+stock_12_l_ap_1	Stoc +12 L · I’w dalu ₹ 1,560
+resale_stock_not_kitchen_raw	Stoc i’w ailwerthu — nid deunydd crai cegin. Swp a dyddiad dod i ben dewisol ar y pryniant.
+buy_creates_stock	Mae prynu’n creu stoc
+receive_the_goods_the_catalogue	Derbyniwch y nwyddau; mae’r maint yn y catalog yn codi.
+who_we_owe	I bwy mae arnom ddyled
+supplier_balance_sits_on_the	Mae balans y cyflenwr yn yr un Partïon â llyfr dyledion y cwsmeriaid.
+low_stock_at_a_glance	Stoc isel ar un olwg
+inventory_shows_what_is_running	Mae’r rhestr stoc yn dangos beth sy’n rhedeg allan cyn y prysurdeb nesaf.
+n_5_day_book	5 · LLYFR Y DYDD
+cash_vs_upi_counted_and	Arian parod yn erbyn UPI, wedi’u cyfrif — a’r gwahaniaeth wedi’i enwi.
+today_s_drawer	Drôr heddiw
+opening_float	Arian newid agoriadol
+cash_sales	+ gwerthiannau arian parod
+upi_sales	+ gwerthiannau UPI
+cash_paid_out	− arian parod a dalwyd allan
+expected_cash	Arian parod disgwyliedig
+counted	Wedi’i gyfrif
+short	Prinder
+tenders_stay_separate	Mae dulliau talu’n aros ar wahân
+cash_and_upi_never_mix	Nid yw arian parod ac UPI byth yn cymysgu i un cyfanswm dirgel.
+shift_close	Cau’r shifft
+close_the_shift_print_the	Caewch y shifft, argraffwch y slip, dechreuwch yr un nesaf yn lân.
+gst_facing_bills	Biliau â GST
+tax_invoice_or_cash_memo	Anfoneb dreth neu dderbynneb arian parod — mae adroddiad y dydd yn cynnwys y ddwy.
+books_sell_buy_items_four	Llyfrau · Gwerthu · Prynu · Eitemau — pedair sgrin, a dim llawr bwyty.
+n_6_internet_down	6 · Y RHYNGRWYD I LAWR?
+the_internet_drops_the_counter	Mae’r rhyngrwyd yn mynd. Mae’r cownter yn dal i werthu.
+router_no_internet	Llwybrydd: dim rhyngrwyd
+main_counter_selling_and_settling	Prif gownter: yn gwerthu ac yn setlo
+second_till_joined_on_your	Ail dil: wedi’i gysylltu ar eich Wi-Fi eich hun
+books_live_on_the_shop	Mae’r llyfrau’n byw ar ddyfeisiau’r siop
+when_the_internet_drops_mid	Pan fydd y rhyngrwyd yn mynd ynghanol y prysurdeb, does dim byd wrth y cownter yn aros amdano.
+one_server_lan_clients	Un gweinydd, cleientiaid LAN
+extra_tills_share_the_same	Mae tiliau ychwanegol yn rhannu’r un llyfrau dros rwydwaith y siop.
+n_7_free_forever_locally	7 · AM DDIM AM BYTH YN LLEOL
+free_forever_on_your_devices	Am ddim am byth ar eich dyfeisiau.
+no_per_bill_charge	Dim tâl fesul bil
+no_fee_per_sale_item	Dim ffi fesul gwerthiant, eitem, til na PIN staff ar y gosodiad lleol.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Yr un Kirano ar y ffôn y tu ôl i’r cownter ac ar y til bwrdd gwaith.
+optional_kumkaj_cloud	Kumkaj Cloud dewisol
+yearly_steady_6k_swift_12k	Steady ₹6k · Swift ₹14k · Priority ₹28k blynyddol heb dreth (neu ddyfynbris pwrpasol). Siopa yn /shop.
+n_8_start	8 · DECHRAU
+put_kirano_on_the_counter	Rhowch Kirano ar y cownter.
+download_free_or_whatsapp_for	Lawrlwythwch am ddim, neu anfonwch neges WhatsApp am daith drwyddo gyda’ch math o siop a’ch dinas.
+privacy	Preifatrwydd
+terms	Telerau
+cancellation	Canslo
+cloud_shop	Siop y cwmwl
+account	Cyfrif
+chapter_counter_sell	Gwerthu wrth y cownter
+chapter_khata	Llyfr dyledion
+chapter_buy_stock	Prynu a stoc
+chapter_day_book	Llyfr y dydd
+chapter_extra_till	Til ychwanegol
+chapter_offline	All-lein
+chapter_start	Dechrau
+bill_selling	Yn gwerthu
+bill_settle	Setlo
+bill_paid	Wedi talu
+bill_next_item	Tapiwch i ychwanegu’r eitem nesaf
+bill_settle_hint	Tapiwch i setlo — arian parod neu UPI
+bill_cash_return	Arian parod ₹ 600 · newid ₹ 15
+bill_paid_line	Wedi talu · llyfr y dydd wedi’i ddiweddaru
+lan_eyebrow	6 · TIL YCHWANEGOL
+lan_title	Til arall ar Wi-Fi y siop.
+cta_installers_note	Bydd y gosodwyr yn ymddangos yma unwaith y bydd pob un yn pasio gosodiad ar beiriant glân. Tan hynny, gofynnwch am ddemo ar WhatsApp.
+cta_whatsapp_soon	Bydd llinell demo WhatsApp yn agor cyn bo hir. Bydd eich neges yn dweud: “{message}”.
+acct_page_title	Cyfrif — Kirano
+acct_lede	Un cyfrif ar gyfer y wefan a’r apiau — yr un ffurflen p’un a ydych yn newydd neu’n dychwelyd.
+acct_email	E-bost
+acct_name_optional	Enw (dewisol)
+acct_password	Cyfrinair
+acct_continue	Parhau
+acct_forgot	Wedi anghofio’r cyfrinair?
+acct_reset_hint	Byddwn yn e-bostio dolen ailosod. Defnyddiwch yr un cyfeiriad ag y gwnaethoch gofrestru ag ef.
+acct_send_reset	Anfon dolen ailosod
+acct_cancel	Canslo
+acct_or_continue	neu parhewch gyda
+acct_phone	Ffôn
+acct_mobile	Rhif ffôn symudol
+acct_send_sms	Anfon cod SMS
+acct_sms_code	Cod SMS
+acct_sms_expired	Mae sesiwn SMS wedi dod i ben — gofynnwch am god newydd.
+acct_auth_timeout	Methu cysylltu â’r gwasanaethau mewngofnodi. Gwiriwch eich cysylltiad rhyngrwyd ac adnewyddwch y dudalen.
+acct_confirm_code	Cadarnhau’r cod
+acct_signed_in	Wedi mewngofnodi
+acct_signed_in_as	Wedi mewngofnodi fel
+acct_status	Statws
+acct_sign_in_methods	Dulliau mewngofnodi
+acct_cloud_username	Enw defnyddiwr y cwmwl
+acct_plan	Cynllun
+acct_resend_verify	Ailanfon e-bost dilysu
+acct_sign_out	Allgofnodi
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Cyfrinair presennol
+acct_email_for_password	E-bost ar gyfer mewngofnodi â chyfrinair
+acct_new_password	Cyfrinair newydd
+acct_confirm_new_password	Cadarnhewch y cyfrinair newydd
+acct_add_way	Ychwanegu ffordd arall o fewngofnodi
+acct_link_hint	Cysylltwch ddulliau â’r un cyfrif fel y gallwch adfer mynediad os bydd un yn methu.
+acct_link_google	Cysylltu Google
+acct_link_microsoft	Cysylltu Microsoft
+acct_link_github	Cysylltu GitHub
+acct_link_phone	Cysylltu ffôn
+acct_send_sms_link	Anfon SMS i gysylltu
+acct_confirm_link_phone	Cadarnhau a chysylltu ffôn
+shop_page_title	Siop — Kirano
+shop_lede	Cynlluniau cwmwl blynyddol — ychwanegir treth wrth dalu. Mae’r ap Kirano llawn ar eich dyfeisiau eich hun yn aros am ddim am byth, heb hysbysebion.
+shop_cart	Basged
+shop_cart_empty_hint	Mae eich basged yn wag. Ychwanegwch Steady, Swift neu Priority.
+shop_checkout	Talu
+shop_clear	Clirio
+shop_checkout_hint	Mae talu’n eich mewngofnodi ar dudalen eich cyfrif yn gyntaf, yna’n dechrau’r taliad.
+acct_billing_hint	Cynlluniau blynyddol — y porth talu sy’n ychwanegu treth wrth dalu. Mae defnydd lleol yn aros am ddim am byth. Dyfynbris yw’r cynllun pwrpasol (gall fod yn is na Steady neu’n uwch na Priority).
+shop_cloud_plans	Cynlluniau cwmwl
+acct_federated	Mewngofnodi ffederal
+acct_err_invalid_email	Rhowch gyfeiriad e-bost dilys.
+acct_err_weak_password	Defnyddiwch gyfrinair gydag o leiaf 6 nod.
+acct_err_wrong_password	Cyfrinair anghywir.
+acct_err_invalid_credential	Mae’r e-bost neu’r cyfrinair yn anghywir.
+acct_err_popup_closed	Caewyd y ffenestr mewngofnodi.
+acct_err_popup_cancelled	Canslwyd y mewngofnodi.
+acct_err_unauthorized_domain	Nid yw’r parth hwn wedi’i awdurdodi ar gyfer Firebase Auth.
+acct_err_method_disabled	Nid yw’r dull mewngofnodi hwnnw wedi’i alluogi eto.
+acct_err_too_many	Gormod o ymdrechion. Rhowch gynnig arall arni nes ymlaen.
+acct_err_phone_format	Defnyddiwch rif ffôn llawn gyda chod gwlad (e.e. +91…).
+acct_err_sms_code	Mae’r cod SMS hwnnw’n anghywir neu wedi dod i ben.
+acct_err_no_account	Does dim cyfrif gyda’r e-bost hwnnw. Parhewch i greu un, neu defnyddiwch ddull arall.
+acct_err_recent_login	Er diogelwch, mewngofnodwch eto, yna rhowch gynnig ar y newid hwn eto.
+acct_err_credential_in_use	Mae cyfrif arall eisoes yn defnyddio’r dull mewngofnodi hwnnw.
+acct_err_email_in_use	Mae cyfrif arall eisoes yn defnyddio’r e-bost hwnnw.
+acct_err_already_linked	Mae’r dull hwnnw eisoes wedi’i gysylltu â’r cyfrif hwn.
+acct_err_exists_other_method	Mae cyfrif eisoes yn bodoli gyda’r e-bost hwn ond â dull mewngofnodi gwahanol. Mewngofnodwch â’r dull hwnnw yn gyntaf, yna cysylltwch hwn o dudalen eich cyfrif.
+acct_err_generic	Aeth rhywbeth o’i le.
+acct_method_password	E-bost a chyfrinair
+acct_pw_hint_change	Newidiwch eich cyfrinair. Byddwch yn cadarnhau â’r un presennol.
+acct_pw_hint_add	Ychwanegwch gyfrinair er mwyn gallu mewngofnodi ag e-bost hefyd (defnyddiol os nad yw darparwr ar gael).
+acct_pw_change	Newid cyfrinair
+acct_pw_add	Ychwanegu cyfrinair
+acct_billing_off	Nid yw bilio wedi’i alluogi ar API y cwmwl eto.
+price_quote	Dyfynbris
+price_per_year	₹{amount}/blwyddyn heb dreth
+acct_pay_received	Taliad wedi’i dderbyn — yn adnewyddu eich cynllun…
+acct_pay_declined	Gwrthodwyd y taliad neu fe fethodd
+acct_pay_failed_detail	{detail}. Ni newidiwyd eich cynllun.
+acct_checkout_closed	Caewyd y talu — ni chwblhawyd unrhyw daliad. Mae eich cynllun heb newid.
+acct_checkout_failed	Methodd y talu
+acct_pay_with	Talu gyda {provider}
+acct_plan_until	{plan} · tan {date}
+acct_unavailable	Ddim ar gael
+acct_continue_hint	Parhewch ag e-bost, darparwr neu ffôn.
+acct_signed_in_fallback	(wedi mewngofnodi)
+acct_email_verified	E-bost wedi’i ddilysu
+acct_email_unverified	E-bost heb ei ddilysu eto — gwiriwch eich mewnflwch
+acct_signed_in_phone	Wedi mewngofnodi â ffôn
+acct_none_listed	Dim wedi’i restru eto
+acct_signed_in_status	Rydych wedi mewngofnodi.
+acct_created	Cyfrif wedi’i greu. Gwiriwch eich e-bost i’w ddilysu pan allwch chi.
+acct_reset_sent	Os oes cyfrif ar gyfer yr e-bost hwnnw, mae dolen ailosod ar ei ffordd. Gwiriwch eich mewnflwch.
+acct_another_method	dull arall
+acct_exists_via	Mae cyfrif ar gyfer {email} eisoes yn bodoli drwy {method}. Mewngofnodwch y ffordd honno yn gyntaf, yna cysylltwch y darparwr hwn o dudalen eich cyfrif.
+acct_enter_current_pw	Rhowch eich cyfrinair presennol.
+acct_relogin_retry	Allgofnodwch a mewngofnodwch eto, yna rhowch gynnig arall arni.
+acct_pw_mismatch	Nid yw’r cyfrinair newydd a’r cadarnhad yn cyfateb.
+acct_pw_updated	Cyfrinair wedi’i ddiweddaru.
+acct_enter_email_pw	Rhowch e-bost i’w ddefnyddio ar gyfer mewngofnodi â chyfrinair.
+acct_pw_added	Cyfrinair wedi’i ychwanegu. Gallwch fewngofnodi ag e-bost nawr hefyd.
+acct_method_linked	Dull mewngofnodi wedi’i gysylltu.
+acct_phone_linked	Ffôn wedi’i gysylltu â’r cyfrif hwn.
+acct_verify_sent	E-bost dilysu wedi’i anfon — gwiriwch eich mewnflwch.
+shop_pricing_soon	Prisiau’n dod yn fuan
+shop_request_quote	Gofyn am ddyfynbris
+shop_add_to_cart	Ychwanegu at y fasged
+shop_notify_later	Rhowch wybod i mi’n nes ymlaen
+shop_included	Wedi’i gynnwys
+shop_in_cart	Mae {plan} yn eich basged.
+shop_remove	Tynnu
+shop_cart_is_empty	Mae’r fasged yn wag.
+shop_prices_unpublished	Nid yw prisiau hunanwasanaeth wedi’u cyhoeddi ar gyfer y cynnyrch hwn eto. Gofynnwch am ddyfynbris pwrpasol neu dewch yn ôl yn nes ymlaen.
+shop_cart_cleared	Basged wedi’i chlirio.
+plan_free_title	Am ddim am byth
+plan_free_blurb	Y cynnyrch lleol llawn ar eich dyfeisiau. Dim ffi cwmwl.
+plan_steady_blurb	Cwmwl byw · 10 GB · lled band is
+plan_swift_blurb	Cwmwl byw · 25 GB · lled band canolig
+plan_priority_blurb	Cwmwl byw · 50 GB · y lled band safonol uchaf
+plan_custom_title	Pwrpasol
+plan_custom_blurb	Cwota a lled band wedi’u cytuno. Gall y dyfynbris fod yn is na Steady neu’n uwch na Priority.
+boot_reload	Ail-lwytho
+lang_search_placeholder	Chwilio drwy {n} o ieithoedd…
+lang_search_label	Chwilio ieithoedd
+lang_no_match	Dim yn cyfateb

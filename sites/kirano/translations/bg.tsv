@@ -1,0 +1,235 @@
+# Bulgarian — Български (bg). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Пример
+download_free	Изтеглете безплатно
+whatsapp_for_a_demo	Демо в WhatsApp
+free_on_android_windows_and	Безплатно за Android, Windows и Linux.
+the_grocery_counter	касата на хранителния магазин
+busy_counter	Натоварена каса
+kirano_the_grocery_counter	KIRANO · КАСАТА НА ХРАНИТЕЛНИЯ МАГАЗИН
+busy_counter_no_internet_still	Натоварена каса. Няма интернет. Продажбите продължават.
+sell_khata_stock_and_the	Продажби, тефтер за дългове, наличност и дневник — на собствените ви устройства. Счетоводство · Продажба · Покупка · Артикули. Без зала, без кухня, без маси.
+tap_the_bill_to_walk	Докоснете бележката, за да минете през продажба на касата
+cash_memo	Касова бележка
+ready	Готов
+total	Общо
+tap_to_add_the_first	Докоснете, за да добавите първия артикул
+example_grocery_lines_not_a	Примерни редове от хранителен магазин, не истинска каса. Kirano следва същия път: продажба → уреждане → дневник.
+n_2_counter_sell	2 · ПРОДАЖБА НА КАСАТА
+item_quantity_pay_three_taps	Артикул, количество, плащане — три докосвания.
+upi_qr_ready	UPI QR е готов
+example_bill	Примерна бележка
+search_by_name_or_short	Търсене по име или кратък код
+type_atta_at5_or_an	Напишете atta, AT5 или псевдоним — редът отива в бележката.
+kg_g_pc_l_ml	кг, г, бр., л, мл
+quantity_in_the_unit_the	Количество в мерната единица на опаковката; цената следва.
+cash_upi_or_split	В брой, UPI или разделено
+settle_on_the_counter_the	Уредете на касата; дневникът записва начина на плащане.
+n_3_khata	3 · ТЕФТЕР ЗА ДЪЛГОВЕ
+credit_without_a_crm_put	Кредит без CRM — запишете го в тефтера им за дългове.
+ramesh_customer	Рамеш · Клиент
+due_from_earlier	Стар дълг
+today_s_sale_due	+ днешна продажба (на вересия)
+balance	Салдо
+settle_later_in_parties_part	Уредете по-късно в Контрагенти — част в брой, част с UPI, и редът се нулира.
+due_on_the_bill	Дълг по бележката
+what_s_left_goes_on	Остатъкът отива в тефтера за дългове на клиента — без отделно счетоводно приложение.
+one_party_two_roles	Един контрагент, две роли
+customer_ar_and_supplier_ap	Вземанията от клиенти и задълженията към доставчици споделят една книга на контрагентите.
+who_when_how_much	Кой, кога, колко
+every_credit_and_settlement_stays	Всеки кредит и всяко уреждане остават в дневника.
+n_4_buy_stock	4 · ПОКУПКА И НАЛИЧНОСТ
+buy_from_the_wholesaler_stock	Купувайте от търговец на едро — наличността и дължимото се обновяват заедно.
+purchase_sharma_wholesale	Покупка · Sharma Едро
+stock_50_kg_ap_7	Наличност +50 kg · Дължимо ₹ 7200
+stock_12_l_ap_1	Наличност +12 L · Дължимо ₹ 1560
+resale_stock_not_kitchen_raw	Стока за препродажба — не суровини за кухнята. Партида и срок на годност при покупка — по желание.
+buy_creates_stock	Покупката създава наличност
+receive_the_goods_the_catalogue	Приемете стоката; количеството в каталога расте.
+who_we_owe	На кого дължим
+supplier_balance_sits_on_the	Салдото на доставчика е при същия контрагент като тефтера за дългове на клиента.
+low_stock_at_a_glance	Ниска наличност с един поглед
+inventory_shows_what_is_running	Наличността показва какво свършва преди следващото натоварване.
+n_5_day_book	5 · ДНЕВНИК
+cash_vs_upi_counted_and	В брой и UPI — преброени отделно, а разликата назована.
+today_s_drawer	Касата днес
+opening_float	Начална наличност
+cash_sales	+ продажби в брой
+upi_sales	+ продажби с UPI
+cash_paid_out	− изплатени в брой
+expected_cash	Очаквани пари в брой
+counted	Преброено
+short	Недостиг
+tenders_stay_separate	Начините на плащане остават отделни
+cash_and_upi_never_mix	В брой и UPI никога не се смесват в една загадъчна сума.
+shift_close	Приключване на смяната
+close_the_shift_print_the	Приключете смяната, отпечатайте отчета, започнете следващата начисто.
+gst_facing_bills	Сметки по GST
+tax_invoice_or_cash_memo	Данъчна фактура или касова бележка — дневният отчет съдържа и двете.
+books_sell_buy_items_four	Счетоводство · Продажба · Покупка · Артикули — четири екрана и никаква ресторантска зала.
+n_6_internet_down	6 · ПРЕКЪСНАТ ИНТЕРНЕТ?
+the_internet_drops_the_counter	Интернетът спира. Касата продължава да продава.
+router_no_internet	Рутер: няма интернет
+main_counter_selling_and_settling	Основна каса: продава и урежда
+second_till_joined_on_your	Втора каса: свързана към вашата собствена Wi-Fi мрежа
+books_live_on_the_shop	Счетоводството стои на устройствата на магазина
+when_the_internet_drops_mid	Когато интернетът спре по средата на натоварването, нищо на касата не го чака.
+one_server_lan_clients	Един сървър, LAN клиенти
+extra_tills_share_the_same	Допълнителните каси споделят същото счетоводство през мрежата на магазина.
+n_7_free_forever_locally	7 · ЛОКАЛНО — БЕЗПЛАТНО ЗАВИНАГИ
+free_forever_on_your_devices	Безплатно завинаги на вашите устройства.
+no_per_bill_charge	Без такса на бележка
+no_fee_per_sale_item	Без такса на продажба, артикул, каса или PIN на служител при локалната инсталация.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	Същият Kirano на телефона зад тезгяха и на настолната каса.
+optional_kumkaj_cloud	Допълнителен Kumkaj Cloud
+yearly_steady_6k_swift_12k	Годишно Steady ₹6k · Swift ₹14k · Priority ₹28k без данъци (или индивидуална оферта). Покупка в /shop.
+n_8_start	8 · ЗАПОЧНЕТЕ
+put_kirano_on_the_counter	Сложете Kirano на касата.
+download_free_or_whatsapp_for	Изтеглете безплатно или пишете в WhatsApp за демонстрация според вида на магазина и града ви.
+privacy	Поверителност
+terms	Условия
+cancellation	Анулиране
+cloud_shop	Облачен магазин
+account	Профил
+chapter_counter_sell	Продажба на касата
+chapter_khata	Тефтер за дългове
+chapter_buy_stock	Покупка и наличност
+chapter_day_book	Дневник
+chapter_extra_till	Допълнителна каса
+chapter_offline	Офлайн
+chapter_start	Начало
+bill_selling	Продажба
+bill_settle	Уреди
+bill_paid	Платена
+bill_next_item	Докоснете, за да добавите следващия артикул
+bill_settle_hint	Докоснете, за да уредите — в брой или UPI
+bill_cash_return	В брой ₹ 600 · ресто ₹ 15
+bill_paid_line	Платено · дневникът е обновен
+lan_eyebrow	6 · ДОПЪЛНИТЕЛНА КАСА
+lan_title	Още една каса в Wi-Fi мрежата на магазина.
+cta_installers_note	Инсталаторите ще бъдат качени тук, щом всеки мине проверка за инсталиране на чиста машина. Дотогава поискайте демо в WhatsApp.
+cta_whatsapp_soon	Демо линията в WhatsApp скоро ще се отвори. Съобщението ви ще гласи: „{message}“.
+acct_page_title	Профил — Kirano
+acct_lede	Един профил за сайта и приложенията — същият формуляр за нови и завърнали се.
+acct_email	Имейл
+acct_name_optional	Име (по желание)
+acct_password	Парола
+acct_continue	Продължи
+acct_forgot	Забравена парола?
+acct_reset_hint	Ще изпратим линк за нулиране по имейл. Използвайте адреса, с който сте се регистрирали.
+acct_send_reset	Изпрати линк за нулиране
+acct_cancel	Откажи
+acct_or_continue	или продължете чрез
+acct_phone	Телефон
+acct_mobile	Мобилен номер
+acct_send_sms	Изпрати SMS код
+acct_sms_code	SMS код
+acct_sms_expired	Сесията за SMS изтече — поискайте нов код.
+acct_auth_timeout	Не успяхме да се свържем с услугите за вход. Проверете връзката си и презаредете страницата.
+acct_confirm_code	Потвърди кода
+acct_signed_in	Влезли сте
+acct_signed_in_as	Влезли сте като
+acct_status	Статус
+acct_sign_in_methods	Начини за вход
+acct_cloud_username	Потребителско име в облака
+acct_plan	План
+acct_resend_verify	Изпрати отново имейла за потвърждение
+acct_sign_out	Изход
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Текуща парола
+acct_email_for_password	Имейл за вход с парола
+acct_new_password	Нова парола
+acct_confirm_new_password	Потвърдете новата парола
+acct_add_way	Добавете друг начин за вход
+acct_link_hint	Свържете начините с един профил, за да възстановите достъпа, ако някой откаже.
+acct_link_google	Свържи Google
+acct_link_microsoft	Свържи Microsoft
+acct_link_github	Свържи GitHub
+acct_link_phone	Свържи телефон
+acct_send_sms_link	Изпрати SMS за свързване
+acct_confirm_link_phone	Потвърди и свържи телефона
+shop_page_title	Магазин — Kirano
+shop_lede	Годишни облачни планове — данъкът се добавя при плащане. Цялото приложение Kirano на собствените ви устройства остава безплатно завинаги и без реклами.
+shop_cart	Количка
+shop_cart_empty_hint	Количката е празна. Добавете Steady, Swift или Priority.
+shop_checkout	Плащане
+shop_clear	Изчисти
+shop_checkout_hint	Плащането първо ви вписва в Профил, после стартира плащането.
+acct_billing_hint	Годишни планове — данъкът се добавя от платежния шлюз при плащане. Локалното ползване остава безплатно завинаги. Индивидуалният план е оферта (може да е под Steady или над Priority).
+shop_cloud_plans	Облачни планове
+acct_federated	Федеративен вход
+acct_err_invalid_email	Въведете валиден имейл адрес.
+acct_err_weak_password	Използвайте парола с поне 6 знака.
+acct_err_wrong_password	Грешна парола.
+acct_err_invalid_credential	Грешен имейл или парола.
+acct_err_popup_closed	Прозорецът за вход беше затворен.
+acct_err_popup_cancelled	Входът беше отменен.
+acct_err_unauthorized_domain	Този домейн не е оторизиран за Firebase Auth.
+acct_err_method_disabled	Този начин за вход още не е включен.
+acct_err_too_many	Твърде много опити. Опитайте по-късно.
+acct_err_phone_format	Използвайте пълен телефонен номер с код на държавата (напр. +91…).
+acct_err_sms_code	Този SMS код е грешен или е изтекъл.
+acct_err_no_account	Няма профил с този имейл. Продължете, за да създадете такъв, или използвайте друг начин.
+acct_err_recent_login	От съображения за сигурност влезте отново, след това повторете промяната.
+acct_err_credential_in_use	Този начин за вход вече се използва от друг профил.
+acct_err_email_in_use	Този имейл вече се използва от друг профил.
+acct_err_already_linked	Този начин вече е свързан с този профил.
+acct_err_exists_other_method	С този имейл вече има профил с друг начин за вход. Първо влезте по този начин, после свържете този от страницата на профила си.
+acct_err_generic	Нещо се обърка.
+acct_method_password	Имейл и парола
+acct_pw_hint_change	Сменете паролата си. Ще потвърдите с текущата.
+acct_pw_hint_add	Добавете парола, за да влизате и с имейл (полезно, ако доставчикът не е наличен).
+acct_pw_change	Смени паролата
+acct_pw_add	Добави парола
+acct_billing_off	Плащанията още не са включени в облачния API.
+price_quote	Оферта
+price_per_year	₹{amount}/год. без данъци
+acct_pay_received	Плащането е получено — обновяваме плана ви…
+acct_pay_declined	Плащането беше отказано или не успя
+acct_pay_failed_detail	{detail}. Планът ви не е променен.
+acct_checkout_closed	Плащането е затворено — няма завършено плащане. Планът ви е без промяна.
+acct_checkout_failed	Плащането не успя
+acct_pay_with	Платете с {provider}
+acct_plan_until	{plan} · до {date}
+acct_unavailable	Недостъпно
+acct_continue_hint	Продължете с имейл, доставчик или телефон.
+acct_signed_in_fallback	(влезли сте)
+acct_email_verified	Имейлът е потвърден
+acct_email_unverified	Имейлът още не е потвърден — проверете входящата поща
+acct_signed_in_phone	Влезли сте с телефон
+acct_none_listed	Засега няма
+acct_signed_in_status	Влязохте.
+acct_created	Профилът е създаден. Проверете имейла си, за да го потвърдите, когато можете.
+acct_reset_sent	Ако има профил с този имейл, линкът за нулиране е на път. Проверете входящата поща.
+acct_another_method	друг начин
+acct_exists_via	Профил за {email} вече съществува чрез {method}. Първо влезте по този начин, после свържете този доставчик от страницата на профила си.
+acct_enter_current_pw	Въведете текущата си парола.
+acct_relogin_retry	Излезте и влезте отново, после опитайте пак.
+acct_pw_mismatch	Новата парола и потвърждението не съвпадат.
+acct_pw_updated	Паролата е обновена.
+acct_enter_email_pw	Въведете имейл за вход с парола.
+acct_pw_added	Паролата е добавена. Вече можете да влизате и с имейл.
+acct_method_linked	Начинът за вход е свързан.
+acct_phone_linked	Телефонът е свързан с този профил.
+acct_verify_sent	Имейлът за потвърждение е изпратен — проверете входящата поща.
+shop_pricing_soon	Цени скоро
+shop_request_quote	Поискай оферта
+shop_add_to_cart	Добави в количката
+shop_notify_later	Уведоми ме по-късно
+shop_included	Включено
+shop_in_cart	{plan} е в количката ви.
+shop_remove	Премахни
+shop_cart_is_empty	Количката е празна.
+shop_prices_unpublished	Цени за самостоятелна покупка на този продукт още не са публикувани. Поискайте индивидуална оферта или проверете по-късно.
+shop_cart_cleared	Количката е изчистена.
+plan_free_title	Безплатно завинаги
+plan_free_blurb	Целият локален продукт на вашите устройства. Без такса за облак.
+plan_steady_blurb	Активен облак · 10 GB · по-ниска пропускателна способност
+plan_swift_blurb	Активен облак · 25 GB · средна пропускателна способност
+plan_priority_blurb	Активен облак · 50 GB · най-високата стандартна пропускателна способност
+plan_custom_title	Индивидуален
+plan_custom_blurb	Договорени квота и пропускателна способност. Офертата може да е под Steady или над Priority.
+boot_reload	Презареди
+lang_search_placeholder	Търсене сред {n} езика…
+lang_search_label	Търсене на език
+lang_no_match	Няма съвпадения

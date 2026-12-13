@@ -1,0 +1,235 @@
+# Dhivehi — ދިވެހި (dv). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	މިސާލު
+download_free	ހިލޭ ޑައުންލޯޑް
+whatsapp_for_a_demo	ޑެމޯއަކަށް WhatsApp ކުރައްވާ
+free_on_android_windows_and	Android، Windows އަދި Linux ގައި ހިލޭ.
+the_grocery_counter	ގްރޮސަރީ ކައުންޓަރު
+busy_counter	ބުރަ ކައުންޓަރު
+kirano_the_grocery_counter	KIRANO · ގްރޮސަރީ ކައުންޓަރު
+busy_counter_no_internet_still	ބުރަ ކައުންޓަރު. އިންޓަނެޓެއް ނެތް. އަދިވެސް ބިލް ހަދަމުން.
+sell_khata_stock_and_the	ވިއްކުން، ދަރަނި ފޮތް، ސްޓޮކް އަދި ދުވަހުގެ ފޮތް — ތިޔަބޭފުޅާގެ އަމިއްލަ ޑިވައިސްތަކުގައި. ފޮތް · ވިއްކުން · ގަތުން · ތަކެތި. ކެއުމުގެ ސަރަހައްދެއް، ބަދިގެއެއް، މޭޒެއް ނެތް.
+tap_the_bill_to_walk	ކައުންޓަރު ވިއްކުމެއް ބެލުމަށް ބިލަށް ޓެޕްކުރައްވާ
+cash_memo	ނަގުދު ބިލް
+ready	ތައްޔާރު
+total	ޖުމްލަ
+tap_to_add_the_first	ފުރަތަމަ ތަކެތި އިތުރުކުރުމަށް ޓެޕްކުރައްވާ
+example_grocery_lines_not_a	މިސާލު ގްރޮސަރީ ލައިންތައް، ލައިވް ކޭޝް ޑްރޯއެއް ނޫން. Kirano ވެސް ދަނީ އެ މަގުގައި: ވިއްކުން ← ހިސާބު ނިންމުން ← ދުވަހުގެ ފޮތް.
+n_2_counter_sell	2 · ކައުންޓަރު ވިއްކުން
+item_quantity_pay_three_taps	ތަކެތި، ޢަދަދު، ފައިސާ — ތިން ޓެޕް.
+upi_qr_ready	UPI QR ތައްޔާރު
+example_bill	މިސާލު ބިލް
+search_by_name_or_short	ނަމުން ނުވަތަ ކުރު ކޯޑުން ހޯއްދަވާ
+type_atta_at5_or_an	atta، AT5 ނުވަތަ ދެވަނަ ނަމެއް ޖައްސަވާ — ލައިން ބިލަށް އަރާނެ.
+kg_g_pc_l_ml	ކިލޯ، ގްރާމް، އެތި، ލީޓަރު، މިލީ
+quantity_in_the_unit_the	ޕެކެޓުގައި ބޭނުންކުރާ ޔުނިޓުން ޢަދަދު؛ އަގު އޭގެ ފަހަތުން.
+cash_upi_or_split	ނަގުދު، UPI ނުވަތަ ބައިކޮށް
+settle_on_the_counter_the	ކައުންޓަރުގައި ހިސާބު ނިންމަވާ؛ ދުވަހުގެ ފޮތުގައި ފައިސާ ދެއްކި ގޮތް ރެކޯޑްވޭ.
+n_3_khata	3 · ދަރަނި ފޮތް
+credit_without_a_crm_put	CRM އެއް ނެތި ދަރަނި — އެމީހުންގެ ދަރަނި ފޮތުގައި ލިޔުއްވާ.
+ramesh_customer	ރަމޭޝް · ކަސްޓަމަރު
+due_from_earlier	ކުރީގެ ބާކީ
+today_s_sale_due	+ މިއަދުގެ ވިއްކުން (ބާކީ)
+balance	ޖުމްލަ ބާކީ
+settle_later_in_parties_part	ފަހުން ފަރާތްތަކުގައި ހިސާބު ނިންމަވާ — ބައެއް ނަގުދު، ބައެއް UPI، ލައިން ސާފުކުރައްވާ.
+due_on_the_bill	ބިލުގެ ބާކީ
+what_s_left_goes_on	ބާކީވާ އަދަދު ދަނީ ކަސްޓަމަރުގެ ދަރަނި ފޮތަށް — ވަކި ލެޖަރު އެޕެއް ނުޖެހޭ.
+one_party_two_roles	އެއް ފަރާތް، ދެ ދައުރު
+customer_ar_and_supplier_ap	ކަސްޓަމަރުން ލިބެންޖެހޭ ފައިސާއާއި ސަޕްލަޔަރަށް ދައްކަންޖެހޭ ފައިސާ ހުންނަނީ ފަރާތްތަކުގެ ހަމަ އެއް ފޮތުގައި.
+who_when_how_much	ކާކު، ކޮންއިރަކު، ކިހާވަރެއް
+every_credit_and_settlement_stays	ކޮންމެ ދަރަންޏަކާއި ހިސާބު ނިންމުމެއް ދުވަހުގެ ފޮތުގައި ހުންނާނެ.
+n_4_buy_stock	4 · ގަތުމާއި ސްޓޮކް
+buy_from_the_wholesaler_stock	ހޯލްސޭލަރުގެ އަތުން ގަންނަވާ — ސްޓޮކާއި ދައްކަންޖެހޭ ފަރާތް އެކުގައި އަޕްޑޭޓްވޭ.
+purchase_sharma_wholesale	ގަތުން · ޝަރުމާ ހޯލްސޭލް
+stock_50_kg_ap_7	ސްޓޮކް +50 kg · ދައްކަންޖެހޭ ₹ 7,200
+stock_12_l_ap_1	ސްޓޮކް +12 L · ދައްކަންޖެހޭ ₹ 1,560
+resale_stock_not_kitchen_raw	އަލުން ވިއްކާ ސްޓޮކް — ބަދިގޭގެ ކޮރު މާއްދާއެއް ނޫން. ގަތުމުގައި ބެޗާއި އެކްސްޕަޔަރީ އިޚްތިޔާރީ.
+buy_creates_stock	ގަތުމުން ސްޓޮކް އުފެދޭ
+receive_the_goods_the_catalogue	މުދާ ބަލައިގަންނަވާ؛ ކެޓަލޮގްގެ ޢަދަދު އަރައެވެ.
+who_we_owe	އަހަރެމެން ދައްކަންޖެހޭ ފަރާތް
+supplier_balance_sits_on_the	ސަޕްލަޔަރުގެ ބާކީ ހުންނަނީ ކަސްޓަމަރުގެ ދަރަނި ފޮތް ހުންނަ ހަމަ އެ ފަރާތުގައި.
+low_stock_at_a_glance	މަދުވެފައިވާ ސްޓޮކް އެއް ބެލުމަކުން
+inventory_shows_what_is_running	ދެން އަންނަ ބުރަ ވަގުތުގެ ކުރިން ނިމެމުންދާ އެއްޗެހި އިންވެންޓަރީއިން ދައްކައެވެ.
+n_5_day_book	5 · ދުވަހުގެ ފޮތް
+cash_vs_upi_counted_and	ނަގުދާއި UPI ގުނާފައި — އަދި ތަފާތު ފާހަގަކޮށް.
+today_s_drawer	މިއަދުގެ ޑްރޯ
+opening_float	ފެށުމުގެ ފައިސާ
+cash_sales	+ ނަގުދު ވިއްކުން
+upi_sales	+ UPI ވިއްކުން
+cash_paid_out	− ދައްކާފައިވާ ނަގުދު
+expected_cash	ލިބެންވީ ނަގުދު
+counted	ގުނުނު
+short	މަދު
+tenders_stay_separate	ފައިސާ ދައްކާ ގޮތްތައް ވަކިން
+cash_and_upi_never_mix	ނަގުދާއި UPI ދުވަހަކުވެސް އެއް ސިއްރު ޖުމްލައަކަށް ނުގުޅޭ.
+shift_close	ޝިފްޓް ބަންދު
+close_the_shift_print_the	ޝިފްޓް ބަންދުކޮށް، ސްލިޕް ޕްރިންޓްކޮށް، ދެން އޮތް ޝިފްޓް ސާފުކޮށް ފައްޓަވާ.
+gst_facing_bills	GST އަށް ތައްޔާރު ބިލް
+tax_invoice_or_cash_memo	ޓެކްސް އިންވޮއިސް ނުވަތަ ނަގުދު ބިލް — ދުވަހުގެ ރިޕޯޓުގައި ދެބައިވެސް ހިމެނޭ.
+books_sell_buy_items_four	ފޮތް · ވިއްކުން · ގަތުން · ތަކެތި — ހަތަރު ސްކްރީން، ރެސްޓޯރަންޓެއްގެ ކެއުމުގެ ސަރަހައްދެއް ނެތް.
+n_6_internet_down	6 · އިންޓަނެޓް ކެނޑިއްޖެތަ؟
+the_internet_drops_the_counter	އިންޓަނެޓް ކެނޑޭ. ކައުންޓަރު ވިއްކަމުން ދޭ.
+router_no_internet	ރައުޓަރު: އިންޓަނެޓެއް ނެތް
+main_counter_selling_and_settling	މައި ކައުންޓަރު: ވިއްކަމުން ހިސާބު ނިންމަމުން
+second_till_joined_on_your	ދެވަނަ ޓިލް: ތިޔަބޭފުޅާގެ އަމިއްލަ Wi-Fi ގައި ގުޅިފައި
+books_live_on_the_shop	ހިސާބު ފޮތް ހުންނަނީ ފިހާރައިގެ ޑިވައިސްތަކުގައި
+when_the_internet_drops_mid	ބުރަ ވަގުތުގެ ތެރޭގައި އިންޓަނެޓް ކެނޑުނަސް، ކައުންޓަރުގައި އެއްވެސް އެއްޗެއް އެއަށް މަޑުނުކުރޭ.
+one_server_lan_clients	އެއް ސާވަރު، LAN ކްލައިންޓުން
+extra_tills_share_the_same	އިތުރު ޓިލްތަކުން ފިހާރައިގެ ނެޓްވޯކުގައި އެއް ހިސާބު ފޮތް ހިއްސާކުރެއެވެ.
+n_7_free_forever_locally	7 · ލޯކަލްކޮށް އަބަދުވެސް ހިލޭ
+free_forever_on_your_devices	ތިޔަބޭފުޅާގެ ޑިވައިސްތަކުގައި އަބަދުވެސް ހިލޭ.
+no_per_bill_charge	ބިލަކަށް އަގެއް ނެތް
+no_fee_per_sale_item	ލޯކަލް އިންސްޓޯލުގައި ވިއްކުމަކަށް، ތަކެއްޗަކަށް، ޓިލަކަށް ނުވަތަ މުވައްޒަފެއްގެ PIN އަކަށް ފީއެއް ނެތް.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	ކައުންޓަރުގެ ފަހަތުގައިވާ ފޯނާއި ޑެސްކްޓޮޕް ޓިލުގައި އެއް Kirano.
+optional_kumkaj_cloud	އިޚްތިޔާރީ Kumkaj Cloud
+yearly_steady_6k_swift_12k	އަހަރީ Steady ₹6k · Swift ₹14k · Priority ₹28k ޓެކްސް ނުހިމަނައި (ނުވަތަ ކަސްޓަމް އަގު ކިޔުމެއް). /shop ގައި ގަންނަވާ.
+n_8_start	8 · ފެށުން
+put_kirano_on_the_counter	Kirano ކައުންޓަރުގައި ބަހައްޓަވާ.
+download_free_or_whatsapp_for	ހިލޭ ޑައުންލޯޑް ކުރައްވާ، ނުވަތަ ފިހާރައިގެ ބާވަތާއި ސިޓީއާއެކު ދައްކައިދިނުމަށް WhatsApp ކުރައްވާ.
+privacy	ޕްރައިވެސީ
+terms	ޝަރުތުތައް
+cancellation	ކެންސަލްކުރުން
+cloud_shop	ކްލައުޑް ފިހާރަ
+account	އެކައުންޓް
+chapter_counter_sell	ކައުންޓަރު ވިއްކުން
+chapter_khata	ދަރަނި ފޮތް
+chapter_buy_stock	ގަތުމާއި ސްޓޮކް
+chapter_day_book	ދުވަހުގެ ފޮތް
+chapter_extra_till	އިތުރު ޓިލް
+chapter_offline	އޮފްލައިން
+chapter_start	ފެށުން
+bill_selling	ވިއްކަމުން
+bill_settle	ހިސާބު ނިންމުން
+bill_paid	ފައިސާ ދައްކާފައި
+bill_next_item	ދެން އޮތް ތަކެތި އިތުރުކުރުމަށް ޓެޕްކުރައްވާ
+bill_settle_hint	ހިސާބު ނިންމުމަށް ޓެޕްކުރައްވާ — ނަގުދު ނުވަތަ UPI
+bill_cash_return	ނަގުދު ₹ 600 · ބާކީ ₹ 15
+bill_paid_line	ފައިސާ ދައްކާފައި · ދުވަހުގެ ފޮތް އަޕްޑޭޓްކުރެވިއްޖެ
+lan_eyebrow	6 · އިތުރު ޓިލް
+lan_title	ފިހާރައިގެ Wi-Fi ގައި އިތުރު ޓިލެއް.
+cta_installers_note	ކޮންމެ އިންސްޓޯލަރެއް ސާފު މެޝިނެއްގައި އިންސްޓޯލްކުރުމުގައި ކާމިޔާބުވުމުން މިތާނގައި ޖެހޭނެ. އެހާތަނަށް WhatsApp ގައި ޑެމޯއެއް އެދިވަޑައިގަންނަވާ.
+cta_whatsapp_soon	WhatsApp ޑެމޯ ލައިން އަވަހަށް ހުޅުވޭނެ. ތިޔަބޭފުޅާގެ މެސެޖް ވާނީ: “{message}”.
+acct_page_title	އެކައުންޓް — Kirano
+acct_lede	ސައިޓާއި އެޕްތަކަށް އެއް އެކައުންޓް — އައު މީހަކަށްވިޔަސް އަނބުރާ އަންނަ މީހަކަށްވިޔަސް އެއް ފޯމު.
+acct_email	އީމެއިލް
+acct_name_optional	ނަން (އިޚްތިޔާރީ)
+acct_password	ޕާސްވޯޑް
+acct_continue	ކުރިއަށް
+acct_forgot	ޕާސްވޯޑް ހަނދާން ނެތިއްޖެތަ؟
+acct_reset_hint	އަހަރެމެން ރީސެޓް ލިންކެއް އީމެއިލް ކުރާނަމެވެ. ސައިން އަޕް ކުރެއްވި އެ އެޑްރެސް ބޭނުންކުރައްވާ.
+acct_send_reset	ރީސެޓް ލިންކް ފޮނުވާ
+acct_cancel	ކެންސަލް
+acct_or_continue	ނުވަތަ މިއިން ކުރިއަށް
+acct_phone	ފޯނު
+acct_mobile	މޯބައިލް ނަމްބަރު
+acct_send_sms	SMS ކޯޑު ފޮނުވާ
+acct_sms_code	SMS ކޯޑު
+acct_sms_expired	އެސްއެމްއެސް ސެޝަން ހަމަވެއްޖެ — ކޯޑެއް އަލުން އެދިލައްވާ.
+acct_auth_timeout	ސައިން އިން ޚިދުމަތްތަކާ ގުޅޭކަށް ނުކެރުނު. އިންޓަނެޓް ގުޅުން ބައްލަވައި، ޞަފްޙާ އަލުން ހުޅުއްވާ.
+acct_confirm_code	ކޯޑު ކަށަވަރުކުރައްވާ
+acct_signed_in	ސައިން އިން ވެފައި
+acct_signed_in_as	ސައިން އިން ވެފައިވަނީ
+acct_status	ހާލަތު
+acct_sign_in_methods	ސައިން އިން ވާ ގޮތްތައް
+acct_cloud_username	ކްލައުޑް ޔޫޒަރނޭމް
+acct_plan	ޕްލޭން
+acct_resend_verify	ވެރިފިކޭޝަން އީމެއިލް އަލުން ފޮނުވާ
+acct_sign_out	ސައިން އައުޓް
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	މިހާރުގެ ޕާސްވޯޑް
+acct_email_for_password	ޕާސްވޯޑުން ސައިން އިން ވުމަށް އީމެއިލް
+acct_new_password	އައު ޕާސްވޯޑް
+acct_confirm_new_password	އައު ޕާސްވޯޑް ކަށަވަރުކުރައްވާ
+acct_add_way	ސައިން އިން ވުމަށް އިތުރު ގޮތެއް އިތުރުކުރައްވާ
+acct_link_hint	އެއް ގޮތެއް ނުހިނގައިފިނަމަ އެކްސެސް އަލުން ލިބުމަށް، ގޮތްތައް އެއް އެކައުންޓާ ގުޅުއްވާ.
+acct_link_google	Google ގުޅުވާ
+acct_link_microsoft	Microsoft ގުޅުވާ
+acct_link_github	GitHub ގުޅުވާ
+acct_link_phone	ފޯނު ގުޅުވާ
+acct_send_sms_link	ގުޅުވުމަށް SMS ފޮނުވާ
+acct_confirm_link_phone	ކަށަވަރުކޮށް ފޯނު ގުޅުވާ
+shop_page_title	ފިހާރަ — Kirano
+shop_lede	އަހަރީ ކްލައުޑް ޕްލޭންތައް — ޓެކްސް އިތުރުކުރެވެނީ ޗެކްއައުޓްގައި. ތިޔަބޭފުޅާގެ އަމިއްލަ ޑިވައިސްތަކުގައި މުޅި Kirano އެޕް އަބަދުވެސް ހިލޭ، އިޝްތިހާރެއް ނެތި.
+shop_cart	ކާޓް
+shop_cart_empty_hint	ތިޔަބޭފުޅާގެ ކާޓް ހުސް. Steady، Swift ނުވަތަ Priority އިތުރުކުރައްވާ.
+shop_checkout	ޗެކްއައުޓް
+shop_clear	ފޮހެލާ
+shop_checkout_hint	ޗެކްއައުޓް އިން ފުރަތަމަ އެކައުންޓުގައި ސައިން އިން ކުރުވައި، ދެން ފައިސާ ދެއްކުން ފަށައެވެ.
+acct_billing_hint	އަހަރީ ޕްލޭންތައް — ޓެކްސް އިތުރުކުރަނީ ޗެކްއައުޓްގައި ގޭޓްވޭއިން. ލޯކަލް ބޭނުން އަބަދުވެސް ހިލޭ. ކަސްޓަމް އަކީ އަގު ކިޔުމެއް (Steady އަށްވުރެ ދަށް ނުވަތަ Priority އަށްވުރެ މަތި ވެދާނެ).
+shop_cloud_plans	ކްލައުޑް ޕްލޭންތައް
+acct_federated	ފެޑެރޭޓެޑް ސައިން އިން
+acct_err_invalid_email	ޞައްޙަ އީމެއިލް އެޑްރެހެއް ޖައްސަވާ.
+acct_err_weak_password	މަދުވެގެން 6 އަކުރުގެ ޕާސްވޯޑެއް ބޭނުންކުރައްވާ.
+acct_err_wrong_password	ޕާސްވޯޑް ރަނގަޅެއް ނޫން.
+acct_err_invalid_credential	އީމެއިލް ނުވަތަ ޕާސްވޯޑް ރަނގަޅެއް ނޫން.
+acct_err_popup_closed	ސައިން އިން ވިންޑޯ ބަންދުކުރެވިއްޖެ.
+acct_err_popup_cancelled	ސައިން އިން ކެންސަލްކުރެވިއްޖެ.
+acct_err_unauthorized_domain	މި ޑޮމެއިނަށް Firebase Auth ގެ ހުއްދައެއް ނެތް.
+acct_err_method_disabled	އެ ސައިން އިން ގޮތް އަދި ހުޅުވާލާފައެއް ނެތް.
+acct_err_too_many	މަސައްކަތްކުރި ފަހަރު ގިނަވެއްޖެ. ފަހުން އަލުން މަސައްކަތްކުރައްވާ.
+acct_err_phone_format	ޤައުމުގެ ކޯޑާއެކު ފުރިހަމަ ފޯނު ނަމްބަރެއް ބޭނުންކުރައްވާ (މިސާލަކަށް +91…).
+acct_err_sms_code	އެ SMS ކޯޑު ރަނގަޅެއް ނޫން ނުވަތަ މުއްދަތު ހަމަވެއްޖެ.
+acct_err_no_account	އެ އީމެއިލާ އެކު އެކައުންޓެއް ނެތް. އެކައުންޓެއް ހެދުމަށް ކުރިއަށް ގެންދަވާ، ނުވަތަ އެހެން ގޮތެއް ބޭނުންކުރައްވާ.
+acct_err_recent_login	ރައްކާތެރިކަމަށްޓަކައި، އަލުން ސައިން އިން ކުރައްވައި، މި ބަދަލު އަލުން މަސައްކަތްކުރައްވާ.
+acct_err_credential_in_use	އެ ސައިން އިން ގޮތް މިހާރުވެސް އެހެން އެކައުންޓަކުން ބޭނުންކުރޭ.
+acct_err_email_in_use	އެ އީމެއިލް މިހާރުވެސް އެހެން އެކައުންޓަކުން ބޭނުންކުރޭ.
+acct_err_already_linked	އެ ގޮތް މިހާރުވެސް މި އެކައުންޓާ ގުޅިފައިވޭ.
+acct_err_exists_other_method	މި އީމެއިލާއެކު، އެހެން ސައިން އިން ގޮތެއް ބޭނުންކުރާ އެކައުންޓެއް މިހާރުވެސް އެބައޮތް. ފުރަތަމަ އެ ގޮތުން ސައިން އިން ކުރައްވައި، ދެން ތިޔަބޭފުޅާގެ އެކައުންޓް ޞަފްޙާއިން މި ގޮތް ގުޅުއްވާ.
+acct_err_generic	ކުށެއް ދިމާވެއްޖެ.
+acct_method_password	އީމެއިލް އާއި ޕާސްވޯޑް
+acct_pw_hint_change	ތިޔަބޭފުޅާގެ ޕާސްވޯޑް ބަދަލުކުރައްވާ. މިހާރުގެ ޕާސްވޯޑުން ކަށަވަރުކުރަންޖެހޭނެ.
+acct_pw_hint_add	އީމެއިލުންވެސް ސައިން އިން ވެވޭނެހެން ޕާސްވޯޑެއް އިތުރުކުރައްވާ (ޕްރޮވައިޑަރެއް ނުލިބޭ ހާލަތުގައި ބޭނުންތެރި).
+acct_pw_change	ޕާސްވޯޑް ބަދަލުކުރުން
+acct_pw_add	ޕާސްވޯޑް އިތުރުކުރުން
+acct_billing_off	ކްލައުޑް API ގައި ބިލިން އަދި ހުޅުވާލާފައެއް ނެތް.
+price_quote	އަގު ކިޔުން
+price_per_year	₹{amount}/އަހަރު ޓެކްސް ނުހިމަނައި
+acct_pay_received	ފައިސާ ލިބިއްޖެ — ތިޔަބޭފުޅާގެ ޕްލޭން އަޕްޑޭޓްކުރަމުން…
+acct_pay_declined	ފައިސާ ދެއްކުން ރައްދުކުރެވުނު ނުވަތަ ނާކާމިޔާބުވި
+acct_pay_failed_detail	{detail}. ތިޔަބޭފުޅާގެ ޕްލޭން ބަދަލެއް ނުވި.
+acct_checkout_closed	ޗެކްއައުޓް ބަންދުވެއްޖެ — އެއްވެސް ފައިސާއެއް ނުދެއްކުނު. ތިޔަބޭފުޅާގެ ޕްލޭން ބަދަލެއް ނުވޭ.
+acct_checkout_failed	ޗެކްއައުޓް ނާކާމިޔާބުވި
+acct_pay_with	{provider} އިން ފައިސާ ދައްކަވާ
+acct_plan_until	{plan} · {date} އާއި ހަމައަށް
+acct_unavailable	ނުލިބޭ
+acct_continue_hint	އީމެއިލް، ޕްރޮވައިޑަރެއް ނުވަތަ ފޯނުން ކުރިއަށް ގެންދަވާ.
+acct_signed_in_fallback	(ސައިން އިން ވެފައި)
+acct_email_verified	އީމެއިލް ކަށަވަރުކުރެވިފައި
+acct_email_unverified	އީމެއިލް އަދި ކަށަވަރުކުރެވިފައެއް ނެތް — އިންބޮކްސް ބައްލަވާ
+acct_signed_in_phone	ފޯނުން ސައިން އިން ވެފައި
+acct_none_listed	އަދި އެއްވެސް އެއްޗެއް ލިސްޓްކޮށްފައެއް ނެތް
+acct_signed_in_status	ތިޔަބޭފުޅާ ސައިން އިން ވެވަޑައިގެންފި.
+acct_created	އެކައުންޓް ހެދިއްޖެ. ފުރުޞަތު ލިބުނުހާ އިރަކު ކަށަވަރުކުރުމަށް އީމެއިލް ބައްލަވާ.
+acct_reset_sent	އެ އީމެއިލަށް އެކައުންޓެއް އޮތްނަމަ، ރީސެޓް ލިންކެއް ފޮނުވެމުންދޭ. އިންބޮކްސް ބައްލަވާ.
+acct_another_method	އެހެން ގޮތެއް
+acct_exists_via	{email} ގެ އެކައުންޓެއް {method} މެދުވެރިކޮށް މިހާރުވެސް އެބައޮތް. ފުރަތަމަ އެ ގޮތުން ސައިން އިން ކުރައްވައި، ދެން ތިޔަބޭފުޅާގެ އެކައުންޓް ޞަފްޙާއިން މި ޕްރޮވައިޑަރު ގުޅުއްވާ.
+acct_enter_current_pw	މިހާރުގެ ޕާސްވޯޑް ޖައްސަވާ.
+acct_relogin_retry	ސައިން އައުޓްކޮށް އަލުން ސައިން އިން ކުރައްވައި، ދެން އަލުން މަސައްކަތްކުރައްވާ.
+acct_pw_mismatch	އައު ޕާސްވޯޑާއި ކަށަވަރުކުރުން ދިމާނުވޭ.
+acct_pw_updated	ޕާސްވޯޑް އަޕްޑޭޓްކުރެވިއްޖެ.
+acct_enter_email_pw	ޕާސްވޯޑާއެކު ސައިން އިން ވުމަށް ބޭނުންކުރާނެ އީމެއިލެއް ޖައްސަވާ.
+acct_pw_added	ޕާސްވޯޑް އިތުރުކުރެވިއްޖެ. މިހާރު އީމެއިލުންވެސް ސައިން އިން ވެވޭނެ.
+acct_method_linked	ސައިން އިން ގޮތް ގުޅިއްޖެ.
+acct_phone_linked	ފޯނު މި އެކައުންޓާ ގުޅިއްޖެ.
+acct_verify_sent	ވެރިފިކޭޝަން އީމެއިލް ފޮނުވިއްޖެ — އިންބޮކްސް ބައްލަވާ.
+shop_pricing_soon	އަގުތައް އަވަހަށް ލިބޭނެ
+shop_request_quote	އަގު ކިޔުމަށް އެދުން
+shop_add_to_cart	ކާޓަށް އިތުރުކުރުން
+shop_notify_later	ފަހުން އަހަންނަށް އަންގާ
+shop_included	ހިމެނޭ
+shop_in_cart	{plan} ތިޔަބޭފުޅާގެ ކާޓުގައި އެބަހުރި.
+shop_remove	ނަގާލާ
+shop_cart_is_empty	ކާޓް ހުސް.
+shop_prices_unpublished	މި ޕްރޮޑަކްޓްގެ ސެލްފް-ސާވް އަގުތައް އަދި ޝާއިޢުކޮށްފައެއް ނެތް. ކަސްޓަމް އަގު ކިޔުމަކަށް އެދިވަޑައިގަންނަވާ ނުވަތަ ފަހުން އަލުން ބައްލަވާ.
+shop_cart_cleared	ކާޓް ފޮހެލެވިއްޖެ.
+plan_free_title	އަބަދުވެސް ހިލޭ
+plan_free_blurb	ތިޔަބޭފުޅާގެ ޑިވައިސްތަކުގައި ފުރިހަމަ ލޯކަލް ޕްރޮޑަކްޓް. ކްލައުޑް ފީއެއް ނެތް.
+plan_steady_blurb	ލައިވް ކްލައުޑް · 10 GB · ދަށް ބޭންޑްވިޑްތް
+plan_swift_blurb	ލައިވް ކްލައުޑް · 25 GB · މެދު ބޭންޑްވިޑްތް
+plan_priority_blurb	ލައިވް ކްލައުޑް · 50 GB · އެންމެ މަތީ ސްޓޭންޑަޑް ބޭންޑްވިޑްތް
+plan_custom_title	ކަސްޓަމް
+plan_custom_blurb	އެއްބަސްވާ ކޯޓާއާއި ބޭންޑްވިޑްތް. އަގު ކިޔުން Steady އަށްވުރެ ދަށް ނުވަތަ Priority އަށްވުރެ މަތި ވެދާނެ.
+boot_reload	އަލުން ލޯޑްކުރުން
+lang_search_placeholder	{n} ބަހުގެ ތެރެއިން ހޯއްދަވާ…
+lang_search_label	ބަސް ހޯއްދަވާ
+lang_no_match	ދިމާވާ އެއްވެސް ބަހެއް ނެތް

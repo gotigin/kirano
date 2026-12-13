@@ -1,0 +1,235 @@
+# Irish — Gaeilge (ga). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Sampla
+download_free	Íoslódáil saor in aisce
+whatsapp_for_a_demo	Taispeántas ar WhatsApp
+free_on_android_windows_and	Saor in aisce ar Android, Windows agus Linux.
+the_grocery_counter	cuntar an tsiopa grósaera
+busy_counter	Cuntar gnóthach
+kirano_the_grocery_counter	KIRANO · CUNTAR AN TSIOPA GRÓSAERA
+busy_counter_no_internet_still	Cuntar gnóthach. Gan idirlíon. Fós ag billeáil.
+sell_khata_stock_and_the	Díol, leabhar cairde, stoc agus an leabhar lae — ar do ghléasanna féin. Leabhair · Díol · Ceannach · Míreanna. Gan halla, gan cistin, gan boird.
+tap_the_bill_to_walk	Tapáil an bille chun dul trí dhíolachán cuntair
+cash_memo	Admháil airgid
+ready	Réidh
+total	Iomlán
+tap_to_add_the_first	Tapáil chun an chéad mhír a chur leis
+example_grocery_lines_not_a	Línte samplacha grósaera, ní til beo. Leanann Kirano an cosán céanna: díol → socrú → leabhar lae.
+n_2_counter_sell	2 · DÍOL AG AN GCUNTAR
+item_quantity_pay_three_taps	Mír, cainníocht, íoc — trí thapáil.
+upi_qr_ready	QR UPI réidh
+example_bill	Bille samplach
+search_by_name_or_short	Cuardaigh de réir ainm nó cóid ghearr
+type_atta_at5_or_an	Clóscríobh atta, AT5 nó ailias — tagann an líne ar an mbille.
+kg_g_pc_l_ml	kg, g, píosa, l, ml
+quantity_in_the_unit_the	Cainníocht san aonad a úsáideann an paicéad; leanann an praghas.
+cash_upi_or_split	Airgead tirim, UPI nó roinnte
+settle_on_the_counter_the	Socraigh ag an gcuntar; taifeadann an leabhar lae an modh íocaíochta.
+n_3_khata	3 · LEABHAR CAIRDE
+credit_without_a_crm_put	Creidmheas gan CRM — cuir ar a leabhar cairde é.
+ramesh_customer	Ramesh · Custaiméir
+due_from_earlier	Dlite ó roimhe
+today_s_sale_due	+ díolachán an lae inniu (ar cairde)
+balance	Iarmhéid
+settle_later_in_parties_part	Socraigh níos déanaí i bPáirtithe — cuid airgead tirim, cuid UPI, agus glan an líne.
+due_on_the_bill	Dlite ar an mbille
+what_s_left_goes_on	Téann an méid atá fágtha ar leabhar cairde an chustaiméara — gan aip mhórleabhair ar leith.
+one_party_two_roles	Páirtí amháin, dhá ról
+customer_ar_and_supplier_ap	Roinneann féichiúnaithe custaiméirí agus creidiúnaithe soláthraithe an leabhar páirtithe céanna.
+who_when_how_much	Cé, cathain, cé mhéad
+every_credit_and_settlement_stays	Fanann gach creidmheas agus socrú sa leabhar lae.
+n_4_buy_stock	4 · CEANNACH AGUS STOC
+buy_from_the_wholesaler_stock	Ceannaigh ón mórdhíoltóir — nuashonraítear an stoc agus an méid atá dlite agat le chéile.
+purchase_sharma_wholesale	Ceannach · Sharma Wholesale
+stock_50_kg_ap_7	Stoc +50 kg · Dlite ₹ 7,200
+stock_12_l_ap_1	Stoc +12 L · Dlite ₹ 1,560
+resale_stock_not_kitchen_raw	Stoc athdhíola — ní amhábhar cistine. Baisc agus dáta éaga roghnach ar an gceannach.
+buy_creates_stock	Cruthaíonn ceannach stoc
+receive_the_goods_the_catalogue	Faigh na hearraí; ardaíonn an chainníocht sa chatalóg.
+who_we_owe	Cé dó a bhfuil fiacha orainn
+supplier_balance_sits_on_the	Tá iarmhéid an tsoláthraí sna Páirtithe céanna le leabhar cairde na gcustaiméirí.
+low_stock_at_a_glance	Stoc íseal ar amharc amháin
+inventory_shows_what_is_running	Taispeánann an fardal cad atá ag rith amach roimh an gcéad bhrú eile.
+n_5_day_book	5 · LEABHAR LAE
+cash_vs_upi_counted_and	Airgead tirim i gcoinne UPI, comhairthe — agus an difríocht ainmnithe.
+today_s_drawer	Tarraiceán an lae inniu
+opening_float	Airgead sóinseála tosaigh
+cash_sales	+ díolacháin airgid thirim
+upi_sales	+ díolacháin UPI
+cash_paid_out	− airgead tirim a íocadh amach
+expected_cash	Airgead tirim a bhfuiltear ag súil leis
+counted	Comhairthe
+short	Easnamh
+tenders_stay_separate	Fanann modhanna íocaíochta ar leith
+cash_and_upi_never_mix	Ní mheascann airgead tirim agus UPI riamh in iomlán mistéireach amháin.
+shift_close	Dúnadh seala
+close_the_shift_print_the	Dún an tseal, priontáil an duillín, tosaigh an chéad cheann eile glan.
+gst_facing_bills	Billí le GST
+tax_invoice_or_cash_memo	Sonrasc cánach nó admháil airgid — tá an dá cheann i dtuarascáil an lae.
+books_sell_buy_items_four	Leabhair · Díol · Ceannach · Míreanna — ceithre scáileán, agus gan halla bialainne.
+n_6_internet_down	6 · AN IDIRLÍON THÍOS?
+the_internet_drops_the_counter	Titeann an t-idirlíon. Leanann an cuntar ag díol.
+router_no_internet	Ródaire: gan idirlíon
+main_counter_selling_and_settling	Príomhchuntar: ag díol agus ag socrú
+second_till_joined_on_your	Dara til: ceangailte ar do Wi-Fi féin
+books_live_on_the_shop	Maireann na leabhair ar ghléasanna an tsiopa
+when_the_internet_drops_mid	Nuair a thiteann an t-idirlíon i lár an bhrú, níl aon rud ag an gcuntar ag fanacht leis.
+one_server_lan_clients	Freastalaí amháin, cliaint LAN
+extra_tills_share_the_same	Roinneann tilleanna breise na leabhair chéanna thar líonra an tsiopa.
+n_7_free_forever_locally	7 · SAOR IN AISCE GO DEO GO HÁITIÚIL
+free_forever_on_your_devices	Saor in aisce go deo ar do ghléasanna.
+no_per_bill_charge	Gan táille in aghaidh an bhille
+no_fee_per_sale_item	Gan táille in aghaidh díolacháin, míre, tille ná PIN foirne ar an suiteáil áitiúil.
+android_windows_linux	Android, Windows, Linux
+the_same_kirano_on_the	An Kirano céanna ar an bhfón taobh thiar den chuntar agus ar an til ríomhaire.
+optional_kumkaj_cloud	Kumkaj Cloud roghnach
+yearly_steady_6k_swift_12k	Steady ₹6k · Swift ₹14k · Priority ₹28k bliantúil gan cháin (nó luachan saincheaptha). Siopáil ag /shop.
+n_8_start	8 · TOSAIGH
+put_kirano_on_the_counter	Cuir Kirano ar an gcuntar.
+download_free_or_whatsapp_for	Íoslódáil saor in aisce, nó seol teachtaireacht WhatsApp le haghaidh taispeántais do do chineál siopa agus do chathair.
+privacy	Príobháideacht
+terms	Téarmaí
+cancellation	Cealú
+cloud_shop	Siopa néil
+account	Cuntas
+chapter_counter_sell	Díol ag an gcuntar
+chapter_khata	Leabhar cairde
+chapter_buy_stock	Ceannach agus stoc
+chapter_day_book	Leabhar lae
+chapter_extra_till	Til breise
+chapter_offline	As líne
+chapter_start	Tús
+bill_selling	Ag díol
+bill_settle	Socraigh
+bill_paid	Íoctha
+bill_next_item	Tapáil chun an chéad mhír eile a chur leis
+bill_settle_hint	Tapáil chun socrú — airgead tirim nó UPI
+bill_cash_return	Airgead tirim ₹ 600 · sóinseáil ₹ 15
+bill_paid_line	Íoctha · leabhar lae nuashonraithe
+lan_eyebrow	6 · TIL BREISE
+lan_title	Til eile ar Wi-Fi an tsiopa.
+cta_installers_note	Cuirfear na suiteálaithe suas anseo a luaithe a éiríonn le gach ceann acu suiteáil ar mheaisín glan. Go dtí sin, iarr taispeántas ar WhatsApp.
+cta_whatsapp_soon	Osclóidh líne thaispeántais WhatsApp go luath. Seo a déarfaidh do theachtaireacht: “{message}”.
+acct_page_title	Cuntas — Kirano
+acct_lede	Cuntas amháin don suíomh agus do na haipeanna — an fhoirm chéanna cibé an bhfuil tú nua nó ag filleadh.
+acct_email	Ríomhphost
+acct_name_optional	Ainm (roghnach)
+acct_password	Pasfhocal
+acct_continue	Lean ar aghaidh
+acct_forgot	Pasfhocal dearmadta?
+acct_reset_hint	Seolfaimid nasc athshocraithe chugat ar ríomhphost. Úsáid an seoladh céanna lenar chláraigh tú.
+acct_send_reset	Seol nasc athshocraithe
+acct_cancel	Cealaigh
+acct_or_continue	nó lean ar aghaidh le
+acct_phone	Fón
+acct_mobile	Uimhir fóin póca
+acct_send_sms	Seol cód SMS
+acct_sms_code	Cód SMS
+acct_sms_expired	Tá seisiún SMS imithe in éag — iarr cód nua.
+acct_auth_timeout	Níorbh fhéidir teagmháil a dhéanamh leis na seirbhísí logála isteach. Seiceáil do nasc idirlín agus athnuaigh an leathanach.
+acct_confirm_code	Deimhnigh an cód
+acct_signed_in	Logáilte isteach
+acct_signed_in_as	Logáilte isteach mar
+acct_status	Stádas
+acct_sign_in_methods	Modhanna logála isteach
+acct_cloud_username	Ainm úsáideora néil
+acct_plan	Plean
+acct_resend_verify	Athsheol ríomhphost fíoraithe
+acct_sign_out	Logáil amach
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Pasfhocal reatha
+acct_email_for_password	Ríomhphost le haghaidh logáil isteach le pasfhocal
+acct_new_password	Pasfhocal nua
+acct_confirm_new_password	Deimhnigh an pasfhocal nua
+acct_add_way	Cuir bealach eile le logáil isteach leis
+acct_link_hint	Nasc modhanna leis an gcuntas céanna ionas gur féidir leat rochtain a fháil ar ais má theipeann ar cheann acu.
+acct_link_google	Nasc Google
+acct_link_microsoft	Nasc Microsoft
+acct_link_github	Nasc GitHub
+acct_link_phone	Nasc fón
+acct_send_sms_link	Seol SMS le nascadh
+acct_confirm_link_phone	Deimhnigh agus nasc fón
+shop_page_title	Siopa — Kirano
+shop_lede	Pleananna néil bliantúla — cuirtear cáin leis ag an tseiceáil amach. Fanann aip iomlán Kirano ar do ghléasanna féin saor in aisce go deo, gan fógraí.
+shop_cart	Ciseán
+shop_cart_empty_hint	Tá do chiseán folamh. Cuir Steady, Swift nó Priority leis.
+shop_checkout	Seiceáil amach
+shop_clear	Glan
+shop_checkout_hint	Logálann an tseiceáil amach isteach thú ar leathanach do chuntais ar dtús, ansin tosaíonn an íocaíocht.
+acct_billing_hint	Pleananna bliantúla — cuireann an tairseach íocaíochta an cháin leis ag an tseiceáil amach. Fanann úsáid áitiúil saor in aisce go deo. Is luachan é an plean saincheaptha (d’fhéadfadh sé a bheith faoi Steady nó os cionn Priority).
+shop_cloud_plans	Pleananna néil
+acct_federated	Logáil isteach chónasctha
+acct_err_invalid_email	Cuir isteach seoladh ríomhphoist bailí.
+acct_err_weak_password	Úsáid pasfhocal ina bhfuil 6 charachtar ar a laghad.
+acct_err_wrong_password	Pasfhocal mícheart.
+acct_err_invalid_credential	Tá an ríomhphost nó an pasfhocal mícheart.
+acct_err_popup_closed	Dúnadh an fhuinneog logála isteach.
+acct_err_popup_cancelled	Cealaíodh an logáil isteach.
+acct_err_unauthorized_domain	Níl an fearann seo údaraithe le haghaidh Firebase Auth.
+acct_err_method_disabled	Níl an modh logála isteach sin cumasaithe fós.
+acct_err_too_many	An iomarca iarrachtaí. Bain triail eile as ar ball.
+acct_err_phone_format	Úsáid uimhir fóin iomlán le cód tíre (m.sh. +91…).
+acct_err_sms_code	Tá an cód SMS sin mícheart nó imithe in éag.
+acct_err_no_account	Níl aon chuntas leis an ríomhphost sin. Lean ar aghaidh chun ceann a chruthú, nó úsáid modh eile.
+acct_err_recent_login	Ar mhaithe le slándáil, logáil isteach arís, ansin bain triail eile as an athrú seo.
+acct_err_credential_in_use	Tá an modh logála isteach sin in úsáid ag cuntas eile cheana.
+acct_err_email_in_use	Tá an ríomhphost sin in úsáid ag cuntas eile cheana.
+acct_err_already_linked	Tá an modh sin nasctha leis an gcuntas seo cheana.
+acct_err_exists_other_method	Tá cuntas leis an ríomhphost seo ann cheana le modh logála isteach eile. Logáil isteach leis an modh sin ar dtús, ansin nasc an ceann seo ó leathanach do chuntais.
+acct_err_generic	Chuaigh rud éigin amú.
+acct_method_password	Ríomhphost agus pasfhocal
+acct_pw_hint_change	Athraigh do phasfhocal. Deimhneoidh tú leis an gceann reatha.
+acct_pw_hint_add	Cuir pasfhocal leis ionas gur féidir leat logáil isteach le ríomhphost freisin (úsáideach mura bhfuil soláthraí ar fáil).
+acct_pw_change	Athraigh pasfhocal
+acct_pw_add	Cuir pasfhocal leis
+acct_billing_off	Níl billeáil cumasaithe ar API an néil fós.
+price_quote	Luachan
+price_per_year	₹{amount}/bliain gan cháin
+acct_pay_received	Íocaíocht faighte — do phlean á athnuachan…
+acct_pay_declined	Diúltaíodh don íocaíocht nó theip uirthi
+acct_pay_failed_detail	{detail}. Níor athraíodh do phlean.
+acct_checkout_closed	Dúnadh an tseiceáil amach — níor críochnaíodh aon íocaíocht. Níl aon athrú ar do phlean.
+acct_checkout_failed	Theip ar an tseiceáil amach
+acct_pay_with	Íoc le {provider}
+acct_plan_until	{plan} · go dtí {date}
+acct_unavailable	Níl sé ar fáil
+acct_continue_hint	Lean ar aghaidh le ríomhphost, soláthraí nó fón.
+acct_signed_in_fallback	(logáilte isteach)
+acct_email_verified	Ríomhphost fíoraithe
+acct_email_unverified	Níl an ríomhphost fíoraithe fós — féach ar do bhosca isteach
+acct_signed_in_phone	Logáilte isteach le fón
+acct_none_listed	Níl aon cheann liostaithe fós
+acct_signed_in_status	Tá tú logáilte isteach.
+acct_created	Cuntas cruthaithe. Seiceáil do ríomhphost chun é a fhíorú nuair is féidir leat.
+acct_reset_sent	Má tá cuntas ann don ríomhphost sin, tá nasc athshocraithe ar a bhealach. Féach ar do bhosca isteach.
+acct_another_method	modh eile
+acct_exists_via	Tá cuntas do {email} ann cheana trí {method}. Logáil isteach ar an mbealach sin ar dtús, ansin nasc an soláthraí seo ó leathanach do chuntais.
+acct_enter_current_pw	Cuir isteach do phasfhocal reatha.
+acct_relogin_retry	Logáil amach agus isteach arís, ansin bain triail eile as.
+acct_pw_mismatch	Ní hionann an pasfhocal nua agus an deimhniú.
+acct_pw_updated	Pasfhocal nuashonraithe.
+acct_enter_email_pw	Cuir isteach ríomhphost le húsáid le logáil isteach le pasfhocal.
+acct_pw_added	Pasfhocal curtha leis. Is féidir leat logáil isteach le ríomhphost anois freisin.
+acct_method_linked	Modh logála isteach nasctha.
+acct_phone_linked	Fón nasctha leis an gcuntas seo.
+acct_verify_sent	Ríomhphost fíoraithe seolta — féach ar do bhosca isteach.
+shop_pricing_soon	Praghsanna ag teacht go luath
+shop_request_quote	Iarr luachan
+shop_add_to_cart	Cuir sa chiseán
+shop_notify_later	Cuir in iúl dom níos déanaí
+shop_included	San áireamh
+shop_in_cart	Tá {plan} i do chiseán.
+shop_remove	Bain
+shop_cart_is_empty	Tá an ciseán folamh.
+shop_prices_unpublished	Níl praghsanna féinseirbhíse foilsithe don táirge seo fós. Iarr luachan saincheaptha nó seiceáil arís níos déanaí.
+shop_cart_cleared	Ciseán glanta.
+plan_free_title	Saor in aisce go deo
+plan_free_blurb	An táirge áitiúil iomlán ar do ghléasanna. Gan táille néil.
+plan_steady_blurb	Néal beo · 10 GB · bandaleithead níos ísle
+plan_swift_blurb	Néal beo · 25 GB · bandaleithead meánach
+plan_priority_blurb	Néal beo · 50 GB · an bandaleithead caighdeánach is airde
+plan_custom_title	Saincheaptha
+plan_custom_blurb	Cuóta agus bandaleithead comhaontaithe. D’fhéadfadh an luachan a bheith faoi Steady nó os cionn Priority.
+boot_reload	Athlódáil
+lang_search_placeholder	Cuardaigh {n} teanga…
+lang_search_label	Cuardaigh teangacha
+lang_no_match	Níl aon mheaitseáil
